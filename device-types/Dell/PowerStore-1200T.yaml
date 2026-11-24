@@ -1,0 +1,164 @@
+---
+manufacturer: Dell
+model: PowerStore 1200T
+part_number: PowerStore 1200T
+slug: dell-powerstore-1200t
+subdevice_role: parent
+airflow: front-to-rear
+description: 'PowerStore 1200T, Dell 2U All-NVMe Dual-Node Storage Appliance (4x Intel Xeon CPUs / 40 cores @ 2.4 GHz, 384 GB DRAM + 2x NVRAM, 21x 2.5" NVMe data bays / up to 93 drives / 5.90 PBe, 4x I/O modules)'
+front_image: false
+rear_image: false
+u_height: 2
+is_full_depth: true
+weight: 91.93
+weight_unit: lb
+custom_fields:
+  dimensions: '2U (87.2 mm / 3.43 in H x 447.2 mm / 17.61 in W x 795.5 mm / 31.32 in D per spec sheet; 86.4 x 444.5 x 795.0 mm per HWG; up to 41.7 kg / 91.93 lb populated)'
+  airflow_direction: 'front-to-rear'
+  cooling_method: 'Air Cooling (redundant hot-swap cooling fan modules per node pulling air across front NVMe drives to rear)'
+  cpu: 'Dual active/active nodes (Node A & Node B) with 4 Intel Xeon CPUs total (2 CPUs per node; 40 cores total @ 2.4 GHz)'
+  pcie: '1x embedded 4-port card slot (10GBase-T or 25/10GbE) + 2x I/O Module slots per node (4 I/O modules total; up to 24 front-end ports: 16x 16/32Gb FC, 24x 10GBase-T/iSCSI, 24x 10/25GbE, or 8x 100GbE; optional 100GbE ENS24 back-end) + 1GbE mgmt & service per node'
+  ram: '384 GB DRAM per appliance (192 GB per node) + 2x mirrored NVMe NVRAM cache drives (battery-backed)'
+  storage: 'Base 2U: 25x 2.5" NVMe bays (21x NVMe TLC SSD slots [1.92/3.84/7.68/15.36 TB SED/FIPS] + 2x NVRAM slots); expandable via up to 3x ENS24 shelves to 93 drives (5.90 PBe per appliance @ 5:1 DRR; 372 drives / 23.60 PBe per 4-node cluster)'
+  power_supply: '2x hot-swap redundant AC PSUs (1 per node; 1800W or 2100W AC, 200-240 VAC; 100-120 VAC supported w/ 2100W & step-up transformer)'
+  global_power_consumption: 'Typical 26C: 921.8 W (3,145 Btu/hr max @ 200 VAC); Max 40C: 1,271.3 W (4,338 Btu/hr max @ 200 VAC)'
+  datasheet_hardware_reference: https://www.dell.com/en-us/shop/ipovw/powerstore-1200t
+comments: |
+  **Dell PowerStore 1200T Verified Hardware Specifications, Spec Sheet & Planning Guide Notes:**
+
+  - **Datasheet / Hardware Reference:**
+    - [Dell PowerStore 1200T All-Flash Storage Spec Page (US)](https://www.dell.com/en-us/shop/ipovw/powerstore-1200t)
+    - [Dell PowerStore: Introduction to Gen 1 & Gen 2 Platforms](https://www.dell.com/en-us/infohub/articles/dell-powerstore-introduction-to-gen-1-gen-2-platforms)
+    - [Dell PowerStore 1200T Technical Overview](https://www.servermonkey.com/storage/dell/dell-powerstore/powerstore-1200t.html)
+  - **Dimensions & Weight:** **2U** rack base enclosure; **87.2 mm (3.43 in)** height × **447.2 mm (17.61 in)** width × **795.5 mm (31.32 in)** depth per spec sheet (`86.4 mm × 444.5 mm × 795.0 mm` in Hardware Information Guide). Populated base weight up to **41.7 kg (91.93 lb)** (`35.8 kg` base reference; `ENS24` 2U expansion enclosure empty weight `27.2 kg / 60.0 lb`).
+  - **Airflow & Cooling Method:** **`front-to-rear`** airflow with **Air Cooling** using redundant hot-swap cooling fan modules per node pulling air across front NVMe drives and exhausting through the rear.
+  - **CPU:** Dual active/active nodes (`Node A` and `Node B`), each with **two Intel Xeon processors** (**4 Intel Xeon CPUs** total per appliance; **40 cores total at 2.4 GHz**).
+  - **PCIe Slots, I/O Modules & Networking:**
+    - Each node provides **1x embedded 4-port card slot** (`10GBase-T` or `25/10 GbE` SFP/SFP28; optional 2-port `100 GbE` expansion card for `ENS24` connectivity) + **2x I/O Module slots** per node (**4 I/O modules total** per appliance; up to **24 front-end ports** total: up to `16x 16/32 Gb FC`, `24x 10GBase-T/iSCSI`, `24x 10/25 GbE/iSCSI`, or `8x 100 GbE/iSCSI`).
+    - **1 GbE management** and **1 GbE service** port per node.
+  - **RAM:** **384 GB DRAM** per appliance (`192 GB` per node) + **2x mirrored NVMe NVRAM cache drives** (battery-backed write cache).
+  - **Storage & Expansion:** Base 2U enclosure with **25 × 2.5-inch NVMe bays** (`21` NVMe TLC SSD slots—`1.92 TB`, `3.84 TB`, `7.68 TB`, or `15.36 TB` SED/optional FIPS—plus `2` mirrored NVMe NVRAM drives). Expandable via up to **three 2U 24-bay NVMe expansion enclosures (`ENS24`)** up to **93 drives** (`5.90 PBe` at 5:1 DRR) per appliance, or **372 drives** (`23.60 PBe`) across a 4-appliance cluster.
+  - **Power Supply & Global Power Consumption:** Dual hot-swap redundant AC PSUs (1 per node; `1800 W` or `2100 W` AC modules, `200–240 VAC` nominal; `100–120 VAC` supported with `2100 W` and step-up transformer per configuration). Typical operating at `26°C`: `921.8 W` (`3,145 Btu/hr` max at `200 VAC`). Maximum operating at `40°C`: `1,271.3 W` (`4,338 Btu/hr` max at `200 VAC`).
+console-ports:
+  - name: Service-NodeA
+    type: usb-micro-ab
+    description: "Node A service/console port"
+  - name: Service-NodeB
+    type: usb-micro-ab
+    description: "Node B service/console port"
+power-ports:
+  - name: PSU-A
+    type: iec-60320-c20
+    maximum_draw: 1800
+    allocated_draw: 1272
+    description: "Node A hot-swap redundant AC PSU (1800W/2100W AC, 200-240 VAC)"
+  - name: PSU-B
+    type: iec-60320-c20
+    maximum_draw: 1800
+    allocated_draw: 1272
+    description: "Node B hot-swap redundant AC PSU (1800W/2100W AC, 200-240 VAC)"
+interfaces:
+  - name: MGMT-A
+    type: 1000base-t
+    mgmt_only: true
+    description: "Node A dedicated 1GbE out-of-band management port"
+  - name: MGMT-B
+    type: 1000base-t
+    mgmt_only: true
+    description: "Node B dedicated 1GbE out-of-band management port"
+  - name: SVC-A
+    type: 1000base-t
+    mgmt_only: true
+    description: "Node A 1GbE service port"
+  - name: SVC-B
+    type: 1000base-t
+    mgmt_only: true
+    description: "Node B 1GbE service port"
+module-bays:
+  - name: NodeA-Emb-4P
+    position: '0'
+    label: Node A Embedded 4-Port Card Slot (10GBase-T or 25/10GbE)
+  - name: NodeA-IOM-0
+    position: '0'
+    label: Node A I/O Module Slot 0
+  - name: NodeA-IOM-1
+    position: '1'
+    label: Node A I/O Module Slot 1
+  - name: NodeB-Emb-4P
+    position: '0'
+    label: Node B Embedded 4-Port Card Slot (10GBase-T or 25/10GbE)
+  - name: NodeB-IOM-0
+    position: '0'
+    label: Node B I/O Module Slot 0
+  - name: NodeB-IOM-1
+    position: '1'
+    label: Node B I/O Module Slot 1
+  - name: NVRAM-0
+    position: '0'
+    label: Mirrored NVMe NVRAM Cache Bay 0
+  - name: NVRAM-1
+    position: '1'
+    label: Mirrored NVMe NVRAM Cache Bay 1
+  - name: Drive-0
+    position: '0'
+    label: Front 2.5-inch NVMe Data Bay 0
+  - name: Drive-1
+    position: '1'
+    label: Front 2.5-inch NVMe Data Bay 1
+  - name: Drive-2
+    position: '2'
+    label: Front 2.5-inch NVMe Data Bay 2
+  - name: Drive-3
+    position: '3'
+    label: Front 2.5-inch NVMe Data Bay 3
+  - name: Drive-4
+    position: '4'
+    label: Front 2.5-inch NVMe Data Bay 4
+  - name: Drive-5
+    position: '5'
+    label: Front 2.5-inch NVMe Data Bay 5
+  - name: Drive-6
+    position: '6'
+    label: Front 2.5-inch NVMe Data Bay 6
+  - name: Drive-7
+    position: '7'
+    label: Front 2.5-inch NVMe Data Bay 7
+  - name: Drive-8
+    position: '8'
+    label: Front 2.5-inch NVMe Data Bay 8
+  - name: Drive-9
+    position: '9'
+    label: Front 2.5-inch NVMe Data Bay 9
+  - name: Drive-10
+    position: '10'
+    label: Front 2.5-inch NVMe Data Bay 10
+  - name: Drive-11
+    position: '11'
+    label: Front 2.5-inch NVMe Data Bay 11
+  - name: Drive-12
+    position: '12'
+    label: Front 2.5-inch NVMe Data Bay 12
+  - name: Drive-13
+    position: '13'
+    label: Front 2.5-inch NVMe Data Bay 13
+  - name: Drive-14
+    position: '14'
+    label: Front 2.5-inch NVMe Data Bay 14
+  - name: Drive-15
+    position: '15'
+    label: Front 2.5-inch NVMe Data Bay 15
+  - name: Drive-16
+    position: '16'
+    label: Front 2.5-inch NVMe Data Bay 16
+  - name: Drive-17
+    position: '17'
+    label: Front 2.5-inch NVMe Data Bay 17
+  - name: Drive-18
+    position: '18'
+    label: Front 2.5-inch NVMe Data Bay 18
+  - name: Drive-19
+    position: '19'
+    label: Front 2.5-inch NVMe Data Bay 19
+  - name: Drive-20
+    position: '20'
+    label: Front 2.5-inch NVMe Data Bay 20

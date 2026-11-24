@@ -1,0 +1,137 @@
+---
+manufacturer: Dell
+model: PowerEdge T360
+part_number: PowerEdge T360
+slug: dell-poweredge-t360
+subdevice_role: parent
+airflow: front-to-rear
+description: 'PowerEdge T360, Dell 4.5U Tower Server (1x Intel Xeon 6300/E-2400 or Pentium G7400/G7400T, 4x DDR5 ECC UDIMM up to 128GB, up to 8x 3.5"/2.5" drives, up to 4x PCIe slots, 2x 1GbE)'
+front_image: false
+rear_image: false
+u_height: 5
+is_full_depth: false
+weight: 55.34
+weight_unit: lb
+custom_fields:
+  dimensions: '4.5U Tower (382.5 mm / 15.06 in H w/ feet [369.5 mm w/o feet] x 175.0 mm / 6.89 in W x 579.72 mm / 22.82 in D w/ bezel [562.12 mm w/o bezel]; max 25.10 kg / 55.34 lb)'
+  airflow_direction: 'front-to-rear'
+  cooling_method: 'Air Cooling (up to 2 cabled fans: 1x Standard [STD] fan + 1x optional High-Performance [HPR] fan)'
+  cpu: '1x Intel Xeon 6300 series (up to 12 cores), Xeon E-2400 series (up to 8 cores, up to 95W TDP), or Pentium G7400/G7400T (up to 2 cores, up to 46W TDP)'
+  pcie: 'Up to 4x PCIe slots FH/HL (Slot 1 x8 Gen4, Slot 2 x16 Gen5, Slot 3 x1 Gen4, Slot 4 x8 Gen4; up to 1x 60W SW GPU) + 2x 1GbE LOM (BCM5720) + 1GbE dedicated iDRAC9'
+  ram: '4x DDR5 ECC UDIMM slots (unregistered ECC DDR5 UDIMM only, up to 128 GB max / 4x 32GB at up to 4400 MT/s)'
+  storage: 'Front: up to 8x 3.5" SAS/SATA (128TB/160TB), 4x 3.5" SAS/SATA (64TB), 8x 2.5" SAS/SATA w/ adapter (61.44TB), or 6x 3.5" SAS/SATA + 2x 2.5" NVMe (111.36TB) + PERC H355/H755/HBA355i/HBA355e/S160 + BOSS-N1 (HWRAID, 2x M.2 NVMe)'
+  power_supply: 'Cabled or hot-swap redundant PSUs: 450W Bronze/Platinum (100-240 VAC cabled), 600W Platinum (100-240 VAC / 240 VDC hot-swap redundant/mixed mode), or 700W Titanium (200-240 VAC / 240 VDC hot-swap redundant)'
+  global_power_consumption: 'Up to 2x 700W Titanium (or 600W/450W) PSUs; scales with Xeon 6300/E-2400/Pentium TDP (46W-95W), 4x DDR5-4400 UDIMMs, up to 8x drives, optional 60W SW GPU/PCIe cards, and up to 2 STD/HPR fans'
+  datasheet_hardware_reference: https://www.dell.com/en-in/shop/ipovw/poweredge-t360
+comments: |
+  **Dell PowerEdge T360 Verified Hardware Specifications, Spec Sheet & Technical Guide Notes:**
+
+  - **Datasheet / Hardware Reference:**
+    - [Dell PowerEdge T360 Product Page & Tech Specs](https://www.dell.com/en-in/shop/ipovw/poweredge-t360)
+    - [Dell PowerEdge T360 Technical Guide](https://www.scribd.com/document/848747142/poweredge-t360-technical-guide)
+    - [Dell PowerEdge T360 Installation and Service Manual](https://www.dell.com/support/manuals/en-us/poweredge-t360/t360_ism_pub/cooling-fan-specifications?guid=guid-c038238e-3c68-4d26-a4c5-00c174f7978c&lang=en-us)
+  - **Dimensions & Weight:** **4.5U** tower server; **382.5 mm (15.06 in)** height with feet (`369.5 mm / 14.55 in` without feet) × **175.0 mm (6.89 in)** width × **579.72 mm (22.82 in)** depth with bezel (`562.12 mm / 22.13 in` without bezel); maximum weight up to **25.10 kg (55.34 lb)**.
+  - **Airflow & Cooling Method:** **`front-to-rear`** airflow with **Air Cooling** using **up to two cabled fans**: one **Standard (STD)** fan and one optional **High-Performance (HPR)** fan.
+  - **CPU:** **One Intel Xeon 6300 series** (up to 12 cores), **Intel Xeon E-2400 series** (up to 8 cores, up to 95 W TDP, 16 integrated PCIe Gen5 lanes + 4 PCIe Gen4 lanes), or **Intel Pentium G7400/G7400T** (up to 2 cores, up to 46 W TDP).
+  - **PCIe Slots, GPUs & Networking:**
+    - Up to **4x PCIe expansion slots** (Full Height / Half Length: `Slot 1` `x8 Gen4`, `Slot 2` `x16 Gen5`, `Slot 3` `x1 Gen4`, `Slot 4` `x8 Gen4`; supports up to **1x 60 W single-width GPU** such as NVIDIA A2).
+    - **2x 1 GbE LOM** embedded ports (BCM5720) and **1 Gb dedicated iDRAC Ethernet** management port (iDRAC9 / iDRAC Direct).
+  - **RAM:** **4x DDR5 DIMM slots**, unregistered ECC DDR5 UDIMM only, up to **128 GB** maximum (`4 x 32 GB`) at speeds up to **4400 MT/s**.
+  - **Storage & Controllers:** Front bays supporting up to **8x 3.5-inch SAS/SATA HDD/SSD** (up to `128 TB` / `160 TB` per listing), up to **4x 3.5-inch SAS/SATA HDD/SSD** (up to `64 TB`), up to **8x 2.5-inch SAS/SATA HDD/SSD** with 3.5"-to-2.5" adapter (up to `61.44 TB`), or **6x 3.5" SAS/SATA + 2x 2.5" NVMe** (up to `111.36 TB`; NVMe does not support S160 or HW RAID); internal **PERC H355 Adapter, PERC H755 Adapter, HBA355i Adapter**, external **HBA355e Adapter**, software RAID **S160**, and internal boot **BOSS-N1** (`HWRAID`, `2 x M.2` NVMe SSDs) or internal USB.
+  - **Power Supply & Global Power Consumption:** Cabled or hot-swap redundant PSU options (**450 W Bronze/Platinum** cabled, **600 W Platinum** hot-swap redundant/mixed mode, and **700 W Titanium** hot-swap redundant); global power draw scales with PSU rating (up to 700 W), Xeon 6300/E-2400/Pentium TDP (46 W–95 W), up to 4x DDR5-4400 UDIMMs, up to 8x drives, optional 60 W SW GPU or PCIe cards, and up to 2 STD/HPR fans.
+console-ports:
+  - name: Front-iDRAC-Direct
+    type: usb-micro-ab
+    description: "Front 1x iDRAC Direct (Micro-AB USB) port"
+  - name: Front-USB-3.2
+    type: usb-a
+    description: "Front 1x USB 3.2 Gen1 Type-A port"
+  - name: Rear-USB-3.2-1
+    type: usb-a
+    description: "Rear USB 3.2 Gen1 Type-A port 1"
+  - name: Rear-USB-3.2-2
+    type: usb-a
+    description: "Rear USB 3.2 Gen1 Type-A port 2"
+  - name: Rear-USB-3.2-3
+    type: usb-a
+    description: "Rear USB 3.2 Gen1 Type-A port 3"
+  - name: Rear-USB-2.0-1
+    type: usb-a
+    description: "Rear USB 2.0 Type-A port 1"
+  - name: Rear-USB-2.0-2
+    type: usb-a
+    description: "Rear USB 2.0 Type-A port 2"
+  - name: Rear-USB-2.0-3
+    type: usb-a
+    description: "Rear USB 2.0 Type-A port 3"
+  - name: Rear-VGA
+    type: other
+    description: "Rear 1x VGA video console port"
+  - name: Rear-Serial
+    type: usb-micro-ab
+    description: "Rear 1x Serial console port"
+  - name: Internal-USB-3.2
+    type: usb-a
+    description: "Internal 1x USB 3.2 Gen1 Type-A port"
+power-ports:
+  - name: PSU1
+    type: iec-60320-c14
+    maximum_draw: 700
+    allocated_draw: 700
+    description: "Primary PSU Bay 1 (450W-700W AC/DC cabled or hot-swap redundant)"
+  - name: PSU2
+    type: iec-60320-c14
+    maximum_draw: 700
+    allocated_draw: 700
+    description: "Optional hot-swap redundant PSU Bay 2 (600W/700W AC/DC)"
+interfaces:
+  - name: LOM1
+    type: 1000base-t
+    description: "Rear embedded 1GbE LOM port 1 (BCM5720)"
+  - name: LOM2
+    type: 1000base-t
+    description: "Rear embedded 1GbE LOM port 2 (BCM5720)"
+  - name: iDRAC
+    type: 1000base-t
+    mgmt_only: true
+    description: "Rear dedicated 1GbE iDRAC9 out-of-band management port"
+module-bays:
+  - name: PCIe-Slot-1
+    position: '1'
+    label: PCIe Gen4 x8 FH/HL Slot 1
+  - name: PCIe-Slot-2
+    position: '2'
+    label: PCIe Gen5 x16 FH/HL Slot 2
+  - name: PCIe-Slot-3
+    position: '3'
+    label: PCIe Gen4 x1 FH/HL Slot 3
+  - name: PCIe-Slot-4
+    position: '4'
+    label: PCIe Gen4 x8 FH/HL Slot 4
+  - name: BOSS-N1
+    position: '1'
+    label: BOSS-N1 Internal Boot Module (HWRAID, 2x M.2 NVMe)
+  - name: Drive-0
+    position: '0'
+    label: Front Drive Bay 0 (3.5" or 2.5" SAS/SATA/NVMe)
+  - name: Drive-1
+    position: '1'
+    label: Front Drive Bay 1 (3.5" or 2.5" SAS/SATA/NVMe)
+  - name: Drive-2
+    position: '2'
+    label: Front Drive Bay 2 (3.5" or 2.5" SAS/SATA/NVMe)
+  - name: Drive-3
+    position: '3'
+    label: Front Drive Bay 3 (3.5" or 2.5" SAS/SATA/NVMe)
+  - name: Drive-4
+    position: '4'
+    label: Front Drive Bay 4 (3.5" or 2.5" SAS/SATA/NVMe)
+  - name: Drive-5
+    position: '5'
+    label: Front Drive Bay 5 (3.5" or 2.5" SAS/SATA/NVMe)
+  - name: Drive-6
+    position: '6'
+    label: Front Drive Bay 6 (3.5" or 2.5" SAS/SATA/NVMe)
+  - name: Drive-7
+    position: '7'
+    label: Front Drive Bay 7 (3.5" or 2.5" SAS/SATA/NVMe)

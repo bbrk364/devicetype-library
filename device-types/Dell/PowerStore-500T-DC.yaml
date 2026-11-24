@@ -1,0 +1,161 @@
+---
+manufacturer: Dell
+model: PowerStore 500T DC
+part_number: PowerStore 500T DC
+slug: dell-powerstore-500t-dc
+subdevice_role: parent
+airflow: front-to-rear
+description: 'PowerStore 500T DC, Dell 2U All-NVMe Dual-Node Storage Appliance (-39 to -72 VDC, 2x Intel Xeon CPUs / 24 cores @ 2.2 GHz, 192 GB ECC DRAM, 25x 2.5" NVMe bays, 2x Mezzanine + 4x I/O modules)'
+front_image: false
+rear_image: false
+u_height: 2
+is_full_depth: true
+weight: 82.4
+weight_unit: lb
+custom_fields:
+  dimensions: '2U (8.64 cm / 3.4 in [87.2 mm / 3.43 in] H x 44.45 cm / 17.5 in [44.72 cm / 17.61 in] W x 79.55 cm / 31.32 in D; empty 30.38 kg / 66.97 lb; full 37.4 kg / 82.4 lb)'
+  airflow_direction: 'front-to-rear'
+  cooling_method: 'Air Cooling (6 redundant fan modules per node pulling air across front drives to rear)'
+  cpu: 'Dual active/active nodes (Node A & Node B) with 2 Intel Xeon CPUs total (1 CPU per node; 24 cores total @ 2.2 GHz)'
+  pcie: '1x 4-port Mezzanine card slot (Mezz 0, optional 25GbE SFP28 / 10GbE) + 2x I/O Module slots (Slot 0 & Slot 1) per node (up to 4x I/O modules total: 32/16Gb FC, 25/10GbE, 10GBase-T) + 10GbE optical + 1GbE management per node'
+  ram: '192 GB ECC DRAM per appliance (96 GB per node; 6x 16GB DIMMs per node)'
+  storage: '25x 2.5" NVMe SSD bays in base 2U enclosure (1.92/3.84/7.68/15.36 TB NVMe TLC SED/FIPS) + 240GB M.2 boot & battery backup per node (DC power configs do not support expansion enclosures)'
+  power_supply: '2x hot-swap redundant DC PSUs (1 per node); -39 to -72 VDC; Positronics PLBH3W3M4B0A1/AA inlet; 50A fuse per PSU; +-5% current sharing'
+  global_power_consumption: '1100 W operating max (3.96 x 10^6 J/hr / 3,753 Btu/hr heat dissipation); DC line current operating max: 28.2 A @ -39 VDC, 22.9 A @ -48 VDC, 15.3 A @ -72 VDC (40 A peak inrush)'
+  datasheet_hardware_reference: https://www.dell.com/support/manuals/en-us/powerstore-500t/pwrstr-plang/power-requirements-for-powerstore-500t?guid=guid-c508c396-0089-4834-8f17-82419afb47ec&lang=en-us
+comments: |
+  **Dell PowerStore 500T DC Verified Hardware Specifications, Spec Sheet & Technical Guide Notes:**
+
+  - **Datasheet / Hardware Reference:**
+    - [Dell PowerStore Planning Guide: Power Requirements for PowerStore 500T](https://www.dell.com/support/manuals/en-us/powerstore-500t/pwrstr-plang/power-requirements-for-powerstore-500t?guid=guid-c508c396-0089-4834-8f17-82419afb47ec&lang=en-us)
+    - [Dell PowerStore Hardware Information Guide for PowerStore 500T](https://www.dell.com/support/manuals/en-uk/powerstore-500t/pwrstr-500t-hwg/node-internal-components?guid=guid-158182a0-b6a5-4b42-92a7-d7ff2d923d0a&lang=en-us)
+    - [Dell PowerStore 500 DC Spec Sheet Reference](https://www.delltechnologies.com/asset/en-gb/products/storage/technical-support/dell-powerstore-500-dc-spec-sheet.pdf)
+  - **Dimensions & Weight:** **2U** rack base enclosure (`2 NEMA units`); **8.64 cm (3.4 in)** / **87.2 mm (3.43 in)** height × **44.45 cm (17.5 in)** / **44.72 cm (17.61 in)** width × **79.55 cm (31.32 in)** depth. Empty weight: **30.38 kg (66.97 lb)**; full weight: **37.4 kg (82.4 lb)**.
+  - **Airflow & Cooling Method:** **`front-to-rear`** airflow with **Air Cooling** using integrated redundant cooling fans (**6 redundant fan modules per node** connecting to the motherboard to pull air across front NVMe drives and exhaust through the rear).
+  - **CPU:** Dual active/active nodes (`Node A` and `Node B`), each with **one Intel Xeon processor** (**2 Intel Xeon CPUs** total per appliance; **24 cores total @ 2.2 GHz** / 12 cores per node).
+  - **PCIe Slots, I/O Modules & Networking:**
+    - Each node provides **1x 4-port Mezzanine card slot** (`Mezz 0`, optional 25GbE SFP28 / 10GbE, mirrored across Node A and Node B) + **2x I/O Module slots** (`Slot 0` and `Slot 1` per node, up to 4 I/O modules per appliance supporting `32/16 Gb FC`, `25/10 GbE SFP28/SFP+`, or `10GBase-T`) + embedded `10 GbE` optical ports + dedicated `1 GbE` management port + serial/service port per node.
+  - **RAM:** **192 GB ECC DRAM** per appliance (`96 GB` per node; six 288-pin DIMM sockets with six 16 GB DIMMs per node).
+  - **Storage & Controllers:** Base 2U enclosure with **25x 2.5-inch NVMe SSD slots** (`1.92 TB`, `3.84 TB`, `7.68 TB`, or `15.36 TB` NVMe TLC SED/FIPS SSDs; dual-ported NVMe SSDs used for cache without dedicated NVRAM drives), plus internal `240 GB` M.2 boot module and internal battery backup module per node. DC power configurations do not support NVMe expansion enclosures.
+  - **Power Supply & Global Power Consumption:** Dual hot-swap redundant **DC PSUs** (1 per node): DC line voltage `-39 to -72 VDC`; DC line current operating maximum `28.2 A` max at `-39 VDC`, `22.9 A` max at `-48 VDC`, `15.3 A` max at `-72 VDC`; operating maximum power consumption **1100 W** (`3.96 × 10^6 J/hr` / `3,753 Btu/hr` heat dissipation); DC inlet type `Positronics PLBH3W3M4B0A1/AA`; maximum inrush current `40 A` peak; DC protection `50 A` fuse per power supply; ride-through time `1 ms` min at `-50 V` input; current sharing `±5%` of full load.
+console-ports:
+  - name: Service-NodeA
+    type: usb-micro-ab
+    description: "Node A service/console port"
+  - name: Service-NodeB
+    type: usb-micro-ab
+    description: "Node B service/console port"
+power-ports:
+  - name: PSU-A-DC
+    type: dc-terminal
+    maximum_draw: 1100
+    allocated_draw: 1100
+    description: "Node A hot-swap redundant DC PSU (-39 to -72 VDC; Positronics PLBH3W3M4B0A1/AA)"
+  - name: PSU-B-DC
+    type: dc-terminal
+    maximum_draw: 1100
+    allocated_draw: 1100
+    description: "Node B hot-swap redundant DC PSU (-39 to -72 VDC; Positronics PLBH3W3M4B0A1/AA)"
+interfaces:
+  - name: MGMT-A
+    type: 1000base-t
+    mgmt_only: true
+    description: "Node A dedicated 1GbE out-of-band management port"
+  - name: MGMT-B
+    type: 1000base-t
+    mgmt_only: true
+    description: "Node B dedicated 1GbE out-of-band management port"
+module-bays:
+  - name: NodeA-Mezz-0
+    position: '0'
+    label: Node A 4-Port Mezzanine Card Slot (Mezz 0)
+  - name: NodeA-IOM-0
+    position: '0'
+    label: Node A I/O Module Slot 0
+  - name: NodeA-IOM-1
+    position: '1'
+    label: Node A I/O Module Slot 1
+  - name: NodeB-Mezz-0
+    position: '0'
+    label: Node B 4-Port Mezzanine Card Slot (Mezz 0)
+  - name: NodeB-IOM-0
+    position: '0'
+    label: Node B I/O Module Slot 0
+  - name: NodeB-IOM-1
+    position: '1'
+    label: Node B I/O Module Slot 1
+  - name: Drive-0
+    position: '0'
+    label: Front 2.5-inch NVMe Bay 0
+  - name: Drive-1
+    position: '1'
+    label: Front 2.5-inch NVMe Bay 1
+  - name: Drive-2
+    position: '2'
+    label: Front 2.5-inch NVMe Bay 2
+  - name: Drive-3
+    position: '3'
+    label: Front 2.5-inch NVMe Bay 3
+  - name: Drive-4
+    position: '4'
+    label: Front 2.5-inch NVMe Bay 4
+  - name: Drive-5
+    position: '5'
+    label: Front 2.5-inch NVMe Bay 5
+  - name: Drive-6
+    position: '6'
+    label: Front 2.5-inch NVMe Bay 6
+  - name: Drive-7
+    position: '7'
+    label: Front 2.5-inch NVMe Bay 7
+  - name: Drive-8
+    position: '8'
+    label: Front 2.5-inch NVMe Bay 8
+  - name: Drive-9
+    position: '9'
+    label: Front 2.5-inch NVMe Bay 9
+  - name: Drive-10
+    position: '10'
+    label: Front 2.5-inch NVMe Bay 10
+  - name: Drive-11
+    position: '11'
+    label: Front 2.5-inch NVMe Bay 11
+  - name: Drive-12
+    position: '12'
+    label: Front 2.5-inch NVMe Bay 12
+  - name: Drive-13
+    position: '13'
+    label: Front 2.5-inch NVMe Bay 13
+  - name: Drive-14
+    position: '14'
+    label: Front 2.5-inch NVMe Bay 14
+  - name: Drive-15
+    position: '15'
+    label: Front 2.5-inch NVMe Bay 15
+  - name: Drive-16
+    position: '16'
+    label: Front 2.5-inch NVMe Bay 16
+  - name: Drive-17
+    position: '17'
+    label: Front 2.5-inch NVMe Bay 17
+  - name: Drive-18
+    position: '18'
+    label: Front 2.5-inch NVMe Bay 18
+  - name: Drive-19
+    position: '19'
+    label: Front 2.5-inch NVMe Bay 19
+  - name: Drive-20
+    position: '20'
+    label: Front 2.5-inch NVMe Bay 20
+  - name: Drive-21
+    position: '21'
+    label: Front 2.5-inch NVMe Bay 21
+  - name: Drive-22
+    position: '22'
+    label: Front 2.5-inch NVMe Bay 22
+  - name: Drive-23
+    position: '23'
+    label: Front 2.5-inch NVMe Bay 23
+  - name: Drive-24
+    position: '24'
+    label: Front 2.5-inch NVMe Bay 24

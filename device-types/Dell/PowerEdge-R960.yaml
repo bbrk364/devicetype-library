@@ -1,0 +1,168 @@
+---
+manufacturer: Dell
+model: PowerEdge R960
+part_number: PowerEdge R960
+slug: dell-poweredge-r960
+subdevice_role: parent
+airflow: front-to-rear
+description: 'PowerEdge R960, Dell 4U Quad-Socket Scale-Up Rack Server (Up to 4x 4th/5th Gen Intel Xeon Scalable up to 64c/socket, 64x DDR5 up to 16TB, up to 32x 2.5" or 16x E3.S drives, up to 12x PCIe Gen5 x16)'
+front_image: false
+rear_image: false
+u_height: 4
+is_full_depth: true
+weight: 132.72
+weight_unit: lb
+custom_fields:
+  dimensions: '4U (174.3 mm / 6.86 in H x 482.0 mm / 18.97 in W x 883.195 mm / 34.77 in D w/ bezel; 869.195 mm / 34.22 in w/o bezel; up to 60.2 kg / 132.72 lb)'
+  airflow_direction: 'front-to-rear (Smart Flow + N+1 hot-plug fan redundancy)'
+  cooling_method: 'Air Cooling standard (up to 6 sets / dual-fan modules of hot-plug STD fans) or Optional Direct Liquid Cooling (DLC w/ rack manifold & CDU)'
+  cpu: 'Up to 4x 4th Gen or 5th Gen Intel Xeon Scalable processors (up to 60c/CPU on 4th Gen / up to 64c/CPU on 5th Gen, up to 350W max TDP, up to 4 UPI links 12.8-16 GT/s, 80 PCIe 5.0 lanes/CPU)'
+  pcie: 'Up to 12x PCIe Gen5 x16 slots (Slots 1-12 per riser; FH/HL, FH/FL, LP/HL & DW GPU slots 3, 6, 8, 11; up to 4x 400W DW or 8x 75W SW GPUs) + 1x OCP 3.0 (Gen4 x16, up to 100GbE) + optional 2x 1GbE LOM (BCM5720) + 1GbE iDRAC9'
+  ram: '64x DDR5 ECC RDIMM slots (16/CPU, 8 channels x 2 DPC, up to 16 TB max / 64x 256GB at up to 4800 MT/s 1 DPC / 4400 MT/s 2 DPC)'
+  storage: 'Front: up to 8x/16x/32x 2.5" SAS4/SATA (491.52TB), 24x 2.5" NVMe (368.64TB), 16x 2.5" SAS4/SATA + 8x 2.5" NVMe (368.64TB), or 16x E3.S Gen5 NVMe (incl. 16x E3.S + 8x 2.5" SAS/SATA) + PERC H355/H755/H965i/H965e/HBA355i/HBA355e/HBA465i/HBA465e/S160 + BOSS-N1 (2x M.2 NVMe HWRAID)'
+  power_supply: 'Up to 4x (2+2) hot-swap redundant PSUs (60mm & 86mm): 1100W/1800W/2800W Titanium, 1400W/2400W Platinum (AC/HVDC), or 1100W LVDC (-48 to -60 VDC)'
+  global_power_consumption: 'Up to 4x (2+2) 2800W Titanium PSUs; scales with 2-CPU or 4-CPU Xeon Scalable TDP (up to 350W/CPU), 64x DDR5 DIMMs, front 2.5"/E3.S drives, up to 4x 400W DW GPUs or 12x Gen5 PCIe/OCP cards, and up to 6 STD dual-fan modules or DLC'
+  datasheet_hardware_reference: https://cdn.accentuate.io/8866202681656/8161139785813/dell-poweredge-r960-technical-guide-v1783449323919.pdf
+comments: |
+  **Dell PowerEdge R960 Verified Hardware Specifications, Spec Sheet & Technical Guide Notes:**
+
+  - **Datasheet / Hardware Reference:**
+    - [Dell PowerEdge R960 Technical Guide](https://cdn.accentuate.io/8866202681656/8161139785813/dell-poweredge-r960-technical-guide-v1783449323919.pdf)
+    - [Dell PowerEdge R960 Installation and Service Manual](https://www.dell.com/support/manuals/en-us/poweredge-r960/per960_ism_pub/technical-specifications?guid=guid-94e9da8c-ba80-4275-9c3b-2790a62dccfb&lang=en-us)
+    - [Dell PowerEdge R960 Specs & Configurations](https://www.servnetuk.com/datasheet/dell-poweredge-r960)
+  - **Dimensions & Weight:** **4U** four-socket rack server; **174.3 mm (6.86 in)** height × **482.0 mm (18.97 in)** width across rack ears × **883.195 mm (34.77 in)** depth with bezel / **869.195 mm (34.22 in)** depth without bezel; reference weight up to **60.2 kg (132.72 lb)** fully populated.
+  - **Airflow & Cooling Method:** **`front-to-rear`** airflow (Smart Flow drive configurations) with **Air Cooling** standard (**up to six sets / dual-fan modules** of hot-plug Standard [STD] fans with `N+1` redundancy) or optional **Direct Liquid Cooling (DLC)** (requires rack manifolds and a cooling distribution unit [CDU] for applicable high-TDP configurations).
+  - **CPU:** **Up to four 4th Generation or 5th Generation Intel Xeon Scalable processors** (up to **60 cores** per socket on 4th Gen / up to **240 cores** total; up to **64 cores** per socket on 5th Gen; up to **350 W** max TDP per SKU; up to 4 UPI links per CPU at `12.8 / 14.4 / 16 GT/s`; 80 PCIe 5.0 lanes per CPU).
+  - **PCIe Slots, GPUs & Networking:**
+    - Up to **12x PCIe Gen5 expansion slots** (`x16` connectors; riser-dependent across `Slots 1–12`—including FH/HL, FH/FL, LP/HL, and double-width GPU slots such as `Slots 3, 6, 8, 11`; supports up to **4x 400 W double-wide** or **8x 75 W single-width** GPUs on supported risers).
+    - **1x optional OCP NIC 3.0** slot (`Gen4 x16` / up to 4 ports / up to 100 GbE), **optional 2x 1 GbE LOM** (BCM5720; supports LOM, OCP 3.0, or both), and **1 Gb dedicated iDRAC Ethernet** port (iDRAC9 / iDRAC Direct).
+  - **RAM:** **64x DDR5 DIMM slots** (16 per processor; 8 memory channels × 2 DIMMs per channel), registered ECC DDR5 RDIMM only, up to **16 TB** maximum (`64 x 256 GB`) at speeds up to **4800 MT/s** (1 DPC) / **4400 MT/s** (2 DPC).
+  - **Storage & Controllers:** Front bays supporting up to **8x / 16x / 32x 2.5-inch SAS/SATA** (up to `491.52 TB`), up to **24x 2.5-inch NVMe** (up to `368.64 TB`), mixed **16x 2.5-inch SAS/SATA + 8x 2.5-inch NVMe** (up to `368.64 TB`), or **16x EDSFF E3.S Gen5 NVMe** (including `16x E3.S + 8x 2.5" SAS/SATA` layouts). Internal RAID/HBA: **PERC H355, H755, H965i**, **HBA355i, HBA465i**, external **H965e, HBA355e, HBA465e**, software RAID **S160**, and internal boot **BOSS-N1** (`HWRAID`, `2 x M.2` NVMe SSDs) or USB.
+  - **Power Supply & Global Power Consumption:** Up to **four hot-swap redundant (`2+2`) PSUs** (**1100 W / 1800 W / 2800 W Titanium**, **1400 W / 2400 W Platinum**, and **1100 W LVDC -48 to -60 VDC**); global draw scales with `2+2` PSU configuration, socket/DIMM/drive population, GPUs/PCIe/OCP cards, and up to 6 STD dual-fan modules or DLC.
+console-ports:
+  - name: Front-iDRAC-Direct
+    type: usb-micro-ab
+    description: "Front 1x iDRAC Direct (Micro-AB USB) port"
+  - name: Front-USB-2.0
+    type: usb-a
+    description: "Front 1x USB 2.0 Type-A port"
+  - name: Front-VGA
+    type: other
+    description: "Front 1x VGA video console port"
+  - name: Rear-USB-2.0
+    type: usb-a
+    description: "Rear 1x USB 2.0 Type-A port"
+  - name: Rear-USB-3.0
+    type: usb-a
+    description: "Rear 1x USB 3.0 Type-A port"
+  - name: Rear-VGA
+    type: other
+    description: "Rear 1x VGA video console port"
+  - name: Rear-VGA-DLC
+    type: other
+    description: "Optional rear VGA port (for Direct Liquid Cooling configuration)"
+  - name: Rear-Serial
+    type: usb-micro-ab
+    description: "Optional rear serial console port (STD RIO board)"
+  - name: Internal-USB-3.0
+    type: usb-a
+    description: "Optional internal 1x USB 3.0 Type-A port"
+power-ports:
+  - name: PSU1
+    type: iec-60320-c20
+    maximum_draw: 2800
+    allocated_draw: 2800
+    description: "2+2 hot-swap redundant PSU Bay 1 (1100W-2800W AC/HVDC or 1100W -48 to -60VDC)"
+  - name: PSU2
+    type: iec-60320-c20
+    maximum_draw: 2800
+    allocated_draw: 2800
+    description: "2+2 hot-swap redundant PSU Bay 2 (1100W-2800W AC/HVDC or 1100W -48 to -60VDC)"
+  - name: PSU3
+    type: iec-60320-c20
+    maximum_draw: 2800
+    allocated_draw: 2800
+    description: "2+2 hot-swap redundant PSU Bay 3 (1100W-2800W AC/HVDC or 1100W -48 to -60VDC)"
+  - name: PSU4
+    type: iec-60320-c20
+    maximum_draw: 2800
+    allocated_draw: 2800
+    description: "2+2 hot-swap redundant PSU Bay 4 (1100W-2800W AC/HVDC or 1100W -48 to -60VDC)"
+interfaces:
+  - name: LOM1
+    type: 1000base-t
+    description: "Optional embedded 1GbE LOM port 1 (BCM5720)"
+  - name: LOM2
+    type: 1000base-t
+    description: "Optional embedded 1GbE LOM port 2 (BCM5720)"
+  - name: iDRAC
+    type: 1000base-t
+    mgmt_only: true
+    description: "Dedicated rear 1GbE iDRAC9 out-of-band management Ethernet port"
+module-bays:
+  - name: OCP-3.0
+    position: '1'
+    label: OCP NIC 3.0 Slot (Gen4 x16, up to 100GbE)
+  - name: PCIe-Slot-1
+    position: '1'
+    label: PCIe Gen5 x16 FH/HL or FH/FL Slot 1
+  - name: PCIe-Slot-2
+    position: '2'
+    label: PCIe Gen5 x16 FH/HL Slot 2
+  - name: PCIe-Slot-3
+    position: '3'
+    label: PCIe Gen5 x16 FH/HL or FH/FL DW Slot 3
+  - name: PCIe-Slot-4
+    position: '4'
+    label: PCIe Gen5 x16 LP/HL Slot 4
+  - name: PCIe-Slot-5
+    position: '5'
+    label: PCIe Gen5 x16 LP/HL Slot 5
+  - name: PCIe-Slot-6
+    position: '6'
+    label: PCIe Gen5 x16 FH/HL or FH/FL DW Slot 6
+  - name: PCIe-Slot-7
+    position: '7'
+    label: PCIe Gen5 x16 FH/HL Slot 7
+  - name: PCIe-Slot-8
+    position: '8'
+    label: PCIe Gen5 x16 FH/HL or FH/FL DW Slot 8
+  - name: PCIe-Slot-9
+    position: '9'
+    label: PCIe Gen5 x16 LP/HL Slot 9
+  - name: PCIe-Slot-10
+    position: '10'
+    label: PCIe Gen5 x16 FH/HL or FH/FL Slot 10
+  - name: PCIe-Slot-11
+    position: '11'
+    label: PCIe Gen5 x16 FH/HL or FH/FL DW Slot 11
+  - name: PCIe-Slot-12
+    position: '12'
+    label: PCIe Gen5 x16 FH/HL Slot 12
+  - name: BOSS-N1
+    position: '1'
+    label: BOSS-N1 Boot Module (HWRAID, 2x M.2 NVMe)
+  - name: Drive-0
+    position: '0'
+    label: Front Drive Bay 0 (2.5" SAS/SATA/NVMe or E3.S)
+  - name: Drive-1
+    position: '1'
+    label: Front Drive Bay 1 (2.5" SAS/SATA/NVMe or E3.S)
+  - name: Drive-2
+    position: '2'
+    label: Front Drive Bay 2 (2.5" SAS/SATA/NVMe or E3.S)
+  - name: Drive-3
+    position: '3'
+    label: Front Drive Bay 3 (2.5" SAS/SATA/NVMe or E3.S)
+  - name: Drive-4
+    position: '4'
+    label: Front Drive Bay 4 (2.5" SAS/SATA/NVMe or E3.S)
+  - name: Drive-5
+    position: '5'
+    label: Front Drive Bay 5 (2.5" SAS/SATA/NVMe or E3.S)
+  - name: Drive-6
+    position: '6'
+    label: Front Drive Bay 6 (2.5" SAS/SATA/NVMe or E3.S)
+  - name: Drive-7
+    position: '7'
+    label: Front Drive Bay 7 (2.5" SAS/SATA/NVMe or E3.S)

@@ -1,0 +1,142 @@
+---
+manufacturer: Dell
+model: PowerEdge R860
+part_number: PowerEdge R860
+slug: dell-poweredge-r860
+subdevice_role: parent
+airflow: front-to-rear
+description: 'PowerEdge R860, Dell 2U Quad-Socket Scale-Up Rack Server (Up to 4x 4th/5th Gen Intel Xeon Scalable up to 256c total, 64x DDR5 up to 16TB, up to 24x 2.5" or 8x E3.S drives, up to 8x PCIe Gen5)'
+front_image: false
+rear_image: false
+u_height: 2
+is_full_depth: true
+weight: 94.73
+weight_unit: lb
+custom_fields:
+  dimensions: '2U (86.8 mm / 3.41 in H x 482.0 mm / 18.97 in W x 883.2 mm / 34.77 in D w/ bezel; 869.2 mm / 34.22 in w/o bezel; up to 42.97 kg / 94.73 lb)'
+  airflow_direction: 'front-to-rear (N+1 hot-plug fan redundancy)'
+  cooling_method: 'Air Cooling standard (up to 6 sets of dual-rotor hot-plug fans) or Optional Direct Liquid Cooling (DLC w/ rack manifold & CDU)'
+  cpu: 'Up to 4x 4th Gen or 5th Gen Intel Xeon Scalable processors (up to 60c/CPU on 4th Gen / up to 64c/CPU on 5th Gen, up to 350W max TDP, up to 4 UPI links, 80 PCIe 5.0 lanes/CPU)'
+  pcie: 'Up to 8x PCIe slots (up to 8x PCIe Gen5 x16 FH/HL in 4-CPU riser config or 4x Gen4 x8 in 2-CPU entry riser config; slot-to-NUMA dependent) + 1x OCP 3.0 (up to 100GbE) + optional 2x 1GbE LOM (BCM5720) + 1GbE iDRAC9'
+  ram: '64x DDR5 ECC RDIMM slots (16/CPU, up to 16 TB max / 64x 256GB; up to 4800 MT/s 1 DPC / 4400 MT/s 2 DPC on 4th Gen, up to 5600 MT/s on supported 5th Gen SKUs)'
+  storage: 'Front: up to 8x/16x/24x 2.5" SAS/SATA/NVMe (incl. 16x SAS/SATA + 8x NVMe) or 8x EDSFF E3.S Gen5 NVMe + Rear up to 2x 2.5" SAS/SATA/NVMe or 4x E3.S + PERC H355/H755/H965i/H965e/HBA355e/HBA465/S160 + BOSS-N1 (2x M.2 NVMe HWRAID)'
+  power_supply: '1+1 hot-swap redundant PSUs (60mm & 86mm options per SKU): 1100W/1800W/2800W Titanium, 1400W/2400W Platinum (AC/HVDC)'
+  global_power_consumption: 'Up to 2x 2800W Titanium PSUs (1+1 redundant); scales with up to 4x Xeon Scalable CPUs (up to 350W TDP each), 64x DDR5 DIMMs, front/rear drives, OCP 3.0 / PCIe cards, and up to 6 dual-rotor fan sets or DLC'
+  datasheet_hardware_reference: https://26327232.fs1.hubspotusercontent-eu1.net/hubfs/26327232/poweredge-r860-technical-guide.pdf
+comments: |
+  **Dell PowerEdge R860 Verified Hardware Specifications, Spec Sheet & Technical Guide Notes:**
+
+  - **Datasheet / Hardware Reference:**
+    - [Dell PowerEdge R860 Technical Guide](https://26327232.fs1.hubspotusercontent-eu1.net/hubfs/26327232/poweredge-r860-technical-guide.pdf)
+    - [Dell PowerEdge R860 Spec Sheet](https://www.xbyte.com/document/dell-poweredge-r860-spec-sheet)
+  - **Dimensions & Weight:** **2U** four-socket rack server; **86.8 mm (3.41 in)** height × **482.0 mm (18.97 in)** width across rack ears × **883.2 mm (34.77 in)** depth with bezel / **869.2 mm (34.22 in)** depth without bezel; reference weight up to **42.97 kg (94.73 lb)** fully populated (`13.09 kg / 28.85 lb` without drives and PSUs).
+  - **Airflow & Cooling Method:** **`front-to-rear`** airflow with **Air Cooling** standard (**up to 6 sets of dual-rotor hot-plug fans** with `N+1` redundancy) or optional **Direct Liquid Cooling (DLC)** (requires rack manifolds and a cooling distribution unit [CDU] for applicable high-TDP configurations).
+  - **CPU:** **Up to four 4th Generation or 5th Generation Intel Xeon Scalable processors** (up to **60 cores** per socket / `240 cores` total on 4th Gen; up to **64 cores** per socket / `256 cores` total on 5th Gen; up to **350 W** max TDP per SKU; up to 4 UPI links per CPU at `12.8 / 14.4 / 16 GT/s`; 80 PCIe 5.0 lanes per CPU).
+  - **PCIe Slots & Networking:**
+    - Up to **8x PCIe expansion slots** (riser-dependent across sockets 1–4: up to `8 x PCIe Gen5 x16 [FH/HL]` in full 4-socket riser configurations, or `4 x PCIe Gen4 x8` in 2-CPU entry riser configurations).
+    - **1x OCP NIC 3.0** mezzanine slot (up to 100 GbE, up to 4 ports), optional **2x 1 GbE LOM** (Broadcom BCM5720; LOM and OCP 3.0 can coexist), and **1 Gb dedicated iDRAC Ethernet** port (iDRAC9 / iDRAC Direct).
+  - **RAM:** **64x DDR5 DIMM slots** (16 per processor), registered ECC DDR5 RDIMM only, up to **16 TB** maximum (`64 x 256 GB`). Speeds up to **4800 MT/s** at 1 DPC (`4400 MT/s` at 2 DPC) on 4th Gen Xeon Scalable, and up to **5600 MT/s** on supported 5th Gen Xeon Scalable configurations.
+  - **Storage & Controllers:** Front bays supporting up to **8x / 16x / 24x 2.5-inch SAS/SATA/NVMe** (including `16 x SAS/SATA + 8 x NVMe` mixed layouts) or **8x EDSFF E3.S Gen5 NVMe**, plus optional **rear bays** up to **2x 2.5-inch SAS/SATA/NVMe** or **4x EDSFF E3.S Gen5 NVMe**. Internal RAID/HBA: **PERC H355, H755, H965i**, external **H965e, HBA355e, HBA465**, software RAID **S160**, and internal boot **BOSS-N1** (`HWRAID`, `2 x M.2` NVMe).
+  - **Power Supply & Global Power Consumption:** Redundant (`1+1`) hot-swap PSUs (**1100 W Titanium**, **1400 W Platinum**, **1800 W Titanium**, **2400 W Platinum**, and **2800 W Titanium** AC/HVDC options across 60 mm and 86 mm PSU form factors per SKU); global draw scales with PSU rating, socket/DIMM/drive population, OCP/PCIe cards, and fan/DLC cooling load.
+console-ports:
+  - name: Front-iDRAC-Direct
+    type: usb-micro-ab
+    description: "Front 1x iDRAC Direct (Micro-AB USB) port"
+  - name: Front-USB-2.0
+    type: usb-a
+    description: "Front 1x USB 2.0 Type-A port"
+  - name: Front-VGA
+    type: other
+    description: "Front 1x VGA video console port"
+  - name: Rear-USB-2.0
+    type: usb-a
+    description: "Rear 1x USB 2.0 Type-A port"
+  - name: Rear-USB-3.0
+    type: usb-a
+    description: "Rear 1x USB 3.0 Type-A port"
+  - name: Rear-VGA-DLC
+    type: other
+    description: "Optional rear VGA port (for Direct Liquid Cooling configuration)"
+  - name: Rear-Serial
+    type: usb-micro-ab
+    description: "Optional rear serial console port (STD RIO board)"
+  - name: Internal-USB-3.0
+    type: usb-a
+    description: "Internal 1x USB 3.0 Type-A port"
+power-ports:
+  - name: PSU1
+    type: iec-60320-c20
+    maximum_draw: 2800
+    allocated_draw: 2800
+    description: "1+1 hot-swap redundant PSU Bay 1 (1100W-2800W AC/HVDC per SKU)"
+  - name: PSU2
+    type: iec-60320-c20
+    maximum_draw: 2800
+    allocated_draw: 2800
+    description: "1+1 hot-swap redundant PSU Bay 2 (1100W-2800W AC/HVDC per SKU)"
+interfaces:
+  - name: LOM1
+    type: 1000base-t
+    description: "Optional embedded 1GbE LOM port 1 (BCM5720)"
+  - name: LOM2
+    type: 1000base-t
+    description: "Optional embedded 1GbE LOM port 2 (BCM5720)"
+  - name: iDRAC
+    type: 1000base-t
+    mgmt_only: true
+    description: "Dedicated rear 1GbE iDRAC9 out-of-band management Ethernet port"
+module-bays:
+  - name: OCP-3.0
+    position: '1'
+    label: OCP NIC 3.0 Slot (up to 100GbE)
+  - name: PCIe-Slot-1
+    position: '1'
+    label: PCIe Gen5 x16 FH/HL Slot 1
+  - name: PCIe-Slot-2
+    position: '2'
+    label: PCIe Gen5 x16 FH/HL Slot 2
+  - name: PCIe-Slot-3
+    position: '3'
+    label: PCIe Gen5 x16 FH/HL Slot 3
+  - name: PCIe-Slot-4
+    position: '4'
+    label: PCIe Gen5 x16 FH/HL Slot 4
+  - name: PCIe-Slot-5
+    position: '5'
+    label: PCIe Gen5 x16 FH/HL Slot 5
+  - name: PCIe-Slot-6
+    position: '6'
+    label: PCIe Gen5 x16 FH/HL Slot 6
+  - name: PCIe-Slot-7
+    position: '7'
+    label: PCIe Gen5 x16 FH/HL Slot 7
+  - name: PCIe-Slot-8
+    position: '8'
+    label: PCIe Gen5 x16 FH/HL Slot 8
+  - name: BOSS-N1
+    position: '1'
+    label: BOSS-N1 Boot Module (HWRAID, 2x M.2 NVMe)
+  - name: Drive-0
+    position: '0'
+    label: Front Drive Bay 0 (2.5" SAS/SATA/NVMe or E3.S)
+  - name: Drive-1
+    position: '1'
+    label: Front Drive Bay 1 (2.5" SAS/SATA/NVMe or E3.S)
+  - name: Drive-2
+    position: '2'
+    label: Front Drive Bay 2 (2.5" SAS/SATA/NVMe or E3.S)
+  - name: Drive-3
+    position: '3'
+    label: Front Drive Bay 3 (2.5" SAS/SATA/NVMe or E3.S)
+  - name: Drive-4
+    position: '4'
+    label: Front Drive Bay 4 (2.5" SAS/SATA/NVMe or E3.S)
+  - name: Drive-5
+    position: '5'
+    label: Front Drive Bay 5 (2.5" SAS/SATA/NVMe or E3.S)
+  - name: Drive-6
+    position: '6'
+    label: Front Drive Bay 6 (2.5" SAS/SATA/NVMe or E3.S)
+  - name: Drive-7
+    position: '7'
+    label: Front Drive Bay 7 (2.5" SAS/SATA/NVMe or E3.S)

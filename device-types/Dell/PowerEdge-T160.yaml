@@ -1,0 +1,117 @@
+---
+manufacturer: Dell
+model: PowerEdge T160
+part_number: PowerEdge T160
+slug: dell-poweredge-t160
+subdevice_role: parent
+airflow: front-to-rear
+description: 'PowerEdge T160, Dell 3U Compact Tower Server (1x Intel Xeon 6300/E-2400 or Pentium G7400/G7400T, 4x DDR5 ECC UDIMM up to 128GB, up to 3x 3.5" + 2x 2.5" drives, 2x PCIe Gen4, 2x 1GbE)'
+front_image: false
+rear_image: false
+u_height: 3
+is_full_depth: false
+weight: 25.66
+weight_unit: lb
+custom_fields:
+  dimensions: '3U Tower (332.5 mm / 13.09 in H w/ feet [329.5 mm w/o feet] x 132.52 mm / 5.21 in W x 408.8 mm / 16.09 in D w/ bezel [403.8 mm w/o bezel]; 11.64 kg / 25.66 lb populated)'
+  airflow_direction: 'front-to-rear'
+  cooling_method: 'Air Cooling (1x Standard [STD] fan + 1x optional High-Performance [HPR] PCIe fan; up to 2 cabled fans + filter bezel)'
+  cpu: '1x Intel Xeon 6300 series, Xeon E-2400 series (up to 8 cores, up to 95W TDP), or Pentium G7400/G7400T (up to 2 cores, up to 46W TDP)'
+  pcie: 'Up to 2x onboard PCIe Gen4 slots (Slot 1: 1x8 connector w/ x4 Gen4 HH/HL; Slot 2: 1x16 connector w/ x16 Gen4 HH/HL; dedicated BOSS-N1 slot) + 2x 1GbE LOM (BCM5720) + 1GbE iDRAC9'
+  ram: '4x DDR5 ECC UDIMM slots (unregistered ECC DDR5 UDIMM only, up to 128 GB max / 4x 32GB at up to 4400 MT/s)'
+  storage: 'Front cabled: up to 3x 3.5" SAS/SATA (48TB max) or 3x 3.5" + 2x 2.5" SAS/SATA/NVMe (63.36TB max) + PERC H355/H755/HBA355i/HBA355e/S160 + BOSS-N1 (HWRAID, 2x M.2 NVMe) or internal USB'
+  power_supply: 'Single cabled AC PSU (100-240 VAC): 300W Bronze (1,250 BTU/hr) or 500W Platinum (1,920 BTU/hr)'
+  global_power_consumption: 'Up to 500W Platinum (or 300W Bronze) single cabled AC PSU; scales with Xeon 6300/E-2400/Pentium TDP (46W-95W), 4x DDR5 UDIMMs, cabled 3.5"/2.5" drives, PCIe Gen4 cards, and STD/HPR fans'
+  datasheet_hardware_reference: https://servermall.com/upload/iblock/697/vcdiij5uz7r0dhshgal7zrm3qgrtp8jf/poweredge_t160_technical_guide.pdf
+comments: |
+  **Dell PowerEdge T160 Verified Hardware Specifications, Spec Sheet & Technical Guide Notes:**
+
+  - **Datasheet / Hardware Reference:**
+    - [Dell PowerEdge T160 Technical Guide](https://servermall.com/upload/iblock/697/vcdiij5uz7r0dhshgal7zrm3qgrtp8jf/poweredge_t160_technical_guide.pdf)
+    - [Dell PowerEdge T160 Spec Sheet](https://www.xbyte.com/document/dell-poweredge-t160-spec-sheet)
+    - [Dell PowerEdge T160 Installation and Service Manual](https://www.dell.com/support/manuals/en-lk/poweredge-t160/t160_ism_pub/dell-poweredge-t160-system-overview?guid=guid-82466e07-18e7-4550-bc64-ff0638ab15af&lang=en-us)
+  - **Dimensions & Weight:** **3U** compact tower server (sub-17L chassis); **332.5 mm (13.09 in)** height with feet (`329.5 mm / 12.97 in` without feet) × **132.52 mm (5.21 in)** width × **408.8 mm (16.09 in)** depth with filter bezel (`403.8 mm / 15.89 in` without bezel); reference weight **11.64 kg (25.66 lb)** fully populated (`6.31 kg` without drives and PSU).
+  - **Airflow & Cooling Method:** **`front-to-rear`** airflow with **Air Cooling** using **one Standard (STD) fan** and **one optional High-Performance (HPR) PCIe fan** (up to two cabled fans total) + filter bezel.
+  - **CPU:** **One Intel Xeon 6300 series**, **Intel Xeon E-2400 series** (up to 8 cores, up to 95 W TDP), or **Intel Pentium G7400/G7400T** (up to 2 cores, up to 46 W TDP).
+  - **PCIe Slots & Networking:**
+    - Up to **2x onboard PCIe Gen4 expansion slots** (`Slot 1`: `1 x8` connector with `x4` PCIe Gen4 bandwidth, Half Height / Half Length; `Slot 2`: `1 x16` connector with `x16` PCIe Gen4 bandwidth, Half Height / Half Length; dedicated internal slot for `BOSS-N1`).
+    - **2x 1 GbE LOM** embedded ports (Broadcom BCM5720) and **1 Gb dedicated iDRAC Ethernet** port (iDRAC9 / iDRAC Direct).
+  - **RAM:** **4x DDR5 DIMM slots**, unregistered ECC DDR5 UDIMM only, up to **128 GB** maximum (`4 x 32 GB`) at speeds up to **4400 MT/s**.
+  - **Storage & Controllers:** Cabled front drive bays supporting up to **3x 3.5-inch SAS/SATA HDD/SSD** (up to `48 TB` max) or up to **3x 3.5-inch + 2x 2.5-inch SAS/SATA HDD/SSD** (or `3x 3.5" SATA + 2x 2.5" NVMe` direct attach; up to `63.36 TB` max); internal **PERC H355 Adapter, PERC H755 Adapter, HBA355i Adapter**, external **HBA355e Adapter**, software RAID **S160**, and internal boot **BOSS-N1** (`HWRAID`, `2 x M.2` NVMe SSDs) or internal USB.
+  - **Power Supply & Global Power Consumption:** Single non-redundant cabled AC power supply (`100–240 VAC`): **300 W Bronze** (`1,250 BTU/hr`) or **500 W Platinum** (`1,920 BTU/hr`); global power draw scales with PSU rating, CPU TDP (46 W–95 W), 4x DDR5 UDIMMs, cabled drives, PCIe Gen4 cards, and STD/HPR fans.
+console-ports:
+  - name: Front-iDRAC-Direct
+    type: usb-micro-ab
+    description: "Front 1x iDRAC Direct (Micro-AB USB) port"
+  - name: Front-USB-3.2
+    type: usb-a
+    description: "Front 1x USB 3.2 Gen1 Type-A port"
+  - name: Rear-USB-3.2-1
+    type: usb-a
+    description: "Rear USB 3.2 Gen1 Type-A port 1"
+  - name: Rear-USB-3.2-2
+    type: usb-a
+    description: "Rear USB 3.2 Gen1 Type-A port 2"
+  - name: Rear-USB-3.2-3
+    type: usb-a
+    description: "Rear USB 3.2 Gen1 Type-A port 3"
+  - name: Rear-USB-2.0-1
+    type: usb-a
+    description: "Rear USB 2.0 Type-A port 1"
+  - name: Rear-USB-2.0-2
+    type: usb-a
+    description: "Rear USB 2.0 Type-A port 2"
+  - name: Rear-USB-2.0-3
+    type: usb-a
+    description: "Rear USB 2.0 Type-A port 3"
+  - name: Rear-VGA
+    type: other
+    description: "Rear 1x VGA video console port"
+  - name: Rear-Serial
+    type: usb-micro-ab
+    description: "Rear 1x Serial console port"
+  - name: Internal-USB-3.2
+    type: usb-a
+    description: "Internal 1x USB 3.2 Gen1 Type-A port"
+power-ports:
+  - name: PSU1
+    type: iec-60320-c14
+    maximum_draw: 500
+    allocated_draw: 500
+    description: "Single cabled AC PSU Bay 1 (300W Bronze or 500W Platinum, 100-240 VAC)"
+interfaces:
+  - name: LOM1
+    type: 1000base-t
+    description: "Rear embedded 1GbE LOM port 1 (BCM5720)"
+  - name: LOM2
+    type: 1000base-t
+    description: "Rear embedded 1GbE LOM port 2 (BCM5720)"
+  - name: iDRAC
+    type: 1000base-t
+    mgmt_only: true
+    description: "Rear dedicated 1GbE iDRAC9 out-of-band management port"
+module-bays:
+  - name: PCIe-Slot-1
+    position: '1'
+    label: PCIe Gen4 x8 Connector (x4 Bandwidth) HH/HL Slot 1
+  - name: PCIe-Slot-2
+    position: '2'
+    label: PCIe Gen4 x16 Connector (x16 Bandwidth) HH/HL Slot 2
+  - name: BOSS-N1
+    position: '1'
+    label: BOSS-N1 Internal Boot Slot (HWRAID, 2x M.2 NVMe)
+  - name: Drive-35-0
+    position: '0'
+    label: Front Cabled 3.5-inch Drive Bay 0 (SAS/SATA)
+  - name: Drive-35-1
+    position: '1'
+    label: Front Cabled 3.5-inch Drive Bay 1 (SAS/SATA)
+  - name: Drive-35-2
+    position: '2'
+    label: Front Cabled 3.5-inch Drive Bay 2 (SAS/SATA)
+  - name: Drive-25-0
+    position: '0'
+    label: Optional Front Cabled 2.5-inch Drive Bay 0 (SAS/SATA/NVMe)
+  - name: Drive-25-1
+    position: '1'
+    label: Optional Front Cabled 2.5-inch Drive Bay 1 (SAS/SATA/NVMe)

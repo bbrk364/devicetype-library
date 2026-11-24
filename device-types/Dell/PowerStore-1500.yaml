@@ -1,0 +1,125 @@
+---
+manufacturer: Dell
+model: PowerStore 1500
+part_number: PowerStore 1500
+slug: dell-powerstore-1500
+subdevice_role: parent
+airflow: front-to-rear
+description: 'PowerStore 1500, Dell 3U All-NVMe Dual-Node Storage Appliance (48 cores total @ 1.9 GHz, 512 GB DRAM, up to 24x E3.S/E3.L NVMe drives / 3.43 PBe, up to 3x OCP 3.0 per node + 100GbE RDMA)'
+front_image: false
+rear_image: false
+u_height: 3
+is_full_depth: true
+custom_fields:
+  dimensions: '3U Rack Base Enclosure (482.0 mm / 19.0 in rack width; verify exact chassis depth & populated weight per rail, bezel & E3.S SSD BOM)'
+  airflow_direction: 'front-to-rear'
+  cooling_method: 'Air Cooling (integrated node cooling fans; up to 165 CFM max / 50 CFM min airflow; 18-27C recommended / 5-35C continuous allowable)'
+  cpu: 'Dual active/active nodes with Intel Xeon processors (48 cores total @ 1.9 GHz per appliance; single-socket per node architecture)'
+  pcie: 'Up to 3x user-configurable front-end OCP 3.0 I/O slots per node + 100GbE RDMA inter-node card per node + 1GbE management ports (supports FC, NVMe/FC, iSCSI, NVMe/TCP, SMB, NFS)'
+  ram: '512 GB DRAM per appliance (256 GB per node; 16x 32 GB DDR5 configuration)'
+  storage: '24x EDSFF E3.S/E3.L NVMe drive bays in base enclosure (3.84/7.68/15.36 TB TLC or 30.72 TB QLC SED/FIPS options; up to 737 TB raw / 3.43 PBe per appliance; up to 96 drives / 13.72 PBe per 4-appliance cluster)'
+  power_supply: '4x hot-swap redundant 1100W PSUs (2 per node), IEC320-C14 inlets, 200-240 VAC +-10% (47-63 Hz)'
+  global_power_consumption: 'Operating max at 200 VAC: 941.9 VA (926.1 W), 4.7 A, 3,160 Btu/hr (typical at 26C: 915.4 W / 931.3 VA / 3,123 Btu/hr; planning table base ref 850 W)'
+  datasheet_hardware_reference: https://www.dell.com/en-us/shop/ipovw/powerstore-1500
+comments: |
+  **Dell PowerStore 1500 Verified Hardware Specifications, Spec Sheet & Planning Guide Notes:**
+
+  - **Datasheet / Hardware Reference:**
+    - [Dell PowerStore 1500 Product Page & Tech Specs](https://www.dell.com/en-us/shop/ipovw/powerstore-1500)
+    - [Dell PowerStore Planning Guide (Power Requirements)](https://www.dell.com/support/manuals/en-us/powerstore-1500/pwrstr-gen3-plang/power-requirements-for-the-base-enclosure?guid=guid-30635037-5713-41b7-b5f0-33d47d768787&lang=en-us)
+    - [Dell PowerStore Gen 3 Architecture Overview](https://www.dell.com/en-us/infohub/articles/dell-powerstore-introduction-to-gen-3-platform)
+  - **Dimensions & Form Factor:** **3U** rack base enclosure (`482.0 mm / 19.0 in` rack width); verify exact depth and weight against your rack rail kit, bezel, and drive BOM.
+  - **Airflow & Cooling Method:** **`front-to-rear`** airflow with **Air Cooling** using integrated node cooling fans (rated up to **165 CFM max / 50 CFM min** airflow; recommended operating range `18°C–27°C / 64.4°F–80.6°F`, continuous allowable `5°C–35°C / 50°F–95°F`).
+  - **CPU:** Dual active/active nodes (`Node A` and `Node B`) with Intel Xeon processors (**48 cores total at 1.9 GHz** per appliance; single-socket per node design).
+  - **PCIe Slots, I/O & Networking:**
+    - Up to **3x user-configurable OCP 3.0 front-end I/O slots per node** (supporting 32/64 Gb FC, 10/25/100 GbE Ethernet/iSCSI/NVMe-oF).
+    - **100 GbE RDMA** inter-node connectivity (one 100 GbE RDMA card per node) and dedicated **1 GbE management** ports.
+  - **RAM:** **512 GB DRAM** per appliance (`256 GB` per node; `16 x 32 GB` DDR5 configuration).
+  - **Storage & Expansion:** **24x EDSFF E3.S/E3.L NVMe** drive slots in base enclosure (`3.84 TB`, `7.68 TB`, `15.36 TB` TLC or `30.72 TB` QLC; up to `737 TB raw / 3.43 PBe` per appliance; up to `96 drives / 13.72 PBe` across a 4-appliance cluster; optional future expansion capabilities).
+  - **Power Supply & Global Power Consumption:** Four hot-swap redundant **1100 W** PSUs (two per node) with **IEC320-C14** inlets (`200–240 VAC ±10%`, `47–63 Hz`). Operating maximum at `200 VAC` is **4.7 A**, **941.9 VA (926.1 W)**, and **3,160 Btu/hr** (`915.4 W / 931.3 VA / 3,123 Btu/hr` typical at `26°C`; planning table base ref `850 W`).
+console-ports:
+  - name: Service-NodeA
+    type: usb-micro-ab
+    description: "Node A service/console port"
+  - name: Service-NodeB
+    type: usb-micro-ab
+    description: "Node B service/console port"
+power-ports:
+  - name: PSU-A1
+    type: iec-60320-c14
+    maximum_draw: 1100
+    allocated_draw: 926
+    description: "Node A hot-swap PSU 1 (1100W AC, 200-240 VAC; 926.1W operating max at 200 VAC)"
+  - name: PSU-A2
+    type: iec-60320-c14
+    maximum_draw: 1100
+    allocated_draw: 926
+    description: "Node A hot-swap PSU 2 (1100W AC, 200-240 VAC; 926.1W operating max at 200 VAC)"
+  - name: PSU-B1
+    type: iec-60320-c14
+    maximum_draw: 1100
+    allocated_draw: 926
+    description: "Node B hot-swap PSU 1 (1100W AC, 200-240 VAC; 926.1W operating max at 200 VAC)"
+  - name: PSU-B2
+    type: iec-60320-c14
+    maximum_draw: 1100
+    allocated_draw: 926
+    description: "Node B hot-swap PSU 2 (1100W AC, 200-240 VAC; 926.1W operating max at 200 VAC)"
+interfaces:
+  - name: MGMT-A
+    type: 1000base-t
+    mgmt_only: true
+    description: "Node A dedicated 1GbE out-of-band management port"
+  - name: MGMT-B
+    type: 1000base-t
+    mgmt_only: true
+    description: "Node B dedicated 1GbE out-of-band management port"
+module-bays:
+  - name: NodeA-OCP-1
+    position: '1'
+    label: Node A Front-End OCP 3.0 Slot 1
+  - name: NodeA-OCP-2
+    position: '2'
+    label: Node A Front-End OCP 3.0 Slot 2
+  - name: NodeA-OCP-3
+    position: '3'
+    label: Node A Front-End OCP 3.0 Slot 3
+  - name: NodeA-RDMA
+    position: '1'
+    label: Node A 100GbE RDMA Inter-Node Card
+  - name: NodeB-OCP-1
+    position: '1'
+    label: Node B Front-End OCP 3.0 Slot 1
+  - name: NodeB-OCP-2
+    position: '2'
+    label: Node B Front-End OCP 3.0 Slot 2
+  - name: NodeB-OCP-3
+    position: '3'
+    label: Node B Front-End OCP 3.0 Slot 3
+  - name: NodeB-RDMA
+    position: '1'
+    label: Node B 100GbE RDMA Inter-Node Card
+  - name: Drive-0
+    position: '0'
+    label: Front EDSFF E3.S/E3.L NVMe Bay 0
+  - name: Drive-1
+    position: '1'
+    label: Front EDSFF E3.S/E3.L NVMe Bay 1
+  - name: Drive-2
+    position: '2'
+    label: Front EDSFF E3.S/E3.L NVMe Bay 2
+  - name: Drive-3
+    position: '3'
+    label: Front EDSFF E3.S/E3.L NVMe Bay 3
+  - name: Drive-4
+    position: '4'
+    label: Front EDSFF E3.S/E3.L NVMe Bay 4
+  - name: Drive-5
+    position: '5'
+    label: Front EDSFF E3.S/E3.L NVMe Bay 5
+  - name: Drive-6
+    position: '6'
+    label: Front EDSFF E3.S/E3.L NVMe Bay 6
+  - name: Drive-7
+    position: '7'
+    label: Front EDSFF E3.S/E3.L NVMe Bay 7

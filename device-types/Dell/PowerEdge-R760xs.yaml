@@ -1,46 +1,137 @@
 ---
 manufacturer: Dell
 model: PowerEdge R760xs
+part_number: PowerEdge R760xs
 slug: dell-poweredge-r760xs
+subdevice_role: parent
+airflow: front-to-rear
+description: 'PowerEdge R760xs, Dell 2U Dual-Socket Rack Server (Up to 2x 4th/5th Gen Intel Xeon Scalable, 16x DDR5 up to 1.5TB, up to 24x 2.5" or 12x 3.5" drives, up to 6x PCIe Gen5/Gen4)'
+front_image: false
+rear_image: false
 u_height: 2
 is_full_depth: true
-weight: 19.4
-weight_unit: kg
-airflow: front-to-rear
-comments: '[PowerEdge R760xs Technical Guide](https://www.delltechnologies.com/asset/en-gb/products/servers/technical-support/poweredge-r760xs-technical-guide.pdf)'
+weight: 63.0
+weight_unit: lb
+custom_fields:
+  dimensions: '2U (86.8 mm / 3.41 in H x 482.0 mm / 18.97 in W x 721.62 mm / 28.40 in D w/ bezel; 707.78 mm / 27.85 in w/o bezel; max 28.6 kg / 63.0 lb)'
+  airflow_direction: 'front-to-rear'
+  cooling_method: 'Air Cooling only (up to 6 hot-swappable fans: STD, HPR Silver, or VHP Gold)'
+  cpu: 'Up to 2x 4th Gen Intel Xeon Scalable (up to 32 cores/CPU) or 5th Gen Intel Xeon Scalable (up to 28 cores/CPU on supported SKUs)'
+  pcie: '2-CPU: up to 6x PCIe slots (2 x16 Gen5, 3 x16 Gen4, 1 x8 Gen4); 1-CPU: up to 4x PCIe slots (2 x8 Gen5, 1 x16 Gen4, 1 x8 Gen4); up to 2x 75W SW LP GPUs + optional 1x OCP 3.0 + 2x 1GbE LOM + dedicated PERC slot + 1GbE iDRAC9'
+  ram: '16x DDR5 ECC RDIMM slots (up to 1 TB / 16x 64GB at 4800 MT/s per spec sheet; up to 1.5 TB at up to 5200 MT/s on applicable 5th Gen Xeon SKUs)'
+  storage: 'Front: up to 12x 3.5" SAS/SATA (240TB/288TB), 16x 2.5" SAS/SATA (121.6TB), 16x 2.5" SAS/SATA + 8x 2.5" NVMe (244.48TB), or 8x 2.5" SAS/SATA/NVMe (122.88TB) + Rear up to 2x 2.5" (w/ 12x 3.5" front) + PERC H965i/H755/H755N/H355/HBA355i/HBA355e/S160 + BOSS-N1 (2x M.2 NVMe HWRAID 1)'
+  power_supply: 'Hot-swap redundant PSUs: 1800W/1100W/700W Titanium, 1400W/800W/600W Platinum (AC/HVDC), 1400W Titanium (277 VAC / 336 HVDC), or 1100W LVDC (-48 to -60 VDC)'
+  global_power_consumption: 'Up to 2x 1800W Titanium PSUs per SKU; scales with dual Xeon Scalable TDP, 16x DDR5 DIMMs, front/rear drives, up to 2x 75W SW LP GPUs, OCP 3.0 / PCIe cards, and up to 6 STD/HPR/VHP fans'
+  datasheet_hardware_reference: https://i.dell.com/sites/csdocuments/Merchandizing_Documents/en/us/poweredge-r760xs-spec-sheet.pdf
+comments: |
+  **Dell PowerEdge R760xs Verified Hardware Specifications, Spec Sheet & Technical Guide Notes:**
+
+  - **Datasheet / Hardware Reference:**
+    - [Dell PowerEdge R760xs Specification Sheet](https://i.dell.com/sites/csdocuments/Merchandizing_Documents/en/us/poweredge-r760xs-spec-sheet.pdf)
+    - [Dell PowerEdge R760xs Spec Sheet (xByte)](https://www.xbyte.com/document/dell-poweredge-r760xs-spec-sheet)
+  - **Dimensions & Weight:** **2U** rack server; **86.8 mm (3.41 in)** height × **482.0 mm (18.97 in)** width across rack ears × **721.62 mm (28.40 in)** depth with bezel / **707.78 mm (27.85 in)** depth without bezel; max weight **28.6 kg (63.0 lb)**.
+  - **Airflow & Cooling Method:** **`front-to-rear`** airflow with **Air Cooling** only (designed for air-cooled infrastructure without liquid-cooling retrofits) using **up to six hot-swappable fans**: Standard (**STD**), High-Performance Silver (**HPR**), or High-Performance Gold (**VHP**).
+  - **CPU:** **Up to two 4th Generation Intel Xeon Scalable processors** (up to **32 cores** per CPU) or **up to two 5th Generation Intel Xeon Scalable processors** (up to **28 cores** per CPU on supported SKUs).
+  - **PCIe Slots, GPUs & Networking:**
+    - **2-CPU configuration:** Up to **6x PCIe slots** (`2 x16 Gen5`, `3 x16 Gen4`, `1 x8 Gen4`) plus **1x optional OCP NIC 3.0** slot and **1x dedicated PERC slot**; supports up to **2x 75 W single-width low-profile (SW, LP)** GPUs.
+    - **1-CPU configuration:** Up to **4x PCIe slots** (`2 x8 Gen5`, `1 x16 Gen4`, `1 x8 Gen4`).
+    - Embedded **2x 1 GbE LOM** ports and **1 Gb dedicated iDRAC Ethernet** port (iDRAC9 / iDRAC Direct).
+  - **RAM:** **16x DDR5 DIMM slots**, registered ECC DDR5 RDIMM only, up to **1 TB** (`16 x 64 GB`) at **4800 MT/s** on 4th Gen Xeon Scalable spec sheets or up to **1.5 TB** at up to **5200 MT/s** on applicable 5th Gen Xeon Scalable configurations.
+  - **Storage & Controllers:** Front bays supporting up to **12x 3.5-inch SAS/SATA** (`240 TB` / `288 TB`), up to **16x 2.5-inch SAS/SATA** (`121.6 TB`), up to **16x 2.5-inch SAS/SATA + 8x 2.5-inch NVMe** (`244.48 TB`), up to **8x 2.5-inch SAS/SATA/NVMe** (`122.88 TB`), or no-backplane configs; optional **rear up to 2x 2.5-inch SAS/SATA/NVMe** (`30.72 TB`, supported with 12x 3.5" front config); internal **PERC H965i, H755, H755N, H355, HBA355i** (plus **HBA465i** on applicable SKUs), external **HBA355e**, software RAID **S160**, and internal boot **BOSS-N1** (`HWRAID 1`, `2 x M.2` NVMe SSDs) or USB.
+  - **Power Supply & Global Power Consumption:** Hot-swap redundant PSUs (**1800 W / 1100 W / 700 W Titanium**, **1400 W / 800 W / 600 W Platinum**, **1400 W Titanium 277 VAC / 336 HVDC**, and **1100 W LVDC -48 to -60 VDC**); global power draw scales with PSU rating, dual Xeon Scalable TDP, 16x DDR5 DIMMs, front/rear drives, up to 2x 75 W SW LP GPUs, OCP 3.0 / PCIe cards, and up to 6 STD/HPR/VHP fans.
+console-ports:
+  - name: Front-iDRAC-Direct
+    type: usb-micro-ab
+    description: "Front 1x iDRAC Direct (Micro-AB USB) port"
+  - name: Front-USB-2.0
+    type: usb-a
+    description: "Front 1x USB 2.0 Type-A port"
+  - name: Front-VGA
+    type: other
+    description: "Front 1x VGA video console port"
+  - name: Rear-USB-2.0
+    type: usb-a
+    description: "Rear 1x USB 2.0 Type-A port"
+  - name: Rear-USB-3.0
+    type: usb-a
+    description: "Rear 1x USB 3.0 Type-A port"
+  - name: Rear-VGA
+    type: other
+    description: "Rear 1x VGA video console port"
+  - name: Rear-Serial
+    type: usb-micro-ab
+    description: "Optional rear serial console port"
+  - name: Internal-USB-3.0
+    type: usb-a
+    description: "Optional internal 1x USB 3.0 Type-A port"
+power-ports:
+  - name: PSU1
+    type: iec-60320-c14
+    maximum_draw: 1800
+    allocated_draw: 1800
+    description: "Hot-plug redundant PSU Bay 1 (600W-1800W AC/HVDC or 1100W -48 to -60VDC)"
+  - name: PSU2
+    type: iec-60320-c14
+    maximum_draw: 1800
+    allocated_draw: 1800
+    description: "Hot-plug redundant PSU Bay 2 (600W-1800W AC/HVDC or 1100W -48 to -60VDC)"
 interfaces:
-  - name: iDRAC9 1
-    label: iDRAC
+  - name: LOM1
+    type: 1000base-t
+    description: "Embedded 1GbE LOM port 1"
+  - name: LOM2
+    type: 1000base-t
+    description: "Embedded 1GbE LOM port 2"
+  - name: iDRAC
     type: 1000base-t
     mgmt_only: true
-  - name: eth1
-    type: 1000base-t
-  - name: eth2
-    type: 1000base-t
+    description: "Dedicated rear 1GbE iDRAC out-of-band management Ethernet port"
 module-bays:
-  - name: PSU-1
-    label: '1'
-    position: PSU-1
-  - name: PSU-2
-    label: '2'
-    position: PSU-2
-  - name: NUMA 0 - OCP slot 1
-    position: OCP-1
-  - name: NUMA 0 - PCIe slot 1 - LP
-    position: PCIe-1
-    label: '1'
-  - name: NUMA 0 - PCIe slot 2 - LP
-    position: PCIe-2
-    label: '2'
-  - name: NUMA 0 - PCIe slot 3 - LP
-    position: PCIe-3
-    label: '3'
-  - name: NUMA 0/1 - PCIe slot 4 - LP
-    position: PCIe-4
-    label: '4'
-  - name: NUMA 1 - PCIe slot 5 - LP
-    position: PCIe-5
-    label: '5'
-  - name: NUMA 1 - PCIe slot 6 - LP
-    position: PCIe-6
-    label: '6'
+  - name: OCP-3.0
+    position: '1'
+    label: Optional OCP NIC 3.0 Slot
+  - name: PCIe-Slot-1
+    position: '1'
+    label: PCIe Gen5 x16 Slot 1 (2-CPU config)
+  - name: PCIe-Slot-2
+    position: '2'
+    label: PCIe Gen5 x16 Slot 2 (2-CPU config)
+  - name: PCIe-Slot-3
+    position: '3'
+    label: PCIe Gen4 x16 Slot 3
+  - name: PCIe-Slot-4
+    position: '4'
+    label: PCIe Gen4 x16 Slot 4
+  - name: PCIe-Slot-5
+    position: '5'
+    label: PCIe Gen4 x16 Slot 5
+  - name: PCIe-Slot-6
+    position: '6'
+    label: PCIe Gen4 x8 Slot 6
+  - name: BOSS-N1
+    position: '1'
+    label: BOSS-N1 Internal Boot Module (HWRAID 1, 2x M.2 NVMe)
+  - name: Drive-0
+    position: '0'
+    label: Front Drive Bay 0 (2.5" SAS/SATA/NVMe or 3.5")
+  - name: Drive-1
+    position: '1'
+    label: Front Drive Bay 1 (2.5" SAS/SATA/NVMe or 3.5")
+  - name: Drive-2
+    position: '2'
+    label: Front Drive Bay 2 (2.5" SAS/SATA/NVMe or 3.5")
+  - name: Drive-3
+    position: '3'
+    label: Front Drive Bay 3 (2.5" SAS/SATA/NVMe or 3.5")
+  - name: Drive-4
+    position: '4'
+    label: Front Drive Bay 4 (2.5" SAS/SATA/NVMe or 3.5")
+  - name: Drive-5
+    position: '5'
+    label: Front Drive Bay 5 (2.5" SAS/SATA/NVMe or 3.5")
+  - name: Drive-6
+    position: '6'
+    label: Front Drive Bay 6 (2.5" SAS/SATA/NVMe or 3.5")
+  - name: Drive-7
+    position: '7'
+    label: Front Drive Bay 7 (2.5" SAS/SATA/NVMe or 3.5")

@@ -1,34 +1,133 @@
 ---
 manufacturer: Dell
 model: PowerEdge R660xs
+part_number: PowerEdge R660xs
 slug: dell-poweredge-r660xs
+subdevice_role: parent
+airflow: front-to-rear
+description: 'PowerEdge R660xs, Dell 1U Dual-Socket Rack Server (Up to 2x 4th Gen Intel Xeon Scalable, 16x DDR5 up to 1.5TB, up to 10x 2.5" or 4x 3.5" drives, PCIe Gen5/Gen4)'
+front_image: false
+rear_image: false
 u_height: 1
 is_full_depth: true
-weight: 19.4
-weight_unit: kg
-airflow: front-to-rear
-comments: '[Technical Guide](https://www.delltechnologies.com/asset/en-us/products/servers/technical-support/poweredge-r660xs-technical-guide.pdf)'
-module-bays:
-  - name: PSU-1
-    label: '1'
-    position: '1'
-  - name: PSU-2
-    label: '2'
-    position: '2'
-  - name: NUMA 0 - PCIe slot 1 - LP
-    position: PCIe-1
-    label: '1'
-  - name: NUMA 0 - PCIe slot 2 - LP
-    position: PCIe-2
-    label: '2'
-  - name: NUMA 0 - PCIe slot 3 - LP
-    position: PCIe-3
-    label: '3'
+custom_fields:
+  dimensions: '1U (42.8 mm / 1.68 in H x 482.0 mm / 18.97 in W; verify exact depth & weight per backplane, riser & bezel BOM)'
+  airflow_direction: 'front-to-rear'
+  cooling_method: 'Air Cooling (hot-swappable cooling fans and air shroud)'
+  cpu: 'Up to 2x 4th Generation Intel Xeon Scalable processors (up to 32 cores/CPU, 64 cores total)'
+  pcie: 'Up to 2x PCIe Gen5 + up to 3x PCIe Gen4 expansion slots across riser configurations + optional 1x OCP NIC 3.0 + optional 2x 1GbE LOM + 1GbE dedicated iDRAC9'
+  ram: '16x DDR5 ECC RDIMM slots (8/CPU, 1 DPC, up to 1.5 TB max / 16x 96GB)'
+  storage: 'Front: up to 4x 3.5" SAS/SATA (96TB), 8x 2.5" SAS/SATA/NVMe, or 10x 2.5" SAS/SATA/NVMe + optional rear 2x 2.5" + PERC RAID/HBA + BOSS-N1 boot'
+  power_supply: 'Dual hot-swap redundant AC or DC PSUs (600W-1800W Platinum/Titanium AC/HVDC options per SKU, e.g., 1800W Titanium 200-240 VAC / 240 VDC, 1400W Platinum/Titanium)'
+  global_power_consumption: 'Up to 2x 1800W PSUs per SKU; scales with dual Xeon Scalable TDP, 16x DDR5 DIMMs, front/rear drives, PCIe/OCP cards, and cooling fans'
+  datasheet_hardware_reference: https://www.dell.com/en-us/shop/ipovw/poweredge-r660xs
+comments: |
+  **Dell PowerEdge R660xs Verified Hardware Specifications, Spec Sheet & Technical Guide Notes:**
+
+  - **Datasheet / Hardware Reference:**
+    - [Dell PowerEdge R660xs Product Page](https://www.dell.com/en-us/shop/ipovw/poweredge-r660xs)
+    - [Dell PowerEdge R660xs Technical Guide](https://www.scribd.com/document/806462068/poweredge-r660xs-technical-guide)
+    - [Dell PowerEdge R660xs Datasheet](https://servermall.ru/upload/datasheet/dell-poweredge-r660xs-datasheet.pdf)
+    - [Dell PowerEdge R660xs Installation and Service Manual](https://www.dell.com/support/manuals/en-us/poweredge-r660xs/r660xs_ism_pub/dell-poweredge-r660xs-system-overview?guid=guid-6252aa2f-b3d1-49a6-9156-9b199834190c&lang=en-us)
+  - **Dimensions & Form Factor:** **1U** rack server; **42.8 mm (1.68 in)** height × **482.0 mm (18.97 in)** width across rack ears; verify exact depth and weight against your specific backplane, riser, and bezel BOM.
+  - **Airflow & Cooling Method:** **`front-to-rear`** airflow with **Air Cooling** using hot-swappable cooling fans and an air shroud.
+  - **CPU:** **Up to two 4th Generation Intel Xeon Scalable processors** (up to 32 cores per CPU / 64 cores total).
+  - **PCIe Slots & Networking:**
+    - Up to **2x PCIe Gen5** and up to **3x PCIe Gen4** expansion slots across riser configurations (riser-dependent x8/x16 FH/LP/FL slots).
+    - Optional **1x OCP NIC 3.0**, optional **2x 1GbE LOM**, and **1 Gb dedicated iDRAC Ethernet** management port (iDRAC9 / iDRAC Direct).
+  - **RAM:** **16x DDR5 DIMM slots** (8 per CPU, 1 DPC), registered ECC DDR5 RDIMM only, up to **1.5 TB** maximum (`16 x 96 GB`).
+  - **Storage & Controllers:** Front bays supporting up to **4x 3.5-inch SAS/SATA** (up to `96 TB`), up to **8x 2.5-inch SAS/SATA/NVMe**, or up to **10x 2.5-inch SAS/SATA/NVMe**, plus optional **rear 2x 2.5-inch** bay; internal **PERC** RAID/HBA controllers and **BOSS-N1** internal boot.
+  - **Power Supply & Global Power Consumption:** Dual hot-swap redundant AC or DC PSUs (ranging from **600 W to 1800 W** Platinum or Titanium AC/HVDC options per SKU); global power draw scales with PSU rating, dual CPU TDP, memory population, front/rear drives, PCIe/OCP cards, and cooling fans.
+console-ports:
+  - name: Front-iDRAC-Direct
+    type: usb-micro-ab
+    description: "Front 1x iDRAC Direct (Micro-AB USB) port"
+  - name: Front-USB-2.0
+    type: usb-a
+    description: "Front 1x USB 2.0 Type-A port"
+  - name: Front-VGA
+    type: other
+    description: "Optional front VGA video console port"
+  - name: Rear-USB-2.0
+    type: usb-a
+    description: "Rear 1x USB 2.0 Type-A port"
+  - name: Rear-USB-3.0
+    type: usb-a
+    description: "Rear 1x USB 3.0 Type-A port"
+  - name: Rear-VGA
+    type: other
+    description: "Rear 1x VGA video console port"
+  - name: Rear-Serial
+    type: usb-micro-ab
+    description: "Optional rear serial console port (STD RIO board)"
+  - name: Internal-USB-3.0
+    type: usb-a
+    description: "Optional internal 1x USB 3.0 Type-A port"
+power-ports:
+  - name: PSU1
+    type: iec-60320-c14
+    maximum_draw: 1800
+    allocated_draw: 1800
+    description: "Hot-plug redundant PSU Bay 1 (600W-1800W AC/HVDC per SKU)"
+  - name: PSU2
+    type: iec-60320-c14
+    maximum_draw: 1800
+    allocated_draw: 1800
+    description: "Hot-plug redundant PSU Bay 2 (600W-1800W AC/HVDC per SKU)"
 interfaces:
+  - name: LOM1
+    type: 1000base-t
+    description: "Optional embedded 1GbE LOM port 1"
+  - name: LOM2
+    type: 1000base-t
+    description: "Optional embedded 1GbE LOM port 2"
   - name: iDRAC
     type: 1000base-t
     mgmt_only: true
-  - name: 1GbE 1
-    type: 1000base-t
-  - name: 1GbE 2
-    type: 1000base-t
+    description: "Dedicated rear iDRAC9 out-of-band management Ethernet port"
+module-bays:
+  - name: OCP-3.0
+    position: '1'
+    label: OCP NIC 3.0 Slot
+  - name: PCIe-Slot-1
+    position: '1'
+    label: PCIe Gen5/Gen4 Riser Slot 1
+  - name: PCIe-Slot-2
+    position: '2'
+    label: PCIe Gen5/Gen4 Riser Slot 2
+  - name: PCIe-Slot-3
+    position: '3'
+    label: PCIe Gen4 Riser Slot 3
+  - name: PCIe-Slot-4
+    position: '4'
+    label: PCIe Gen4 Riser Slot 4
+  - name: PCIe-Slot-5
+    position: '5'
+    label: PCIe Gen4 Riser Slot 5
+  - name: BOSS-N1
+    position: '1'
+    label: BOSS-N1 Boot Module (M.2 NVMe)
+  - name: Drive-0
+    position: '0'
+    label: Front Drive Bay 0 (2.5" SAS/SATA/NVMe or 3.5")
+  - name: Drive-1
+    position: '1'
+    label: Front Drive Bay 1 (2.5" SAS/SATA/NVMe or 3.5")
+  - name: Drive-2
+    position: '2'
+    label: Front Drive Bay 2 (2.5" SAS/SATA/NVMe or 3.5")
+  - name: Drive-3
+    position: '3'
+    label: Front Drive Bay 3 (2.5" SAS/SATA/NVMe or 3.5")
+  - name: Drive-4
+    position: '4'
+    label: Front Drive Bay 4 (2.5" SAS/SATA/NVMe or 3.5")
+  - name: Drive-5
+    position: '5'
+    label: Front Drive Bay 5 (2.5" SAS/SATA/NVMe or 3.5")
+  - name: Drive-6
+    position: '6'
+    label: Front Drive Bay 6 (2.5" SAS/SATA/NVMe or 3.5")
+  - name: Drive-7
+    position: '7'
+    label: Front Drive Bay 7 (2.5" SAS/SATA/NVMe or 3.5")

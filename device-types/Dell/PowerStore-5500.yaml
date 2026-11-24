@@ -1,0 +1,131 @@
+---
+manufacturer: Dell
+model: PowerStore 5500
+part_number: PowerStore 5500
+slug: dell-powerstore-5500
+subdevice_role: parent
+airflow: front-to-rear
+description: 'PowerStore 5500, Dell 3U All-NVMe Dual-Node Storage Appliance (4x Intel Xeon CPUs / 96 cores @ 1.8 GHz, 1024 GB DRAM, up to 40x E3 NVMe drives / 5.81 PBe, up to 10x I/O modules + 200GbE RDMA)'
+front_image: false
+rear_image: false
+u_height: 3
+is_full_depth: true
+weight: 149.0
+weight_unit: lb
+custom_fields:
+  dimensions: '3U (133.4 mm / 5.25 in H x 447.2 mm / 17.61 in W x 1012.0 mm / 39.84 in D; empty 61.05 kg / 134.60 lb; full 67.60 kg / 149.00 lb)'
+  airflow_direction: 'front-to-rear'
+  cooling_method: 'Air Cooling (integrated dual-node cooling fans; optional Direct Liquid Cooling [DLC] on supported high-power Gen 3 configurations)'
+  cpu: 'Dual active/active nodes (Node 1 top, Node 2 bottom) with 4 Intel Xeon CPUs total (96 cores @ 1.8 GHz per appliance)'
+  pcie: 'Up to 10x I/O modules total across appliance (front-end OCP 3.0 I/O slots per node, 1-based numbering + 200GbE RDMA inter-node card per node + optional 100GbE QSFP back-end expansion + 1GbE management)'
+  ram: '1024 GB DRAM per appliance (512 GB per node)'
+  storage: '40x EDSFF E3 (E3.S / E3.L) NVMe SED slots in base 3U enclosure (3.84/7.68/15.36 TB TLC or 30.72 TB QLC; up to 5.81 PBe per appliance; up to 160 drives / 23.24 PBe per 4-appliance cluster)'
+  power_supply: '4x hot-swap redundant PSUs (2 per node; 2800W PSU option w/ C22 connector), 200-240 VAC +-10%, single phase, 47-63 Hz'
+  global_power_consumption: 'Typical 26C: 1391.2 W (1419.6 VA) max at 200-240 VAC (7.1 A max @ 200V, 5,531 Btu/hr max @ 200VAC); Max 40C: 1734.4 W (1769.8 VA) max at 200-240 VAC (8.8 A max @ 200V, 5,898 Btu/hr max @ 200VAC)'
+  datasheet_hardware_reference: https://www.dell.com/en-us/shop/ipovw/powerstore-5500
+comments: |
+  **Dell PowerStore 5500 Verified Hardware Specifications, Spec Sheet & Planning Guide Notes:**
+
+  - **Datasheet / Hardware Reference:**
+    - [Dell PowerStore 5500 Product Page & Tech Specs (US)](https://www.dell.com/en-us/shop/ipovw/powerstore-5500)
+    - [Dell PowerStore 5500 Tech Specs (HK)](https://www.dell.com/en-hk/shop/ipovw/powerstore-5500)
+    - [Dell PowerStore 1500/5500/9500 Manuals & Guides](https://www.dell.com/support/product-details/en-us/product/powerstore-5500/resources/manuals)
+    - [Dell PowerStore: Introduction to Gen 3 Platform](https://www.dell.com/en-us/infohub/articles/dell-powerstore-introduction-to-gen-3-platform)
+  - **Dimensions & Weight:** **3U** rack base enclosure; **133.4 mm (5.25 in)** height × **447.2 mm (17.61 in)** width × **1012.0 mm (39.84 in)** depth. Empty weight: **61.05 kg (134.60 lb)**; full weight: **67.60 kg (149.00 lb)**.
+  - **Airflow & Cooling Method:** **`front-to-rear`** airflow with **Air Cooling** using integrated dual-node cooling fans (optional **Direct Liquid Cooling [DLC]** on supported high-power Gen 3 configurations).
+  - **CPU:** Dual active/active nodes (`Node 1` top and `Node 2` bottom), each with **two Intel Xeon processors** (**4 Intel Xeon CPUs** total per appliance; **96 cores total at 1.8 GHz**).
+  - **PCIe Slots, I/O & Networking:**
+    - Up to **10x I/O modules** across the appliance (front-end **OCP 3.0** I/O slots per node with 1-based slot/port numbering on Gen 3, plus dedicated **200 GbE RDMA** inter-node cards per node and optional **100 GbE QSFP** back-end expansion card) + **1 GbE** management ports.
+    - Supports up to 32x 32/64 Gb FC ports, 40x 10GBase-T/iSCSI ports, 40x 25 GbE/iSCSI ports, or 16x 100 GbE/iSCSI ports.
+  - **RAM:** **1024 GB DRAM** per appliance (`512 GB` per node).
+  - **Storage & Expansion:** **40x EDSFF E3 (E3.S / E3.L)** NVMe drive slots in the base 3U enclosure (all slots available for user data via Software Defined Persistent Memory [SDPM]; minimum 6 × 3.84 TB TLC or 11 × 30.72 TB QLC; supports `3.84 TB`, `7.68 TB`, `15.36 TB` TLC SSDs or `30.72 TB` QLC SED/FIPS SSDs; no mixing TLC and QLC within an appliance). Up to **5.81 PBe** per appliance and up to **160 drives / 23.24 PBe** across a 4-appliance cluster.
+  - **Power Supply & Global Power Consumption:** Four hot-swap redundant PSUs (two per node; **2800 W** PSU option with **C22** connector), `200–240 VAC ±10%`, single phase, `47–63 Hz`. Typical at `26°C`: `1391.2 W (1419.6 VA)` max at `200–240 VAC` (`7.1 A` max at `200 V`, `5,531 Btu/hr` max at `200 VAC`). Maximum operating at `40°C`: `1734.4 W (1769.8 VA)` max at `200–240 VAC` (`8.8 A` max at `200 V`, `5,898 Btu/hr` max at `200 VAC`).
+console-ports:
+  - name: Service-Node1
+    type: usb-micro-ab
+    description: "Node 1 (top) service/console port"
+  - name: Service-Node2
+    type: usb-micro-ab
+    description: "Node 2 (bottom) service/console port"
+power-ports:
+  - name: PSU-1A
+    type: iec-60320-c20
+    maximum_draw: 2800
+    allocated_draw: 1735
+    description: "Node 1 hot-swap PSU A (up to 2800W C22 option, 200-240 VAC)"
+  - name: PSU-1B
+    type: iec-60320-c20
+    maximum_draw: 2800
+    allocated_draw: 1735
+    description: "Node 1 hot-swap PSU B (up to 2800W C22 option, 200-240 VAC)"
+  - name: PSU-2A
+    type: iec-60320-c20
+    maximum_draw: 2800
+    allocated_draw: 1735
+    description: "Node 2 hot-swap PSU A (up to 2800W C22 option, 200-240 VAC)"
+  - name: PSU-2B
+    type: iec-60320-c20
+    maximum_draw: 2800
+    allocated_draw: 1735
+    description: "Node 2 hot-swap redundant PSU B (up to 2800W C22 option, 200-240 VAC)"
+interfaces:
+  - name: MGMT-1
+    type: 1000base-t
+    mgmt_only: true
+    description: "Node 1 dedicated 1GbE out-of-band management port"
+  - name: MGMT-2
+    type: 1000base-t
+    mgmt_only: true
+    description: "Node 2 dedicated 1GbE out-of-band management port"
+module-bays:
+  - name: Node1-OCP-1
+    position: '1'
+    label: Node 1 Front-End OCP 3.0 Slot 1 (1-based Gen3)
+  - name: Node1-OCP-2
+    position: '2'
+    label: Node 1 Front-End OCP 3.0 Slot 2 (1-based Gen3)
+  - name: Node1-OCP-3
+    position: '3'
+    label: Node 1 Front-End OCP 3.0 Slot 3 (1-based Gen3)
+  - name: Node1-RDMA
+    position: '1'
+    label: Node 1 200GbE RDMA Inter-Node Card (Front Top-Right)
+  - name: Node2-OCP-1
+    position: '1'
+    label: Node 2 Front-End OCP 3.0 Slot 1 (1-based Gen3)
+  - name: Node2-OCP-2
+    position: '2'
+    label: Node 2 Front-End OCP 3.0 Slot 2 (1-based Gen3)
+  - name: Node2-OCP-3
+    position: '3'
+    label: Node 2 Front-End OCP 3.0 Slot 3 (1-based Gen3)
+  - name: Node2-RDMA
+    position: '1'
+    label: Node 2 200GbE RDMA Inter-Node Card (Front Bottom-Right)
+  - name: Backend-QSFP
+    position: '1'
+    label: Optional 100GbE QSFP Back-End Expansion Module
+  - name: Drive-0
+    position: '0'
+    label: Front EDSFF E3 NVMe Bay 0 (E3.S / E3.L)
+  - name: Drive-1
+    position: '1'
+    label: Front EDSFF E3 NVMe Bay 1 (E3.S / E3.L)
+  - name: Drive-2
+    position: '2'
+    label: Front EDSFF E3 NVMe Bay 2 (E3.S / E3.L)
+  - name: Drive-3
+    position: '3'
+    label: Front EDSFF E3 NVMe Bay 3 (E3.S / E3.L)
+  - name: Drive-4
+    position: '4'
+    label: Front EDSFF E3 NVMe Bay 4 (E3.S / E3.L)
+  - name: Drive-5
+    position: '5'
+    label: Front EDSFF E3 NVMe Bay 5 (E3.S / E3.L)
+  - name: Drive-6
+    position: '6'
+    label: Front EDSFF E3 NVMe Bay 6 (E3.S / E3.L)
+  - name: Drive-7
+    position: '7'
+    label: Front EDSFF E3 NVMe Bay 7 (E3.S / E3.L)
