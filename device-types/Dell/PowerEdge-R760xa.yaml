@@ -1,0 +1,137 @@
+---
+manufacturer: Dell
+model: PowerEdge R760xa
+part_number: PowerEdge R760xa
+slug: dell-poweredge-r760xa
+subdevice_role: parent
+airflow: front-to-rear
+description: 'PowerEdge R760xa, Dell 2U GPU-Acceleration Rack Server (Up to 2x 4th/5th Gen Intel Xeon, up to 4x DW or 12x SW GPUs, 32x DDR5, up to 8x 2.5" or 6x E3.S NVMe, up to 12x PCIe Gen5)'
+front_image: false
+rear_image: false
+u_height: 2
+is_full_depth: true
+weight: 60.63
+weight_unit: lb
+custom_fields:
+  dimensions: '2U (86.8 mm / 3.41 in H x 482.0 mm / 18.97 in W x 946.73 mm / 37.27 in D w/ bezel; 932.89 mm / 36.73 in w/o bezel; ~27.5 kg / 60.63 lb reference)'
+  airflow_direction: 'front-to-rear'
+  cooling_method: 'Air Cooling standard (up to 6x hot-plug fans) or Optional Direct Liquid Cooling (DLC) for high-TDP CPU/GPU SKUs (requires rack manifolds & CDU)'
+  cpu: 'Up to 2x 4th Gen Intel Xeon Scalable (up to 56 cores/CPU, up to 350W TDP) or 5th Gen Intel Xeon Scalable (up to 64 cores/CPU, up to 350W TDP)'
+  pcie: 'Up to 12x PCIe Gen5 slots (x16 connectors): 4x Gen5 x16 FH/HL rear + 4x Gen5 x16 FH/FL DW front (or 8x Gen5 x8 FH/FL SW front) + optional 1x OCP 3.0 (x8) + optional 2x 1GbE LOM'
+  ram: '32x DDR5 ECC RDIMM slots (16/CPU, up to 8 TB max; up to 4800 MT/s on 4th Gen Xeon, up to 5600 MT/s on 5th Gen Xeon)'
+  storage: 'Up to 8x 2.5" SAS/SATA/NVMe (max 122.88 TB), 6x 2.5" NVMe (max 92.16 TB), or 6x E3.S Gen5 NVMe (max 46.08 TB) + PERC H965i/H755/H755N/H355/HBA355i + BOSS-N1 (2x M.2 NVMe HWRAID)'
+  power_supply: 'Redundant hot-swap 2400W Platinum (100-240 VAC / 240 HVDC), 2800W Titanium (200-240 VAC / 240 HVDC), or 3200W Titanium (277-305 VAC / 336 HVDC or 200-240 VAC)'
+  global_power_consumption: 'Up to 3200W PSU options (2400W Platinum ~9,000 BTU/hr; 2800W Titanium ~10,500 BTU/hr); scales with dual Xeon CPUs, 32x DDR5 DIMMs, NVMe drives, fans, and up to 4x 350W-400W DW or 12x 75W SW GPUs'
+  datasheet_hardware_reference: https://servermall.ru/upload/datasheet/dell-poweredge-r760xa-datasheet.pdf
+comments: |
+  **Dell PowerEdge R760xa Verified Hardware Specifications, Spec Sheet & Technical Guide Notes:**
+
+  - **Datasheet / Hardware Reference:**
+    - [Dell PowerEdge R760xa Datasheet](https://servermall.ru/upload/datasheet/dell-poweredge-r760xa-datasheet.pdf)
+    - [Dell PowerEdge R760xa Technical Guide](https://maychuviet.vn/assetlink/Dell-Technologies/Dell-16G/Datasheet-Dell-Poweredge-R760xa.pdf)
+  - **Dimensions & Weight:** **2U** rack server; **86.8 mm (3.41 in)** height, **482.0 mm (18.97 in)** width, **946.73 mm (37.27 in)** depth with bezel (**932.89 mm / 36.73 in** without bezel); ~**27.5 kg (60.63 lb)** reference weight.
+  - **Airflow & Cooling Method:** **`front-to-rear`** airflow with **Air Cooling** standard (up to **6x hot-plug fans**) or optional **Direct Liquid Cooling (DLC)** for high-TDP CPU/GPU SKUs (requires rack manifolds and CDU).
+  - **CPU:** Up to **two 4th Gen Intel Xeon Scalable** (up to 56 cores/CPU) or **two 5th Gen Intel Xeon Scalable** (up to 64 cores/CPU) processors; up to 350 W TDP.
+  - **PCIe Slots & Accelerators:**
+    - Up to **12x PCIe Gen5 slots** (x16 connectors): **4x Gen5 x16 FH/HL rear** slots + **4x Gen5 x16 FH/FL double-wide** front GPU slots (or **8x Gen5 x8 FH/FL single-wide** front GPU slots).
+    - Supports up to **4x double-wide (up to 350 W–400 W)** or **12x single-wide (up to 75 W)** PCIe GPUs/accelerators, plus optional **1x OCP 3.0 (x8 PCIe lanes)** and **2x 1GbE LOM**.
+  - **RAM:** **32x DDR5 DIMM slots** (16 per CPU), registered ECC RDIMM only, up to **8 TB** max; up to **4800 MT/s** on 4th Gen Xeon and up to **5600 MT/s** on 5th Gen Xeon.
+  - **Storage & Controllers:** Front bays supporting up to **8x 2.5" SAS/SATA/NVMe** (max 122.88 TB), **6x 2.5" NVMe** (max 92.16 TB), or **6x E3.S Gen5 NVMe** (max 46.08 TB); internal **PERC H965i, H755, H755N, H355, HBA355i**, external **HBA355e, H965e**, and **BOSS-N1** (`HWRAID`, `2 x M.2` NVMe) boot.
+  - **Power Supply & Global Power Consumption:** Redundant hot-swap **2400 W Platinum**, **2800 W Titanium**, or **3200 W Titanium** PSUs; global power draw scales with CPU, memory, NVMe, fan, and GPU load.
+  - **Front & Rear Ports:** Front `1 x iDRAC Direct (Micro-AB USB)`, `1 x USB 2.0`, `1 x VGA`; Rear `1 x Dedicated iDRAC Ethernet`, `1 x USB 2.0`, `1 x USB 3.0`, optional `1 x Serial`, and optional `1 x VGA` (DLC).
+console-ports:
+  - name: Front-iDRAC-Direct
+    type: usb-micro-ab
+    description: "Front 1x iDRAC Direct (Micro-AB USB) port"
+  - name: Front-USB-2.0
+    type: usb-a
+    description: "Front 1x USB 2.0 port"
+  - name: Front-VGA
+    type: other
+    description: "Front 1x VGA video console port"
+  - name: Rear-USB-2.0
+    type: usb-a
+    description: "Rear 1x USB 2.0 port"
+  - name: Rear-USB-3.0
+    type: usb-a
+    description: "Rear 1x USB 3.0 port"
+  - name: Rear-VGA-DLC
+    type: other
+    description: "Optional rear VGA port (for Direct Liquid Cooling configuration)"
+power-ports:
+  - name: PSU1
+    type: iec-60320-c20
+    maximum_draw: 3200
+    allocated_draw: 3200
+    description: "PSU Bay 1 (2400W Platinum, 2800W Titanium, or 3200W Titanium)"
+  - name: PSU2
+    type: iec-60320-c20
+    maximum_draw: 3200
+    allocated_draw: 3200
+    description: "PSU Bay 2 (2400W Platinum, 2800W Titanium, or 3200W Titanium)"
+interfaces:
+  - name: LOM1
+    type: 1000base-t
+    description: "Optional embedded 1GbE LOM port 1"
+  - name: LOM2
+    type: 1000base-t
+    description: "Optional embedded 1GbE LOM port 2"
+  - name: iDRAC
+    type: 1000base-t
+    mgmt_only: true
+    description: "Dedicated rear iDRAC9 out-of-band management port"
+module-bays:
+  - name: OCP-3.0
+    position: '1'
+    label: OCP NIC 3.0 Slot (x8 PCIe lanes)
+  - name: PCIe-Slot-1
+    position: '1'
+    label: PCIe Gen5 x16 Slot 1 (Rear FH/HL)
+  - name: PCIe-Slot-2
+    position: '2'
+    label: PCIe Gen5 x16 Slot 2 (Rear FH/HL)
+  - name: PCIe-Slot-3
+    position: '3'
+    label: PCIe Gen5 x16 Slot 3 (Rear FH/HL)
+  - name: PCIe-Slot-4
+    position: '4'
+    label: PCIe Gen5 x16 Slot 4 (Rear FH/HL)
+  - name: GPU-Slot-1
+    position: '1'
+    label: Front GPU Slot 1 (Gen5 x16 FH/FL DW or Gen5 x8 SW)
+  - name: GPU-Slot-2
+    position: '2'
+    label: Front GPU Slot 2 (Gen5 x16 FH/FL DW or Gen5 x8 SW)
+  - name: GPU-Slot-3
+    position: '3'
+    label: Front GPU Slot 3 (Gen5 x16 FH/FL DW or Gen5 x8 SW)
+  - name: GPU-Slot-4
+    position: '4'
+    label: Front GPU Slot 4 (Gen5 x16 FH/FL DW or Gen5 x8 SW)
+  - name: BOSS-N1
+    position: '1'
+    label: BOSS-N1 Boot Module (HWRAID, 2x M.2 NVMe)
+  - name: Drive-0
+    position: '0'
+    label: Front Drive Bay 0 (2.5" SAS/SATA/NVMe or E3.S Gen5)
+  - name: Drive-1
+    position: '1'
+    label: Front Drive Bay 1 (2.5" SAS/SATA/NVMe or E3.S Gen5)
+  - name: Drive-2
+    position: '2'
+    label: Front Drive Bay 2 (2.5" SAS/SATA/NVMe or E3.S Gen5)
+  - name: Drive-3
+    position: '3'
+    label: Front Drive Bay 3 (2.5" SAS/SATA/NVMe or E3.S Gen5)
+  - name: Drive-4
+    position: '4'
+    label: Front Drive Bay 4 (2.5" SAS/SATA/NVMe or E3.S Gen5)
+  - name: Drive-5
+    position: '5'
+    label: Front Drive Bay 5 (2.5" SAS/SATA/NVMe or E3.S Gen5)
+  - name: Drive-6
+    position: '6'
+    label: Front Drive Bay 6 (2.5" SAS/SATA/NVMe or E3.S Gen5)
+  - name: Drive-7
+    position: '7'
+    label: Front Drive Bay 7 (2.5" SAS/SATA/NVMe or E3.S Gen5)

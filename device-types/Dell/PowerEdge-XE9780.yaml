@@ -1,0 +1,183 @@
+---
+manufacturer: Dell
+model: PowerEdge XE9780
+part_number: PowerEdge XE9780
+slug: dell-poweredge-xe9780
+subdevice_role: parent
+airflow: front-to-rear
+description: 'PowerEdge XE9780, Dell 10U Air-Cooled AI Rack Server (2x 6th Gen Intel Xeon, 8x HGX B300/B200, 32x DDR5, up to 16x E3.S or 10x U.2 NVMe, PCIe Gen5)'
+front_image: false
+rear_image: false
+u_height: 10
+is_full_depth: true
+custom_fields:
+  dimensions: '10U (439.5 mm / 17.30 in H x 448.0 mm / 17.63 in W x 1044.7 mm / 41.12 in D w/ bezel; 1023 mm / 40.27 in w/o bezel)'
+  airflow_direction: 'front-to-rear (20 fans total: 5 cold-swap mid-tray HPM fans + 15 hot-swap rear fans)'
+  cpu: 'Up to 2x 6th Gen Intel Xeon Scalable (up to 86 cores/CPU, up to 500W max TDP / 350W profile; up to 192 PCIe Gen5 lanes in 2-socket design)'
+  pcie: 'Up to 192 PCIe Gen5 lanes across dual CPUs (PCIe Gen5 x16 riser slots per chassis config) + 1x OCP 3.0 Gen5 x8 + up to 8x CX-8 OSFP (B300 build)'
+  ram: '32x DDR5 ECC RDIMM slots (16/CPU, 8 channels/CPU; up to 6400 MT/s at 1 DPC / 5200 MT/s at 2 DPC; up to 4 TB max, up to 8 TB w/ 256GB DIMMs post-RTS)'
+  storage: 'Up to 16x E3.S Gen5 NVMe or 10x U.2 Gen5 NVMe (post-RTS) direct PCIe drives + 1x BOSS-N1 DC-MHS (2x M.2 NVMe HWRAID)'
+  power_supply: 'Up to 12x 3200W AC Titanium hot-swap PSUs at 54V (73.5mm x 185mm)'
+  global_power_consumption: 'Up to 12x 3200W PSUs; scales with 8x 1100W HGX B300 or 8x 1000W HGX B200 GPUs, dual Xeon CPUs, 32x DDR5 DIMMs, NVMe drives, and 20 fans (user power cap not supported)'
+  datasheet_hardware_reference: http://5.imimg.com/data5/SELLER/Doc/2026/6/617694769/WM/JW/WQ/212405430/poweredge-xe9780-technical-guide.pdf
+comments: |
+  **Dell PowerEdge XE9780 Verified Hardware Specifications, Spec Sheet & Technical Guide Notes:**
+  
+  - **Datasheet / Hardware Reference:**
+    - [Dell PowerEdge XE9780 Technical Guide](http://5.imimg.com/data5/SELLER/Doc/2026/6/617694769/WM/JW/WQ/212405430/poweredge-xe9780-technical-guide.pdf)
+    - [Dell PowerEdge XE Servers / InfoHub](https://www.dell.com/en-us/infohub/servers)
+  - **Dimensions & Form Factor:** **10U** air-cooled rack server; **439.5 mm (17.30 in)** height, **448.0 mm (17.63 in)** width, **1044.7 mm (41.12 in)** depth with bezel (**1023 mm / 40.27 in** without bezel).
+  - **Airflow & Cooling:** **`front-to-rear`** airflow with **5 cold-swap cooling fans** on the mid tray (HPM sled) and **15 hot-swap cooling fans** on the rear of the system (20 fans total).
+  - **CPU & Accelerators:** Up to **two 6th Gen Intel Xeon Scalable** processors (up to 86 cores/CPU, up to 500 W max TDP / 350 W profile; up to 4x UPI @ 24 GT/s) paired with **8x NVIDIA HGX B300 NVL8 (270 GB, 1100 W SXM6)** or **8x NVIDIA HGX B200 (180 GB, 1000 W SXM6)** GPUs via NVIDIA NVLink.
+  - **PCIe Slots & Networking:** Up to **192 PCIe Gen5 lanes** across dual CPUs (up to 136 lanes in 1-socket designs), **PCIe Gen5 x16 riser slots**, **1x OCP 3.0 Gen5 x8** slot, **8x ConnectX-8 OSFP** fabric ports (B300 build), and **2x dedicated iDRAC RJ45** ports.
+  - **RAM:** **32x DDR5 RDIMM slots** (16 per CPU, 8 channels per socket), ECC RDIMM up to **6400 MT/s** (1 DPC) or **5200 MT/s** (2 DPC); up to **4 TB** max (up to **8 TB** with 256 GB DIMMs post-RTS).
+  - **Storage & Boot:** Direct-attach PCIe NVMe up to **16x E3.S Gen5 NVMe** or **10x U.2 Gen5 NVMe** (post-RTS), plus **1x BOSS-N1 DC-MHS** (`2 x M.2` NVMe HWRAID).
+  - **Power Supply & Global Power Consumption:** Up to **12x 3200 W AC Titanium** hot-swap PSUs at **54 V** (73.5 mm × 185 mm); total system power draw scales with GPU/CPU/memory/storage/fan load and does not support user power capping.
+  - **Control Panel Ports:** **1x USB Type-C** (right control panel), **1x USB 2.0** (left control panel), **1x Mini-DisplayPort** (left control panel), and **2x dedicated iDRAC RJ45** ports.
+console-ports:
+  - name: Right-USB-C
+    type: usb-c
+    description: "Right control panel USB Type-C port"
+  - name: Left-USB-2.0
+    type: usb-a
+    description: "Left control panel USB 2.0 port"
+  - name: Left-Mini-DP
+    type: other
+    description: "Left control panel Mini-DisplayPort video console port"
+power-ports:
+  - name: PSU1
+    type: iec-60320-c20
+    maximum_draw: 3200
+    allocated_draw: 3200
+    description: "PSU Bay 1 (3200W AC Titanium at 54V, 73.5mm x 185mm)"
+  - name: PSU2
+    type: iec-60320-c20
+    maximum_draw: 3200
+    allocated_draw: 3200
+    description: "PSU Bay 2 (3200W AC Titanium at 54V, 73.5mm x 185mm)"
+  - name: PSU3
+    type: iec-60320-c20
+    maximum_draw: 3200
+    allocated_draw: 3200
+    description: "PSU Bay 3 (3200W AC Titanium at 54V, 73.5mm x 185mm)"
+  - name: PSU4
+    type: iec-60320-c20
+    maximum_draw: 3200
+    allocated_draw: 3200
+    description: "PSU Bay 4 (3200W AC Titanium at 54V, 73.5mm x 185mm)"
+  - name: PSU5
+    type: iec-60320-c20
+    maximum_draw: 3200
+    allocated_draw: 3200
+    description: "PSU Bay 5 (3200W AC Titanium at 54V, 73.5mm x 185mm)"
+  - name: PSU6
+    type: iec-60320-c20
+    maximum_draw: 3200
+    allocated_draw: 3200
+    description: "PSU Bay 6 (3200W AC Titanium at 54V, 73.5mm x 185mm)"
+  - name: PSU7
+    type: iec-60320-c20
+    maximum_draw: 3200
+    allocated_draw: 3200
+    description: "PSU Bay 7 (3200W AC Titanium at 54V, 73.5mm x 185mm)"
+  - name: PSU8
+    type: iec-60320-c20
+    maximum_draw: 3200
+    allocated_draw: 3200
+    description: "PSU Bay 8 (3200W AC Titanium at 54V, 73.5mm x 185mm)"
+  - name: PSU9
+    type: iec-60320-c20
+    maximum_draw: 3200
+    allocated_draw: 3200
+    description: "PSU Bay 9 (3200W AC Titanium at 54V, 73.5mm x 185mm)"
+  - name: PSU10
+    type: iec-60320-c20
+    maximum_draw: 3200
+    allocated_draw: 3200
+    description: "PSU Bay 10 (3200W AC Titanium at 54V, 73.5mm x 185mm)"
+  - name: PSU11
+    type: iec-60320-c20
+    maximum_draw: 3200
+    allocated_draw: 3200
+    description: "PSU Bay 11 (3200W AC Titanium at 54V, 73.5mm x 185mm)"
+  - name: PSU12
+    type: iec-60320-c20
+    maximum_draw: 3200
+    allocated_draw: 3200
+    description: "PSU Bay 12 (3200W AC Titanium at 54V, 73.5mm x 185mm)"
+interfaces:
+  - name: iDRAC-1
+    type: 1000base-t
+    mgmt_only: true
+    description: "Dedicated iDRAC RJ-45 management port 1"
+  - name: iDRAC-2
+    type: 1000base-t
+    mgmt_only: true
+    description: "Dedicated iDRAC RJ-45 management port 2"
+  - name: CX8-OSFP-1
+    type: 800gbase-x-osfp
+    description: "ConnectX-8 OSFP fabric port 1 (B300 build)"
+  - name: CX8-OSFP-2
+    type: 800gbase-x-osfp
+    description: "ConnectX-8 OSFP fabric port 2 (B300 build)"
+  - name: CX8-OSFP-3
+    type: 800gbase-x-osfp
+    description: "ConnectX-8 OSFP fabric port 3 (B300 build)"
+  - name: CX8-OSFP-4
+    type: 800gbase-x-osfp
+    description: "ConnectX-8 OSFP fabric port 4 (B300 build)"
+  - name: CX8-OSFP-5
+    type: 800gbase-x-osfp
+    description: "ConnectX-8 OSFP fabric port 5 (B300 build)"
+  - name: CX8-OSFP-6
+    type: 800gbase-x-osfp
+    description: "ConnectX-8 OSFP fabric port 6 (B300 build)"
+  - name: CX8-OSFP-7
+    type: 800gbase-x-osfp
+    description: "ConnectX-8 OSFP fabric port 7 (B300 build)"
+  - name: CX8-OSFP-8
+    type: 800gbase-x-osfp
+    description: "ConnectX-8 OSFP fabric port 8 (B300 build)"
+module-bays:
+  - name: OCP-3.0
+    position: '1'
+    label: OCP NIC 3.0 Gen5 x8 Slot
+  - name: PCIe-Slot-1
+    position: '1'
+    label: PCIe Gen5 x16 Riser Slot 1
+  - name: PCIe-Slot-2
+    position: '2'
+    label: PCIe Gen5 x16 Riser Slot 2
+  - name: PCIe-Slot-3
+    position: '3'
+    label: PCIe Gen5 x16 Riser Slot 3
+  - name: PCIe-Slot-4
+    position: '4'
+    label: PCIe Gen5 x16 Riser Slot 4
+  - name: BOSS-N1
+    position: '1'
+    label: BOSS-N1 DC-MHS Boot Module (2x M.2 NVMe HWRAID)
+  - name: Drive-0
+    position: '0'
+    label: Front NVMe Bay 0 (E3.S Gen5 or U.2 Gen5)
+  - name: Drive-1
+    position: '1'
+    label: Front NVMe Bay 1 (E3.S Gen5 or U.2 Gen5)
+  - name: Drive-2
+    position: '2'
+    label: Front NVMe Bay 2 (E3.S Gen5 or U.2 Gen5)
+  - name: Drive-3
+    position: '3'
+    label: Front NVMe Bay 3 (E3.S Gen5 or U.2 Gen5)
+  - name: Drive-4
+    position: '4'
+    label: Front NVMe Bay 4 (E3.S Gen5 or U.2 Gen5)
+  - name: Drive-5
+    position: '5'
+    label: Front NVMe Bay 5 (E3.S Gen5 or U.2 Gen5)
+  - name: Drive-6
+    position: '6'
+    label: Front NVMe Bay 6 (E3.S Gen5 or U.2 Gen5)
+  - name: Drive-7
+    position: '7'
+    label: Front NVMe Bay 7 (E3.S Gen5 or U.2 Gen5)

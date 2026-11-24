@@ -1,50 +1,204 @@
 ---
 manufacturer: Dell
 model: PowerEdge R760xd2
+part_number: PowerEdge R760xd2
 slug: dell-poweredge-r760xd2
+subdevice_role: parent
+description: 'PowerEdge R760xd2, Dell 2U Storage-Dense Rack Server (Up to 2x 4th/5th Gen Intel Xeon, 16x DDR5, 28 Drive Bays, BOSS-N1, 5x PCIe Gen4 Slots)'
 front_image: true
 rear_image: true
 u_height: 2
-weight: 46.3
-weight_unit: kg
 is_full_depth: true
-airflow: front-to-rear
+weight: 52.29
+weight_unit: lb
+custom_fields:
+  dimensions: 86.8 x 481.6 x 837 mm (3.41 x 18.96 x 32.95 in) chassis; 872.74 mm to PSU handle / 907.74 mm spec sheet depth
+  cpu: Up to 2x 4th Gen Intel Xeon Scalable (up to 32 cores/CPU) or 5th Gen Intel Xeon Scalable (up to 28 cores/CPU)
+  pcie: 'Up to 5x PCIe Gen4 slots: Slot 1 (x16 LP/HL), Slot 2 (x8/x16 LP/HL or x16 FH/FL/FH/HL), Slot 3 (x16 LP/HL or x16 FH/FL/FH/HL), Slot 4 (x16 LP/HL), Slot 5 (x16 LP/HL dedicated PERC) + optional OCP 3.0'
+  ram: 16x DDR5 ECC RDIMM slots (up to 1.5 TB max; up to 4800 MT/s supported speed depending on CPU SKU)
+  storage: '28 Drive Bays: Front (12x 3.5" SAS/SATA, max 264TB) + Mid (12x 3.5" SAS/SATA, max 264TB) + Rear (4x 3.5" SAS/SATA max 88TB, 4x 2.5" NVMe in 3.5" carrier, 2x 2.5" NVMe, or 4x E3.S NVMe max 30.72TB) + BOSS-N1 (2x M.2 NVMe HWRAID)'
+  storage_controllers: 'Internal RAID: PERC H965i, PERC H755, PERC H355 | Internal HBA: HBA355i | External: PERC H965e, HBA355e | Boot: BOSS-N1'
+  front_ports: 1x iDRAC Direct (Micro-AB USB) + 1x USB 2.0
+  rear_ports: 1x Dedicated iDRAC Ethernet + 1x USB 2.0 + 1x USB 3.0 + 1x VGA + 2x 1GbE LOM
+  power_supply: Redundant 700W, 1100W (AC/HVDC or -48 to -60 VDC LVDC), 1400W, or 1800W PSUs
+  global_power_consumption: Up to 1800W PSU capacity (700W/1100W/1400W/1800W options); actual global power draw varies by CPU, memory, 28-bay storage, and GPU load (up to 2x 75W SW / 1x 180W DW)
+  datasheet_hardware_reference: https://www.dell.com/support/manuals/en-us/poweredge-r760xd2/r760xd2_ism/
 comments: |
-  [Specsheet](https://www.delltechnologies.com/asset/en-gb/products/servers/technical-support/poweredge-r760xd2-spec-sheet.pdf)
-  [Technical Guide](https://www.delltechnologies.com/asset/en-gb/products/servers/technical-support/poweredge-r760xd2-technical-guide.pdf)
+  **Dell PowerEdge R760xd2 Verified Hardware Specifications & Port Layout:**
+
+  - **Datasheet / Hardware Reference:**
+    - [Dell PowerEdge R760xd2 Installation and Service Manual](https://www.dell.com/support/manuals/en-us/poweredge-r760xd2/r760xd2_ism/)
+    - [Dell PowerEdge R760xd2 Spec Sheet](https://www.dell.com/en-us/shop/ipovw/poweredge-r760xd2)
+  - **Dimensions & Weight:** 2U rack server; **86.8 x 481.6 x 837 mm** (**3.41 x 18.96 x 32.95 in**) chassis to PSU surface (**872.74 mm** to PSU handle / **907.74 mm** spec sheet depth); weight **52.29 lb (23.72 kg)** unpopulated up to **102.07 lb (46.3 kg)** fully loaded with drives.
+  - **Front & Rear Ports:**
+    - **Front:** 1x iDRAC Direct (Micro-AB USB, managed exclusively by iDRAC) and 1x USB 2.0.
+    - **Rear:** 1x Dedicated iDRAC9 Ethernet, 2x 1GbE LOM, 1x VGA, 1x USB 2.0, and 1x USB 3.0.
+  - **CPU:** Up to **two 4th Gen Intel Xeon Scalable** processors (up to 32 cores/CPU) or **two 5th Gen Intel Xeon Scalable** processors (up to 28 cores/CPU).
+  - **PCIe Slots (1–5) & Networking:**
+    - **Slot 1:** 1x x16 Gen4 Low Profile, Half Length
+    - **Slot 2:** 1x x8 (x16 connector) Gen4 LP/HL, or 1x x16 Gen4 Full Height/Full Length or Full Height/Half Length
+    - **Slot 3:** 1x x16 Gen4 LP/HL, or 1x x16 Gen4 Full Height/Full Length or Full Height/Half Length
+    - **Slot 4:** 1x x16 Gen4 Low Profile, Half Length
+    - **Slot 5:** 1x x16 Gen4 Low Profile, Half Length (dedicated for internal PERC controller)
+    - Plus optional **1x OCP 3.0** card, **2x 1GbE LOM**, and dedicated **iDRAC9** port.
+  - **RAM:** **16 DDR5 DIMM slots** (8 per CPU), ECC RDIMM only, up to **1.5 TB** max (up to 4800 MT/s supported speed depending on CPU SKU).
+  - **Drive Bays (Up to 28 Bays Total, Max 616 TB Raw):**
+    - **Front Bays (0–11):** Up to 12 x 3.5" hot-swap SAS/SATA drives (max 264 TB)
+    - **Mid Bays (12–23):** Up to 12 x 3.5" hot-swap SAS/SATA drives (max 264 TB)
+    - **Rear Bays (24–27):** Up to 4 x 3.5" SAS/SATA (max 88 TB), 4 x 2.5" NVMe with 3.5" carrier (max 30.72 TB), 2 x 2.5" NVMe (max 15.36 TB), or 4 x E3.S NVMe (max 30.72 TB)
+  - **Storage Controllers & Boot:**
+    - **Internal RAID:** `PERC H965i` (8GB NV cache, PCIe Gen4), `PERC H755` (8GB NV cache, PCIe Gen4), `PERC H355` (PCIe Gen4)
+    - **Internal Non-RAID HBA:** `HBA355i` (12Gb/s SAS/SATA pass-through)
+    - **External Controllers:** `PERC H965e` (RAID) and `HBA355e` (non-RAID HBA)
+    - **Internal Boot:** `BOSS-N1` (Boot Optimized Storage Subsystem) with hardware RAID across 2 x M.2 NVMe hot-swappable SSDs, or internal USB
+  - **Power Supply & Global Power Consumption:** Redundant hot-swap **700 W**, **1100 W** (AC/HVDC or -48 to -60 VDC LVDC), **1400 W** (AC/HVDC or 277 VAC / 336 HVDC), and **1800 W** (200–240 VAC / 240 HVDC) PSUs.
 console-ports:
-  - name: Rear Serial
-    type: de-9
+  - name: Front-iDRAC-Direct
+    type: usb-micro-ab
+    description: "Front 1x iDRAC Direct (Micro-AB USB) port (managed exclusively by iDRAC)"
+  - name: Front-USB-2.0
+    type: usb-a
+    description: "Front 1x USB 2.0 port"
+  - name: Rear-USB-2.0
+    type: usb-a
+    description: "Rear 1x USB 2.0 port"
+  - name: Rear-USB-3.0
+    type: usb-a
+    description: "Rear 1x USB 3.0 port"
+  - name: Rear-VGA
+    type: other
+    description: "Rear 1x VGA video console port"
+power-ports:
+  - name: PSU1
+    type: iec-60320-c14
+    maximum_draw: 1800
+    allocated_draw: 1800
+    description: "Power Supply Bay 1 (Supports 700W, 1100W, 1400W, or 1800W AC/HVDC/LVDC PSUs)"
+  - name: PSU2
+    type: iec-60320-c14
+    maximum_draw: 1800
+    allocated_draw: 1800
+    description: "Power Supply Bay 2 (Supports 700W, 1100W, 1400W, or 1800W AC/HVDC/LVDC PSUs)"
 interfaces:
-  - name: Gig-E 1
+  - name: LOM1
     type: 1000base-t
-  - name: Gig-E 2
+    description: "Embedded 1GbE LOM port 1"
+  - name: LOM2
     type: 1000base-t
+    description: "Embedded 1GbE LOM port 2"
   - name: iDRAC
-    label: iDRAC
     type: 1000base-t
     mgmt_only: true
+    description: "Dedicated rear iDRAC9 out-of-band management port"
 module-bays:
-  - name: PSU-1
-    label: '1'
+  - name: PSU-Bay-1
     position: '1'
-  - name: PSU-2
-    label: '2'
+    label: Power Supply Bay 1
+  - name: PSU-Bay-2
     position: '2'
-  - name: NUMA 0 - OCP slot 1
-    position: OCP-1
-  - name: NUMA 0 - PCIe slot 1 - LP
-    position: PCIe-1
-    label: '1'
-  - name: NUMA 0 - PCIe slot 2 - LP/FH
-    position: PCIe-2
-    label: '2'
-  - name: NUMA 0 - PCIe slot 3 - LP/FH
-    position: PCIe-3
-    label: '3'
-  - name: NUMA 0 - PCIe slot 4 - LP
-    position: PCIe-4
-    label: '4'
-  - name: NUMA 1 - PCIe slot 5 - LP
-    position: PCIe-5
-    label: '5'
+    label: Power Supply Bay 2
+  - name: OCP-3.0
+    position: '1'
+    label: OCP NIC 3.0 Slot
+  - name: PCIe-Slot-1
+    position: '1'
+    label: PCIe Slot 1 (x16 Gen4 LP/HL)
+  - name: PCIe-Slot-2
+    position: '2'
+    label: PCIe Slot 2 (x8/x16 Gen4 LP/HL or x16 FH/FL/FH/HL)
+  - name: PCIe-Slot-3
+    position: '3'
+    label: PCIe Slot 3 (x16 Gen4 LP/HL or x16 FH/FL/FH/HL)
+  - name: PCIe-Slot-4
+    position: '4'
+    label: PCIe Slot 4 (x16 Gen4 LP/HL)
+  - name: PCIe-Slot-5
+    position: '5'
+    label: PCIe Slot 5 (x16 Gen4 LP/HL - Dedicated PERC)
+  - name: BOSS-N1
+    position: '1'
+    label: BOSS-N1 Boot Module (2x M.2 NVMe HWRAID)
+  - name: Drive-Front-0
+    position: '0'
+    label: Front Bay 0 (3.5" SAS/SATA)
+  - name: Drive-Front-1
+    position: '1'
+    label: Front Bay 1 (3.5" SAS/SATA)
+  - name: Drive-Front-2
+    position: '2'
+    label: Front Bay 2 (3.5" SAS/SATA)
+  - name: Drive-Front-3
+    position: '3'
+    label: Front Bay 3 (3.5" SAS/SATA)
+  - name: Drive-Front-4
+    position: '4'
+    label: Front Bay 4 (3.5" SAS/SATA)
+  - name: Drive-Front-5
+    position: '5'
+    label: Front Bay 5 (3.5" SAS/SATA)
+  - name: Drive-Front-6
+    position: '6'
+    label: Front Bay 6 (3.5" SAS/SATA)
+  - name: Drive-Front-7
+    position: '7'
+    label: Front Bay 7 (3.5" SAS/SATA)
+  - name: Drive-Front-8
+    position: '8'
+    label: Front Bay 8 (3.5" SAS/SATA)
+  - name: Drive-Front-9
+    position: '9'
+    label: Front Bay 9 (3.5" SAS/SATA)
+  - name: Drive-Front-10
+    position: '10'
+    label: Front Bay 10 (3.5" SAS/SATA)
+  - name: Drive-Front-11
+    position: '11'
+    label: Front Bay 11 (3.5" SAS/SATA)
+  - name: Drive-Mid-12
+    position: '12'
+    label: Mid Bay 12 (3.5" SAS/SATA)
+  - name: Drive-Mid-13
+    position: '13'
+    label: Mid Bay 13 (3.5" SAS/SATA)
+  - name: Drive-Mid-14
+    position: '14'
+    label: Mid Bay 14 (3.5" SAS/SATA)
+  - name: Drive-Mid-15
+    position: '15'
+    label: Mid Bay 15 (3.5" SAS/SATA)
+  - name: Drive-Mid-16
+    position: '16'
+    label: Mid Bay 16 (3.5" SAS/SATA)
+  - name: Drive-Mid-17
+    position: '17'
+    label: Mid Bay 17 (3.5" SAS/SATA)
+  - name: Drive-Mid-18
+    position: '18'
+    label: Mid Bay 18 (3.5" SAS/SATA)
+  - name: Drive-Mid-19
+    position: '19'
+    label: Mid Bay 19 (3.5" SAS/SATA)
+  - name: Drive-Mid-20
+    position: '20'
+    label: Mid Bay 20 (3.5" SAS/SATA)
+  - name: Drive-Mid-21
+    position: '21'
+    label: Mid Bay 21 (3.5" SAS/SATA)
+  - name: Drive-Mid-22
+    position: '22'
+    label: Mid Bay 22 (3.5" SAS/SATA)
+  - name: Drive-Mid-23
+    position: '23'
+    label: Mid Bay 23 (3.5" SAS/SATA)
+  - name: Drive-Rear-24
+    position: '24'
+    label: Rear Bay 24 (3.5" SAS/SATA or 2.5"/E3.S NVMe)
+  - name: Drive-Rear-25
+    position: '25'
+    label: Rear Bay 25 (3.5" SAS/SATA or 2.5"/E3.S NVMe)
+  - name: Drive-Rear-26
+    position: '26'
+    label: Rear Bay 26 (3.5" SAS/SATA or 2.5"/E3.S NVMe)
+  - name: Drive-Rear-27
+    position: '27'
+    label: Rear Bay 27 (3.5" SAS/SATA or 2.5"/E3.S NVMe)

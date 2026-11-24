@@ -1,0 +1,165 @@
+---
+manufacturer: Dell
+model: PowerEdge XE9685L
+part_number: PowerEdge XE9685L
+slug: dell-poweredge-xe9685l
+subdevice_role: parent
+airflow: front-to-rear
+description: 'PowerEdge XE9685L, Dell 4U Liquid-Cooled AI Rack Server (2x 5th Gen AMD EPYC 9005, 8x HGX B200, 24x DDR5, 8x 2.5" NVMe, 12x PCIe Gen5 x16)'
+front_image: false
+rear_image: false
+u_height: 4
+is_full_depth: true
+weight: 202.0
+weight_unit: lb
+custom_fields:
+  dimensions: '4U (174.3 mm / 6.86 in H x 447 mm / 17.59 in upper 2U / 434 mm / 17.08 in lower 2U W x 1037.57 mm / 40.82 in D w/ bezel; 1025.6 mm / 40.37 in w/o bezel; 91.63 kg / 202.00 lb)'
+  cooling_method: 'Direct Liquid Cooling (DLC) on CPUs, GPUs, and NVLink switches + Air Cooling (up to 12x HPR Gold fans: up to 6 top layer, up to 6 bottom layer)'
+  airflow_direction: 'front-to-rear'
+  cpu: 'Up to 2x 5th Gen AMD EPYC 9005 Series processors (up to 192 cores/CPU)'
+  pcie: 'Up to 12x PCIe Gen5 x16 full-height, half-length (FH/HL) slots + 1x OCP 3.0 (x8 PCIe lanes) + 2x 1GbE LOM; 8x NVIDIA HGX B200 (180GB, 1000W SXM6) via NVLink'
+  ram: '24x DDR5 RDIMM slots (12/CPU, registered ECC DDR5 only, up to 3 TB max, speeds up to 6400 MT/s)'
+  storage: 'Up to 8x 2.5" NVMe SSDs (up to 122.88 TB raw, GPUDirect Storage optimized) + BOSS-N1 internal boot (HWRAID 1, 2x M.2 NVMe SSDs)'
+  power_supply: '6x 3000W Titanium hot-swap redundant PSUs (3000W at 209.1-240 VAC or 240 VDC; 2800W at 200-209 VAC)'
+  global_power_consumption: 'Up to 6x 3000W Titanium PSUs; total draw scales with 8x 1000W HGX B200 GPUs, dual EPYC 9005 CPUs, 24x DDR5 DIMMs, NVMe drives, and up to 12 HPR Gold fans'
+  datasheet_hardware_reference: https://www.dell.com/support/manuals/en-us/poweredge-xe9685l/pexe9685l_ism_pub/expansion-card-installation-guidelines?guid=guid-d3fc8e8c-cf82-4ac0-93ff-5e9783a49176&lang=en-us
+comments: |
+  **Dell PowerEdge XE9685L Verified Hardware Specifications, Spec Sheet & Technical Guide Notes:**
+
+  - **Datasheet / Hardware Reference:**
+    - [Dell PowerEdge XE9685L Installation and Service Manual](https://www.dell.com/support/manuals/en-us/poweredge-xe9685l/pexe9685l_ism_pub/expansion-card-installation-guidelines?guid=guid-d3fc8e8c-cf82-4ac0-93ff-5e9783a49176&lang=en-us)
+  - **Dimensions & Weight:** **4U** rack server (split upper 2U CPU / lower 2U GPU chassis); **174.3 mm (6.86 in)** height, **447 mm (17.59 in)** upper 2U / **434 mm (17.08 in)** lower 2U width, **1037.57 mm (40.82 in)** depth with bezel (**1025.6 mm / 40.37 in** without bezel); weight **91.63 kg (202.00 lb)**.
+  - **Airflow & Cooling Method:** **`front-to-rear`** airflow with **Direct Liquid Cooling (DLC)** on CPUs, GPUs, and NVLink switches, supported by up to **12x High-Performance (HPR) Gold grade fans** (up to 6 on the top layer and up to 6 on the bottom layer).
+  - **CPU:** Up to **two 5th Gen AMD EPYC 9005 Series** processors (up to **192 cores** per processor).
+  - **Accelerators & PCIe Slots:**
+    - **GPUs:** **8x NVIDIA HGX B200 (180 GB, 1000 W SXM6)** GPUs interconnected via NVIDIA NVLink.
+    - **PCIe Expansion Slots:** Up to **12x PCIe Gen5 x16 full-height, half-length (FH/HL)** slots, plus **1x OCP 3.0 (`x8` PCIe lanes)** and **2x 1GbE** embedded NICs.
+  - **RAM:** **24x DDR5 RDIMM slots** (12 per socket), registered ECC DDR5 DIMMs only, up to **3 TB** max, up to **6400 MT/s**.
+  - **Storage & Boot:** Up to **8x 2.5" NVMe SSDs** (up to **122.88 TB** raw) plus **BOSS-N1** internal boot (`HWRAID 1`, `2 x M.2` NVMe SSDs).
+  - **Power Supply & Global Power Consumption:** Redundant hot-swap **6x 3000 W Titanium** PSUs (`3000 W` at `209.1–240 VAC` or `240 VDC`; `2800 W` at `200–209 VAC`).
+  - **Front & Rear Ports:** Front `1 x iDRAC Direct (Micro-AB USB)`, `1 x USB 2.0`, `1 x VGA`; Rear `1 x USB 2.0`, `1 x USB 3.0`, `1 x Dedicated iDRAC Ethernet`.
+console-ports:
+  - name: Front-iDRAC-Direct
+    type: usb-micro-ab
+    description: "Front 1x iDRAC Direct (Micro-AB USB) port"
+  - name: Front-USB-2.0
+    type: usb-a
+    description: "Front 1x USB 2.0 port"
+  - name: Front-VGA
+    type: other
+    description: "Front 1x VGA video console port"
+  - name: Rear-USB-2.0
+    type: usb-a
+    description: "Rear 1x USB 2.0 port"
+  - name: Rear-USB-3.0
+    type: usb-a
+    description: "Rear 1x USB 3.0 port"
+power-ports:
+  - name: PSU1
+    type: iec-60320-c20
+    maximum_draw: 3000
+    allocated_draw: 3000
+    description: "PSU Bay 1 (3000W Titanium at 209.1-240 VAC or 240 VDC; 2800W at 200-209 VAC)"
+  - name: PSU2
+    type: iec-60320-c20
+    maximum_draw: 3000
+    allocated_draw: 3000
+    description: "PSU Bay 2 (3000W Titanium at 209.1-240 VAC or 240 VDC; 2800W at 200-209 VAC)"
+  - name: PSU3
+    type: iec-60320-c20
+    maximum_draw: 3000
+    allocated_draw: 3000
+    description: "PSU Bay 3 (3000W Titanium at 209.1-240 VAC or 240 VDC; 2800W at 200-209 VAC)"
+  - name: PSU4
+    type: iec-60320-c20
+    maximum_draw: 3000
+    allocated_draw: 3000
+    description: "PSU Bay 4 (3000W Titanium at 209.1-240 VAC or 240 VDC; 2800W at 200-209 VAC)"
+  - name: PSU5
+    type: iec-60320-c20
+    maximum_draw: 3000
+    allocated_draw: 3000
+    description: "PSU Bay 5 (3000W Titanium at 209.1-240 VAC or 240 VDC; 2800W at 200-209 VAC)"
+  - name: PSU6
+    type: iec-60320-c20
+    maximum_draw: 3000
+    allocated_draw: 3000
+    description: "PSU Bay 6 (3000W Titanium at 209.1-240 VAC or 240 VDC; 2800W at 200-209 VAC)"
+interfaces:
+  - name: LOM1
+    type: 1000base-t
+    description: "Embedded 1GbE LOM port 1"
+  - name: LOM2
+    type: 1000base-t
+    description: "Embedded 1GbE LOM port 2"
+  - name: iDRAC
+    type: 1000base-t
+    mgmt_only: true
+    description: "Dedicated rear iDRAC9 out-of-band management port"
+module-bays:
+  - name: OCP-3.0
+    position: '1'
+    label: OCP NIC 3.0 Slot (x8 PCIe lanes)
+  - name: PCIe-Slot-1
+    position: '1'
+    label: PCIe Gen5 x16 Slot 1 (FH/HL)
+  - name: PCIe-Slot-2
+    position: '2'
+    label: PCIe Gen5 x16 Slot 2 (FH/HL)
+  - name: PCIe-Slot-3
+    position: '3'
+    label: PCIe Gen5 x16 Slot 3 (FH/HL)
+  - name: PCIe-Slot-4
+    position: '4'
+    label: PCIe Gen5 x16 Slot 4 (FH/HL)
+  - name: PCIe-Slot-5
+    position: '5'
+    label: PCIe Gen5 x16 Slot 5 (FH/HL)
+  - name: PCIe-Slot-6
+    position: '6'
+    label: PCIe Gen5 x16 Slot 6 (FH/HL)
+  - name: PCIe-Slot-7
+    position: '7'
+    label: PCIe Gen5 x16 Slot 7 (FH/HL)
+  - name: PCIe-Slot-8
+    position: '8'
+    label: PCIe Gen5 x16 Slot 8 (FH/HL)
+  - name: PCIe-Slot-9
+    position: '9'
+    label: PCIe Gen5 x16 Slot 9 (FH/HL)
+  - name: PCIe-Slot-10
+    position: '10'
+    label: PCIe Gen5 x16 Slot 10 (FH/HL)
+  - name: PCIe-Slot-11
+    position: '11'
+    label: PCIe Gen5 x16 Slot 11 (FH/HL)
+  - name: PCIe-Slot-12
+    position: '12'
+    label: PCIe Gen5 x16 Slot 12 (FH/HL)
+  - name: BOSS-N1
+    position: '1'
+    label: BOSS-N1 Boot Module (HWRAID 1, 2x M.2 NVMe)
+  - name: Drive-0
+    position: '0'
+    label: Front Drive Bay 0 (2.5" NVMe)
+  - name: Drive-1
+    position: '1'
+    label: Front Drive Bay 1 (2.5" NVMe)
+  - name: Drive-2
+    position: '2'
+    label: Front Drive Bay 2 (2.5" NVMe)
+  - name: Drive-3
+    position: '3'
+    label: Front Drive Bay 3 (2.5" NVMe)
+  - name: Drive-4
+    position: '4'
+    label: Front Drive Bay 4 (2.5" NVMe)
+  - name: Drive-5
+    position: '5'
+    label: Front Drive Bay 5 (2.5" NVMe)
+  - name: Drive-6
+    position: '6'
+    label: Front Drive Bay 6 (2.5" NVMe)
+  - name: Drive-7
+    position: '7'
+    label: Front Drive Bay 7 (2.5" NVMe)

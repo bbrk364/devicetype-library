@@ -1,0 +1,102 @@
+---
+manufacturer: Dell
+model: PowerEdge XE8712
+part_number: PowerEdge XE8712
+slug: dell-poweredge-xe8712
+subdevice_role: parent
+airflow: front-to-rear
+description: 'PowerEdge XE8712, Dell 1OU Liquid-Cooled Rack-Scale AI Sled (2x NVIDIA Grace 72-Core, 4x Blackwell Ultra, 960GB LPDDR5X, E3.S NVMe, up to 4x PCIe Gen5 x16)'
+front_image: false
+rear_image: false
+u_height: 1
+is_full_depth: true
+weight: 72.9
+weight_unit: lb
+custom_fields:
+  dimensions: '1OU Sled (46.45 mm / 1.83 in H x 560.0 mm / 22.05 in W x 840.85 mm / 33.10 in D spec sheet; 46.2 x 537 x 833.82 mm guide Table 2; 33.07 kg / 72.90 lb max, 30 kg baseline)'
+  cpu: 'Up to 2x NVIDIA Grace (72 cores/CPU, up to 3.1 GHz; 600W max tray CPU TDP / 300W acoustic config; 900 GB/s NVLink CPU-GPU to 4x Blackwell Ultra GPUs with 192 GB HBM3e each)'
+  pcie: 'Up to 4x PCIe Gen5 x16 (32 GT/s) FHHL front riser slots (RC0/RC5/RC6: 4 slots; RC2/RC7: 3 slots; RC1: 2 slots; supports BlueField-3 SuperNIC FHHL or CX7/CX8) + 1x OCP 3.0 Gen5 x16 (slot 3, 86W)'
+  ram: '960 GB LPDDR5X with ECC soldered per tray (480 GB/CPU, no DIMM slots or CXL 2.0 expansion) + 192 GB HBM3e/GPU (768 GB total GPU HBM3e across 4 GPUs)'
+  storage: 'Front EDSFF E3.S Gen5 NVMe drive bays (e.g., 2x or 4x E3.S NVMe) + M.2 NVMe boot support'
+  power_supply: 'Up to 54 VDC rack busbar via IR7000 Power Shelf (PS33: 33 kW, 6x 5500W AC PSUs; no sled-internal PSU cartridges)'
+  global_power_consumption: 'Rack busbar / DLC sled architecture (IR7000 PS33 33 kW shelf; up to 264 kW per rack / 10 kW per OU liquid heat capture; actual tray draw varies by GPU/CPU load and fans)'
+  datasheet_hardware_reference: https://www.dell.com/en-us/shop/ipovw/poweredge-xe8712
+comments: |
+  **Dell PowerEdge XE8712 Verified Hardware Specifications, Spec Sheet & Technical Guide Notes:**
+
+  - **Datasheet / Hardware Reference:**
+    - [Dell PowerEdge XE8712 Product Page & Spec Sheet](https://www.dell.com/en-us/shop/ipovw/poweredge-xe8712)
+    - [Dell PowerEdge XE8712 with NVIDIA GB200](https://www.dell.com/en-us/infohub/articles/poweredge-xe8712-with-nvidia-gb200-a-high-density-foundational-server-for-rack-scale-ai-2)
+    - [Dell PowerEdge XE8712 Installation and Service Manual](https://www.dell.com/support/manuals/en-us/poweredge-xe8712/pexe8712_ism_pub/install-an-expansion-card-into-the-expansion-card-riser.?guid=guid-724d5bb6-9c94-47ca-af3d-92e2e65d1878&lang=en-us)
+  - **Airflow & Cooling:** `front-to-rear` airflow with **8x cooling fans** (in four pairs at the rear; HPR Gold) combined with **Direct Liquid Cooling (DLC)** on CPUs and GPUs (left/right cold plates, inner manifolds with leak sensors, 21-inch UQDB06 blind-mate manifolds up to 10 kW per OU) and air cooling for supporting components.
+  - **Dimensions & Weight:** **1OU** (1 OU = 48 mm H × 537 mm W) compute tray for **IR7044 (44 OU)** or **IR7050 (50 OU)** ORv3 racks (3–36 trays / up to 144 GPUs per 50OU rack). Spec sheet: `46.45 mm (1.83 in)` H × `560.0 mm (22.05 in)` W × `840.85 mm (33.10 in)` D, up to `33.07 kg (72.90 lb)` (`30 kg` baseline).
+  - **CPU & Accelerators:** **2x NVIDIA Grace** (72 cores/CPU, up to 3.1 GHz) + **4x NVIDIA Blackwell Ultra** GPUs (192 GB HBM3e each; 768 GB total GPU HBM3e) with **900 GB/s** coherent NVLink CPU–GPU interconnect.
+  - **PCIe Slots & Networking:**
+    - **Front Riser PCIe Slots:** Up to **4x PCIe Gen5 x16 (32 GT/s) FHHL** slots (`RC0/RC5/RC6`: 4 slots; `RC2/RC7`: 3 slots; `RC1`: 2 slots; supports e.g. 1x BlueField-3 SuperNIC FHHL or CX7/CX8 fabric options).
+    - **OCP & Management:** **1x OCP 3.0 Gen5 x16** (slot 3, 86 W, e.g. Mellanox 2x 25GbE SFP28) and **2x RJ45 dedicated iDRAC Ethernet** ports.
+  - **RAM & Storage:** **960 GB LPDDR5X with ECC** soldered per tray (`480 GB/CPU`, no DIMM slots or CXL 2.0 expansion) + `192 GB HBM3e/GPU`; front **EDSFF E3.S Gen5 NVMe** drive bays + **M.2 NVMe** boot.
+  - **Power Supply & Global Power Consumption:** Powered from the rack busbar up to **54 VDC** via the IR7000 **PS33 (33 kW, 6x 5500 W AC PSUs)** power shelf (up to **264 kW** per rack on spec sheet).
+  - **Front Ports:** **1x USB 3.0 Type-A**, **1x USB 2.0 Host/Managed Type-C**, **2x RJ45 dedicated iDRAC Ethernet** ports, and **1x Mini-DisplayPort**.
+console-ports:
+  - name: Front-USB-Console
+    type: usb-c
+    description: "Front 1x USB 2.0 Host/Managed Type-C port"
+  - name: Front-USB-3.0
+    type: usb-a
+    description: "Front 1x USB 3.0 Type-A port"
+  - name: Front-Mini-DP
+    type: other
+    description: "Front 1x Mini-DisplayPort video console port"
+power-ports:
+  - name: Busbar-PWR-A
+    type: dc-terminal
+    description: "Up to 54 VDC rack busbar power input A (IR7000 PS33 33 kW power shelf)"
+  - name: Busbar-PWR-B
+    type: dc-terminal
+    description: "Up to 54 VDC rack busbar power input B (IR7000 PS33 33 kW power shelf)"
+interfaces:
+  - name: iDRAC-Front-1
+    type: 1000base-t
+    mgmt_only: true
+    description: "Front dedicated iDRAC RJ-45 management port 1"
+  - name: iDRAC-Front-2
+    type: 1000base-t
+    mgmt_only: true
+    description: "Front dedicated iDRAC RJ-45 management port 2"
+  - name: OCP-Eth-1
+    type: 25gbase-x-sfp28
+    description: "OCP 3.0 slot 3 NIC port 1 (e.g., 25GbE SFP28 / fabric option)"
+  - name: OCP-Eth-2
+    type: 25gbase-x-sfp28
+    description: "OCP 3.0 slot 3 NIC port 2 (e.g., 25GbE SFP28 / fabric option)"
+  - name: Fabric-OSFP-1
+    type: 800gbase-x-osfp
+    description: "High-speed fabric OSFP port 1 (CX8 / fabric option)"
+  - name: Fabric-OSFP-2
+    type: 800gbase-x-osfp
+    description: "High-speed fabric OSFP port 2 (CX8 / fabric option)"
+module-bays:
+  - name: OCP-3.0
+    position: '3'
+    label: OCP NIC 3.0 Gen5 x16 Slot (Slot 3, 86W)
+  - name: PCIe-Slot-1
+    position: '1'
+    label: PCIe Gen5 x16 FHHL Riser Slot 1 (Front Riser)
+  - name: PCIe-Slot-2
+    position: '2'
+    label: PCIe Gen5 x16 FHHL Riser Slot 2 (Front Riser)
+  - name: PCIe-Slot-3
+    position: '3'
+    label: PCIe Gen5 x16 FHHL Riser Slot 3 (Front Riser)
+  - name: PCIe-Slot-4
+    position: '4'
+    label: PCIe Gen5 x16 FHHL Riser Slot 4 (Front Riser)
+  - name: M2-Boot
+    position: '1'
+    label: M.2 NVMe Boot Module
+  - name: Drive-E3S-0
+    position: '0'
+    label: Front EDSFF E3.S Gen5 NVMe Bay 0
+  - name: Drive-E3S-1
+    position: '1'
+    label: Front EDSFF E3.S Gen5 NVMe Bay 1

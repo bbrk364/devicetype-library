@@ -1,0 +1,151 @@
+---
+manufacturer: Dell
+model: PowerEdge XE7740
+part_number: PowerEdge XE7740
+slug: dell-poweredge-xe7740
+subdevice_role: parent
+airflow: front-to-rear
+description: 'PowerEdge XE7740, Dell 4U Air-Cooled AI Rack Server (2x Intel Xeon 6, up to 8x DW 600W or 16x SW GPUs, 32x DDR5, 8x E3.S NVMe, 8x PCIe Gen5 FH-HL)'
+front_image: false
+rear_image: false
+u_height: 4
+is_full_depth: true
+weight: 157.3
+weight_unit: lb
+custom_fields:
+  dimensions: '4U (174.3 mm H x 482 mm W x 899.56 mm D w/ bezel; 886.73 mm w/o bezel; up to 71.35 kg / 157.30 lb)'
+  airflow_direction: 'front-to-rear (N+1 hot-swap redundancy)'
+  cooling_method: 'Air Cooling (4 dual-fan HPR Platinum modules in mid tray + 12 HPR Platinum front fans)'
+  cpu: 'Up to 2x Intel Xeon 6 series processors (up to 86 cores/CPU; 88x PCIe 5.0 lanes and 8 memory channels/CPU; up to 4x UPI 2.0 @ 24 GT/s)'
+  pcie: '8x PCIe Gen5 x16 FH-HL slots (up to 150W each, slots 1-4 & 6-9) + 1x OCP 3.0 SFF (Gen5 x8, slot 5, up to 2x 100GbE) + 16x PCIe Gen5 x16 FH-FL GPU slots on PBB (4 PCIe switches: 8x DW up to 600W or 16x SW)'
+  ram: '32x DDR5 RDIMM slots (16/CPU, 8 channels x 2 DIMMs; up to 4 TB max / 32x 128GB; 6400 MT/s at 1 DPC or 5200 MT/s at 2 DPC)'
+  storage: 'Front 8x EDSFF E3.S Gen5 NVMe direct-attached bays (up to 122.88 TB max; no rear bays or PERC) + BOSS-N1 DC-MHS (2x M.2 NVMe HWRAID 1 boot)'
+  power_supply: 'Up to 8x 73.5mm hot-plug PSUs (PSUs 1-2 CPU zone, PSUs 3-8 GPU zone): 3200W Titanium (2900W at 200-220V; 277V AC / HVDC options) or 2400W Titanium (1400W at 100-120V)'
+  global_power_consumption: 'Up to 8x 3200W/2400W PSUs (1+1 / 3+3 redundancy options); actual global draw scales with Xeon 6 TDP, 32x DDR5 DIMMs, 8x E3.S NVMe drives, HPR Platinum fans, and up to 8x 600W DW or 16x SW GPUs'
+  datasheet_hardware_reference: https://www.dell.com/support/manuals/en-us/poweredge-xe7740/pexe7740_ism_pub/poweredge-xe7740-system-configurations-and-features?guid=guid-9431d838-c54f-4d26-9be8-e4e77eb8d202&lang=en-us
+comments: |
+  **Dell PowerEdge XE7740 Verified Hardware Specifications, Spec Sheet & Technical Guide Notes:**
+  
+  - **Datasheet / Hardware Reference:**
+    - [Dell PowerEdge XE7740 Installation and Service Manual](https://www.dell.com/support/manuals/en-us/poweredge-xe7740/pexe7740_ism_pub/poweredge-xe7740-system-configurations-and-features?guid=guid-9431d838-c54f-4d26-9be8-e4e77eb8d202&lang=en-us)
+    - [Dell PowerEdge XE7740 Support & Manuals](https://www.dell.com/support/product-details/en-us/product/poweredge-xe7740/resources/manuals)
+  - **Dimensions & Weight:** **4U** rack server (2 sockets; 1U CPU zone above a 3U GPU zone); **174.3 mm** high × **482 mm** wide × **899.56 mm** deep with bezel (**886.73 mm** without bezel); weight up to **71.35 kg (157.30 lb)**.
+  - **Airflow & Cooling Method:** **`front-to-rear`** airflow with **Air Cooling** (`N+1` hot-swap fan redundancy), utilizing **4 dual-fan HPR Platinum modules** in the mid tray and **12 HPR Platinum front fans**.
+  - **CPU:** Up to **two Intel Xeon 6 series processors** (up to 86 cores per CPU; 88x PCIe 5.0 lanes and 8 memory channels per processor; up to 4x UPI 2.0 links at 24 GT/s).
+  - **PCIe Slots, Accelerators & Networking:**
+    - **Expansion & OCP:** **8x PCIe Gen5 x16 FH-HL** slots (up to 150 W each, slots 1–4 and 6–9) and **1x OCP 3.0 SFF (Gen5 x8, slot 5, up to 2x 100GbE)**, plus **1GbE** dedicated iDRAC port on the DC-SCM.
+    - **GPU PCIe Base Board (PBB):** **16x PCIe Gen5 x16 FH-FL** slots across 4 PCIe switches supporting up to **8x double-wide GPUs (up to 600 W each)** or **16x single-wide GPUs**.
+  - **RAM:** **32x DDR5 RDIMM slots** (16 per processor; 8 channels × 2 DIMMs), up to **4 TB** maximum (`32 x 128 GB`); **6400 MT/s** at 1 DPC or **5200 MT/s** at 2 DPC.
+  - **Storage & Boot:** Front **8x EDSFF E3.S Gen5 NVMe** direct-attached bays (`1.6 TB` to `15.36 TB`, up to **122.88 TB** max raw; no rear bays or PERC) + **BOSS-N1 DC-MHS** (`2 x M.2` NVMe, hardware RAID 1).
+  - **Power Supply & Global Power Consumption:** Up to **8x 73.5 mm hot-plug PSUs** (**PSUs 1–2** in CPU zone, **PSUs 3–8** in GPU zone): **3200 W Titanium** (`2900 W` at `200–220 V`; `277 V AC` / `HVDC` options) or **2400 W Titanium** (`1400 W` at `100–120 V`), supporting non-redundant, PSU-redundant, or A/B grid (`1+1` and `3+3`) modes.
+console-ports:
+  - name: Right-Panel-USB-C
+    type: usb-c
+    description: "Right control panel USB Type-C port"
+  - name: Left-Panel-USB-2.0
+    type: usb-a
+    description: "Left control panel USB 2.0 port"
+  - name: Left-Panel-Mini-DP
+    type: other
+    description: "Left control panel Mini-DisplayPort video console port"
+power-ports:
+  - name: PSU1
+    type: iec-60320-c20
+    maximum_draw: 3200
+    allocated_draw: 3200
+    description: "CPU-Zone PSU Bay 1 (3200W or 2400W Titanium)"
+  - name: PSU2
+    type: iec-60320-c20
+    maximum_draw: 3200
+    allocated_draw: 3200
+    description: "CPU-Zone PSU Bay 2 (3200W or 2400W Titanium)"
+  - name: PSU3
+    type: iec-60320-c20
+    maximum_draw: 3200
+    allocated_draw: 3200
+    description: "GPU-Zone PSU Bay 3 (3200W or 2400W Titanium)"
+  - name: PSU4
+    type: iec-60320-c20
+    maximum_draw: 3200
+    allocated_draw: 3200
+    description: "GPU-Zone PSU Bay 4 (3200W or 2400W Titanium)"
+  - name: PSU5
+    type: iec-60320-c20
+    maximum_draw: 3200
+    allocated_draw: 3200
+    description: "GPU-Zone PSU Bay 5 (3200W or 2400W Titanium)"
+  - name: PSU6
+    type: iec-60320-c20
+    maximum_draw: 3200
+    allocated_draw: 3200
+    description: "GPU-Zone PSU Bay 6 (3200W or 2400W Titanium)"
+  - name: PSU7
+    type: iec-60320-c20
+    maximum_draw: 3200
+    allocated_draw: 3200
+    description: "GPU-Zone PSU Bay 7 (3200W or 2400W Titanium)"
+  - name: PSU8
+    type: iec-60320-c20
+    maximum_draw: 3200
+    allocated_draw: 3200
+    description: "GPU-Zone PSU Bay 8 (3200W or 2400W Titanium)"
+interfaces:
+  - name: iDRAC
+    type: 1000base-t
+    mgmt_only: true
+    description: "Dedicated 1GbE iDRAC management port on DC-SCM"
+module-bays:
+  - name: OCP-3.0
+    position: '5'
+    label: OCP NIC 3.0 SFF Slot 5 (Gen5 x8, up to 2x 100GbE)
+  - name: PCIe-Slot-1
+    position: '1'
+    label: PCIe Gen5 x16 FH-HL Slot 1 (up to 150W)
+  - name: PCIe-Slot-2
+    position: '2'
+    label: PCIe Gen5 x16 FH-HL Slot 2 (up to 150W)
+  - name: PCIe-Slot-3
+    position: '3'
+    label: PCIe Gen5 x16 FH-HL Slot 3 (up to 150W)
+  - name: PCIe-Slot-4
+    position: '4'
+    label: PCIe Gen5 x16 FH-HL Slot 4 (up to 150W)
+  - name: PCIe-Slot-6
+    position: '6'
+    label: PCIe Gen5 x16 FH-HL Slot 6 (up to 150W)
+  - name: PCIe-Slot-7
+    position: '7'
+    label: PCIe Gen5 x16 FH-HL Slot 7 (up to 150W)
+  - name: PCIe-Slot-8
+    position: '8'
+    label: PCIe Gen5 x16 FH-HL Slot 8 (up to 150W)
+  - name: PCIe-Slot-9
+    position: '9'
+    label: PCIe Gen5 x16 FH-HL Slot 9 (up to 150W)
+  - name: BOSS-N1
+    position: '41'
+    label: BOSS-N1 DC-MHS Slot 41 (x4, 2x M.2 NVMe HWRAID 1)
+  - name: Drive-E3S-0
+    position: '0'
+    label: Front EDSFF E3.S Gen5 NVMe Bay 0
+  - name: Drive-E3S-1
+    position: '1'
+    label: Front EDSFF E3.S Gen5 NVMe Bay 1
+  - name: Drive-E3S-2
+    position: '2'
+    label: Front EDSFF E3.S Gen5 NVMe Bay 2
+  - name: Drive-E3S-3
+    position: '3'
+    label: Front EDSFF E3.S Gen5 NVMe Bay 3
+  - name: Drive-E3S-4
+    position: '4'
+    label: Front EDSFF E3.S Gen5 NVMe Bay 4
+  - name: Drive-E3S-5
+    position: '5'
+    label: Front EDSFF E3.S Gen5 NVMe Bay 5
+  - name: Drive-E3S-6
+    position: '6'
+    label: Front EDSFF E3.S Gen5 NVMe Bay 6
+  - name: Drive-E3S-7
+    position: '7'
+    label: Front EDSFF E3.S Gen5 NVMe Bay 7

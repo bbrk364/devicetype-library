@@ -1,0 +1,112 @@
+---
+manufacturer: Dell
+model: PowerEdge XE9712
+part_number: PowerEdge XE9712
+slug: dell-poweredge-xe9712
+subdevice_role: parent
+airflow: front-to-rear
+description: 'PowerEdge XE9712, Dell 1U Liquid-Cooled Rack-Scale AI Sled (2x NVIDIA Grace 72-Core, 4x Blackwell Ultra GB300, up to 8x E1.S NVMe, 2x PCIe Gen5/Gen6 FHHL)'
+front_image: false
+rear_image: false
+u_height: 1
+is_full_depth: true
+weight: 66.14
+weight_unit: lb
+custom_fields:
+  dimensions: '1U Sled (43.6 mm H x 438 mm W [481.54 mm at Xa / 482.6 mm 19-in] x 807 mm D in guide [836.8 mm spec sheet]; 30 kg / 66.14 lb with 8x E1.S)'
+  cpu: 'Up to 2x NVIDIA Grace (72 Arm cores/CPU, up to 3.6 GHz; up to 500W max TDP / 300W in GB300 TDP table; 6 cabled C-Links)'
+  pcie: 'Up to 2x PCIe Gen5/Gen6 x16 FHHL front riser slots (Slot 1 on CPU0/RF1, Slot 2 on CPU1/RF2, 150W each—e.g., BlueField-3 B3240 or ConnectX-8) + 2x ConnectX-8 mezzanines (4x 800GbE OSFP) + 1x 1GbE LOM'
+  ram: 'Soldered LPDDR5X with ECC (480 GB/CPU, up to 5200 MT/s; 288 GB HBM3e/GPU / 1,152 GB total across 4x Blackwell Ultra GPUs)'
+  storage: 'Up to 8x EDSFF E1.S hot-swappable NVMe SSDs + BOSS M.2 NVMe boot'
+  power_supply: 'Up to 54 VDC rack busbar via IR9048 Power Shelf (PS33: 33 kW, 6x 5500W AC PSUs; no standalone sled PSU cartridges)'
+  global_power_consumption: 'Rack busbar / DLC sled architecture (4x Blackwell Ultra GPUs at ~1400W each / ~2900W per GB300 board + dual Grace CPUs + 8x fans; verify rack/sled budget on BOM)'
+  datasheet_hardware_reference: https://www.dell.com/support/manuals/en-us/poweredge-xe9712/xe9712_ism/
+comments: |
+  **Dell PowerEdge XE9712 Verified Hardware Specifications, Spec Sheet & Technical Guide Notes:**
+  
+  - **Datasheet / Hardware Reference:**
+    - [Dell PowerEdge XE9712 Product Page & Spec Sheet](https://www.dell.com/en-us/shop/ipovw/poweredge-xe9712)
+    - [Dell PowerEdge XE9712 Installation and Service Manual](https://www.dell.com/support/manuals/en-us/poweredge-xe9712/xe9712_ism/)
+  - **Airflow & Cooling:** `front-to-rear` airflow with **8x cooling fans** (Delta, AVC, or Foxconn; up to ~41.16–45.64 CFM each) paired with **Direct Liquid Cooling (DLC)** on CPUs and GPUs (cold plates with leak sensors) and rack CDU support.
+  - **Dimensions & Weight:** **1U** rack-scale sled for **IR9048** 48RU rack; **43.6 mm** height × **438 mm** width (**481.54 mm** at Xa / **482.6 mm** 19-in) × **807 mm** hardware guide depth (**836.8 mm** spec sheet depth); **30 kg (66.14 lb)** with 8x E1.S drives.
+  - **CPU & Accelerators:** Up to **2x NVIDIA Grace** (72 cores/CPU, up to 3.6 GHz) and **4x NVIDIA Blackwell Ultra (GB300, 288 GB HBM3e/GPU)** interconnected via NVLink-C2C (900 GB/s coherent memory) and 4 rear NVLink5 connectors to the rack NVS array.
+  - **PCIe Slots & Networking:**
+    - **Slot 1 (RF1 / Processor 0):** 1x x16 PCIe Gen5/Gen6 FHHL (150 W)
+    - **Slot 2 (RF2 / Processor 1):** 1x x16 PCIe Gen5/Gen6 FHHL (150 W)
+    - **Mezzanine & OOB:** 2x ConnectX-8 mezzanine cards (2x 800 Gb/s OSFP each = 4x 800GbE OSFP), 1x 1GbE LOM, and RJ45 BMC management.
+  - **RAM & Storage:** Soldered **LPDDR5X with ECC** (480 GB/CPU, up to 5200 MT/s) + **288 GB HBM3e/GPU**; up to **8x EDSFF E1.S** NVMe drives + **BOSS** M.2 NVMe boot.
+  - **Power Supply & Global Power Consumption:** Powered from the rack busbar up to **54 VDC** via the IR9048 **PS33 (33 kW, 6x 5500 W AC PSUs)** power shelf; global power draw depends on CPU/GPU TDP, fans, and I/O load.
+console-ports:
+  - name: Front-USB-Console
+    type: usb-micro-ab
+    description: "Front USB management / serial console port"
+  - name: Front-Mini-DP
+    type: other
+    description: "Front Mini-DisplayPort video console port"
+power-ports:
+  - name: Busbar-PWR-A
+    type: dc-terminal
+    description: "Up to 54 VDC rack busbar power input A (IR9048 PS33 power shelf)"
+  - name: Busbar-PWR-B
+    type: dc-terminal
+    description: "Up to 54 VDC rack busbar power input B (IR9048 PS33 power shelf)"
+interfaces:
+  - name: LOM1
+    type: 1000base-t
+    description: "Front 1GbE LOM management/NIC port"
+  - name: BMC
+    type: 1000base-t
+    mgmt_only: true
+    description: "Front RJ45 BMC out-of-band management port"
+  - name: OSFP1
+    type: 800gbase-x-osfp
+    description: "ConnectX-8 mezzanine 1 port 1 (800GbE OSFP)"
+  - name: OSFP2
+    type: 800gbase-x-osfp
+    description: "ConnectX-8 mezzanine 1 port 2 (800GbE OSFP)"
+  - name: OSFP3
+    type: 800gbase-x-osfp
+    description: "ConnectX-8 mezzanine 2 port 1 (800GbE OSFP)"
+  - name: OSFP4
+    type: 800gbase-x-osfp
+    description: "ConnectX-8 mezzanine 2 port 2 (800GbE OSFP)"
+module-bays:
+  - name: PCIe-Slot-1
+    position: '1'
+    label: PCIe Gen5/Gen6 x16 FHHL Slot 1 (RF1 / CPU0, 150W)
+  - name: PCIe-Slot-2
+    position: '2'
+    label: PCIe Gen5/Gen6 x16 FHHL Slot 2 (RF2 / CPU1, 150W)
+  - name: Mezzanine-CX8-1
+    position: '1'
+    label: ConnectX-8 Mezzanine 1 (2x 800GbE OSFP)
+  - name: Mezzanine-CX8-2
+    position: '2'
+    label: ConnectX-8 Mezzanine 2 (2x 800GbE OSFP)
+  - name: BOSS-Boot
+    position: '1'
+    label: BOSS M.2 NVMe Boot Module
+  - name: Drive-E1S-0
+    position: '0'
+    label: Front EDSFF E1.S NVMe Bay 0
+  - name: Drive-E1S-1
+    position: '1'
+    label: Front EDSFF E1.S NVMe Bay 1
+  - name: Drive-E1S-2
+    position: '2'
+    label: Front EDSFF E1.S NVMe Bay 2
+  - name: Drive-E1S-3
+    position: '3'
+    label: Front EDSFF E1.S NVMe Bay 3
+  - name: Drive-E1S-4
+    position: '4'
+    label: Front EDSFF E1.S NVMe Bay 4
+  - name: Drive-E1S-5
+    position: '5'
+    label: Front EDSFF E1.S NVMe Bay 5
+  - name: Drive-E1S-6
+    position: '6'
+    label: Front EDSFF E1.S NVMe Bay 6
+  - name: Drive-E1S-7
+    position: '7'
+    label: Front EDSFF E1.S NVMe Bay 7

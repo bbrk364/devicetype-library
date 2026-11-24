@@ -1,0 +1,161 @@
+---
+manufacturer: Dell
+model: PowerEdge XE9785
+part_number: PowerEdge XE9785
+slug: dell-poweredge-xe9785
+subdevice_role: parent
+description: 'PowerEdge XE9785, Dell 10U AI Rack Server (2x 5th Gen AMD EPYC 9005, 8x MI355X or 8x HGX B300, 24x DDR5, up to 16x E3.S or 10x U.2 NVMe, up to 12x PCIe Gen5 x16)'
+front_image: false
+rear_image: false
+airflow: front-to-rear
+u_height: 10
+is_full_depth: true
+weight: 379.86
+weight_unit: lb
+custom_fields:
+  dimensions: '10U (439.5 mm / 17.30 in H x 448 mm / 17.64 in chassis W [482.3 mm / 18.98 in w/ ears] x 1044.7 mm / 41.12 in D w/ bezel [1023 mm / 40.27 in w/o bezel]; 172.3 kg / 379.86 lb MI355X max, 163.65 kg / 360.79 lb B300 max)'
+  cpu: 'Up to 2x 5th Gen AMD EPYC 9005 Series (SP5, Zen 5, 48-192 cores/CPU, 300W-500W TDP, 128 PCIe 5.0 lanes/CPU)'
+  pcie: 'Up to 12x PCIe Gen5 x16 FHHL slots (75W each on slots 2-13 for MI355X; 4x 150W FHHL on slots 3, 6, 9, 12 for B300) via Broadcom Gen5 switch + 1x OCP 3.0 SFF (Gen5 x8) + 8x embedded OSFP (B300 only)'
+  ram: '24x DDR5 RDIMM slots (12 channels/CPU, 1 DPC, up to 6400 MT/s); up to 6 TB max (24x 256GB, B300) or 3 TB max (24x 128GB, MI355X)'
+  storage: 'Up to 16x EDSFF E3.S Gen5 NVMe (up to 245.76 TB) or 10x U.2 Gen5 NVMe (up to 153.6 TB) + embedded BOSS boot (RAID 1, 2x M.2 NVMe)'
+  power_supply: '12x 3200W AC Titanium hot-swap PSUs (6+6 redundant; 3200W at 216.1-240 VAC or 240 VDC; 2900W at 200-216 VAC; C19)'
+  global_power_consumption: 'Up to 12x 3200W PSUs (5280W peak per PSU / 11,850 BTU/hr max heat per PSU); actual global draw scales with 8x 1400W MI355X or 8x 1100W B300 GPUs, dual EPYC CPUs (up to 500W each), DIMMs, NVMe drives, and 20 fans'
+  datasheet_hardware_reference: https://www.dell.com/en-us/shop/ipovw/poweredge-xe9785
+comments: |
+  **Dell PowerEdge XE9785 Verified Hardware Specifications, Spec Sheet & Technical Guide Notes:**
+
+  - **Datasheet / Hardware Reference:**
+    - [Dell PowerEdge XE9785 Product Page & Tech Specs](https://www.dell.com/en-us/shop/ipovw/poweredge-xe9785)
+    - [Dell PowerEdge XE9785 Installation and Service Manual](https://www.dell.com/support/manuals/en-tm/poweredge-xe9785/xe9785_ism/poweredge-xe9785-system-overview?guid=guid-bd619e1a-540d-4a25-ada4-94f21a27295f&lang=en-us)
+  - **Dimensions & Weight:** 10U rack server (HPM + GPU sleds); **439.5 mm (17.30 in)** height, **448 mm (17.64 in)** chassis width (**482.3 mm / 18.98 in** across ears), **1044.7 mm (41.12 in)** depth with bezel (**1023 mm / 40.27 in** without bezel); weight up to **172.3 kg (379.86 lb)** with MI355X or **163.65 kg (360.79 lb)** with HGX B300.
+  - **CPU:** Up to **two 5th Gen AMD EPYC 9005 Series** processors (SP5 socket, Zen 5, 48–192 cores per socket, 300 W–500 W TDP; 128 PCIe 5.0 lanes per CPU).
+  - **Accelerators & PCIe Slots:**
+    - **GPUs:** **8x AMD Instinct MI355X (288 GB, 1400 W OAM)** with AMD Infinity Fabric or **8x NVIDIA HGX B300 (270/288 GB, 1100 W SXM6)** with NVIDIA NVLink.
+    - **PCIe Gen5 x16 FHHL Slots:** Up to **12x Gen5 x16 FHHL** slots at **75 W** (slots 2–13 in MI355X builds) or **4x Gen5 x16 FHHL** slots at **150 W** (slots 3, 6, 9, 12 in HGX B300 builds) via Broadcom Gen5 switch, plus **1x OCP 3.0 SFF (Gen5 x8 lanes)** and **8x embedded OSFP** (B300 only).
+  - **RAM:** **24x DDR5 RDIMM slots** (12 channels per processor, 1 DPC), ECC RDIMM up to **6400 MT/s**; up to **6 TB** (`24 x 256 GB`, B300 only) or **3 TB** (`24 x 128 GB`, MI355X).
+  - **Storage:** Up to **16x EDSFF E3.S Gen5 NVMe** (up to **245.76 TB**) or **10x U.2 Gen5 NVMe** (up to **153.6 TB**) front bays, plus **embedded BOSS** boot (`RAID 1`, `2 x M.2` NVMe).
+  - **Power Supply, Cooling & Global Power Consumption:** Redundant **12x 3200 W AC Titanium** PSUs (`6+6` redundant; 3200 W at 216.1–240 VAC or 240 VDC; 2900 W at 200–216 VAC; C19; up to 5280 W peak / 11,850 BTU/hr per PSU), 5 cold-swap CPU fans (mid tray), and 15 hot-swap GPU fans (rear fan sled, N+1).
+  - **Management & Front Ports:** Front **1x iDRAC Direct (USB-C)**, **1x USB-A**, **1x Mini-DisplayPort**, and **2x RJ-45 dedicated iDRAC Ethernet** ports (no embedded LOM).
+console-ports:
+  - name: Front-iDRAC-Direct
+    type: usb-c
+    description: "Front 1x iDRAC Direct (USB-C) port"
+  - name: Front-USB-A
+    type: usb-a
+    description: "Front 1x USB-A port"
+  - name: Front-Mini-DP
+    type: other
+    description: "Front 1x Mini-DisplayPort video console port"
+power-ports:
+  - name: PSU1
+    type: iec-60320-c20
+    maximum_draw: 3200
+    allocated_draw: 3200
+    description: "PSU Bay 1 (3200W AC Titanium, 216.1-240 VAC / 240 VDC; 2900W at 200-216 VAC)"
+  - name: PSU2
+    type: iec-60320-c20
+    maximum_draw: 3200
+    allocated_draw: 3200
+    description: "PSU Bay 2 (3200W AC Titanium, 216.1-240 VAC / 240 VDC; 2900W at 200-216 VAC)"
+  - name: PSU3
+    type: iec-60320-c20
+    maximum_draw: 3200
+    allocated_draw: 3200
+    description: "PSU Bay 3 (3200W AC Titanium, 216.1-240 VAC / 240 VDC; 2900W at 200-216 VAC)"
+  - name: PSU4
+    type: iec-60320-c20
+    maximum_draw: 3200
+    allocated_draw: 3200
+    description: "PSU Bay 4 (3200W AC Titanium, 216.1-240 VAC / 240 VDC; 2900W at 200-216 VAC)"
+  - name: PSU5
+    type: iec-60320-c20
+    maximum_draw: 3200
+    allocated_draw: 3200
+    description: "PSU Bay 5 (3200W AC Titanium, 216.1-240 VAC / 240 VDC; 2900W at 200-216 VAC)"
+  - name: PSU6
+    type: iec-60320-c20
+    maximum_draw: 3200
+    allocated_draw: 3200
+    description: "PSU Bay 6 (3200W AC Titanium, 216.1-240 VAC / 240 VDC; 2900W at 200-216 VAC)"
+  - name: PSU7
+    type: iec-60320-c20
+    maximum_draw: 3200
+    allocated_draw: 3200
+    description: "PSU Bay 7 (3200W AC Titanium, 216.1-240 VAC / 240 VDC; 2900W at 200-216 VAC)"
+  - name: PSU8
+    type: iec-60320-c20
+    maximum_draw: 3200
+    allocated_draw: 3200
+    description: "PSU Bay 8 (3200W AC Titanium, 216.1-240 VAC / 240 VDC; 2900W at 200-216 VAC)"
+  - name: PSU9
+    type: iec-60320-c20
+    maximum_draw: 3200
+    allocated_draw: 3200
+    description: "PSU Bay 9 (3200W AC Titanium, 216.1-240 VAC / 240 VDC; 2900W at 200-216 VAC)"
+  - name: PSU10
+    type: iec-60320-c20
+    maximum_draw: 3200
+    allocated_draw: 3200
+    description: "PSU Bay 10 (3200W AC Titanium, 216.1-240 VAC / 240 VDC; 2900W at 200-216 VAC)"
+  - name: PSU11
+    type: iec-60320-c20
+    maximum_draw: 3200
+    allocated_draw: 3200
+    description: "PSU Bay 11 (3200W AC Titanium, 216.1-240 VAC / 240 VDC; 2900W at 200-216 VAC)"
+  - name: PSU12
+    type: iec-60320-c20
+    maximum_draw: 3200
+    allocated_draw: 3200
+    description: "PSU Bay 12 (3200W AC Titanium, 216.1-240 VAC / 240 VDC; 2900W at 200-216 VAC)"
+interfaces:
+  - name: iDRAC-Front-1
+    type: 1000base-t
+    mgmt_only: true
+    description: "Front dedicated iDRAC RJ-45 management port 1"
+  - name: iDRAC-Front-2
+    type: 1000base-t
+    mgmt_only: true
+    description: "Front dedicated iDRAC RJ-45 management port 2"
+module-bays:
+  - name: OCP-3.0
+    position: '1'
+    label: OCP NIC 3.0 SFF Slot (Gen5 x8 PCIe lanes)
+  - name: PCIe-Slot-2
+    position: '2'
+    label: PCIe Gen5 x16 FHHL Slot 2 (75W in MI355X build)
+  - name: PCIe-Slot-3
+    position: '3'
+    label: PCIe Gen5 x16 FHHL Slot 3 (75W MI355X / 150W B300)
+  - name: PCIe-Slot-4
+    position: '4'
+    label: PCIe Gen5 x16 FHHL Slot 4 (75W in MI355X build)
+  - name: PCIe-Slot-5
+    position: '5'
+    label: PCIe Gen5 x16 FHHL Slot 5 (75W in MI355X build)
+  - name: PCIe-Slot-6
+    position: '6'
+    label: PCIe Gen5 x16 FHHL Slot 6 (75W MI355X / 150W B300)
+  - name: PCIe-Slot-7
+    position: '7'
+    label: PCIe Gen5 x16 FHHL Slot 7 (75W in MI355X build)
+  - name: PCIe-Slot-8
+    position: '8'
+    label: PCIe Gen5 x16 FHHL Slot 8 (75W in MI355X build)
+  - name: PCIe-Slot-9
+    position: '9'
+    label: PCIe Gen5 x16 FHHL Slot 9 (75W MI355X / 150W B300)
+  - name: PCIe-Slot-10
+    position: '10'
+    label: PCIe Gen5 x16 FHHL Slot 10 (75W in MI355X build)
+  - name: PCIe-Slot-11
+    position: '11'
+    label: PCIe Gen5 x16 FHHL Slot 11 (75W in MI355X build)
+  - name: PCIe-Slot-12
+    position: '12'
+    label: PCIe Gen5 x16 FHHL Slot 12 (75W MI355X / 150W B300)
+  - name: PCIe-Slot-13
+    position: '13'
+    label: PCIe Gen5 x16 FHHL Slot 13 (75W in MI355X build)
+  - name: BOSS-Boot
+    position: '1'
+    label: Embedded BOSS Boot Module (RAID 1, 2x M.2 NVMe)
