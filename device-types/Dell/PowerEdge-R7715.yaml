@@ -1,43 +1,129 @@
 ---
 manufacturer: Dell
 model: PowerEdge R7715
+part_number: PowerEdge R7715
 slug: dell-poweredge-r7715
+subdevice_role: parent
+airflow: front-to-rear
+description: 'PowerEdge R7715, Dell 2U Single-Socket Rack Server (1x 5th Gen AMD EPYC 9005 up to 160c, 24x DDR5 up to 6TB, up to 40 E3.S / 24 2.5" / 12 3.5" drives, up to 8x PCIe Gen5 x16)'
 front_image: true
 rear_image: true
 u_height: 2
-weight: 28.68
-weight_unit: kg
 is_full_depth: true
-airflow: front-to-rear
-comments: '[Technical Guide](https://www.delltechnologies.com/asset/en-us/products/servers/technical-support/poweredge-r7715-technical-guide.pdf)'
+custom_fields:
+  dimensions: '2U (86.8 mm / 3.41 in H x 482.0 mm / 18.97 in W; verify exact depth & weight per riser/bezel configuration)'
+  airflow_direction: 'front-to-rear'
+  cooling_method: 'Air Cooling standard (up to 6 hot-plug fans: HPR Gold / Very High Performance) or Optional Direct Liquid Cooling (DLC)'
+  cpu: '1x 5th Gen AMD EPYC 9005 Series processor (up to 160 Zen 5 cores/CPU)'
+  pcie: 'Up to 8x PCIe Gen5 x16 slots (riser-dependent, supports NICs, FC, and DPUs such as BlueField-3) + up to 2x OCP NIC 3.0 (Slots 4 & 10) + 1GbE dedicated BMC/iDRAC'
+  ram: '24x DDR5 ECC RDIMM slots (up to 6 TB max / 24x 256GB; up to 5200 MT/s at 1 DPC)'
+  storage: 'Front bays: up to 12x 3.5" SAS/SATA, up to 24x 2.5" (e.g., 16x SAS4/SATA + 8x NVMe direct), or up to 40x EDSFF E3.S Gen5 NVMe + PERC H365i/H965i/H975i + BOSS-N1 (2x M.2 NVMe HWRAID 1)'
+  power_supply: 'Redundant hot-plug PSUs (PSU1-PSU2; configure AC/HVDC or -48V DC wattage per BOM)'
+  global_power_consumption: 'Scales with installed PSU rating, EPYC 9005 TDP, 24x DDR5 DIMMs, front E3.S/2.5"/3.5" drives, PCIe/OCP cards, and up to 6 hot-plug fans or DLC'
+  datasheet_hardware_reference: https://www.dell.com/support/manuals/en-us/poweredge-r7715/r7715_ism_pub/poweredge-r7715-system-configurations-and-features?guid=guid-9221c3b4-1346-4fe6-8a8d-5cd85038219b&lang=en-us
+comments: |
+  **Dell PowerEdge R7715 Verified Hardware Specifications, Spec Sheet & Technical Guide Notes:**
+
+  - **Datasheet / Hardware Reference:**
+    - [Dell PowerEdge R7715 Product Page](https://www.dell.com/en-us/shop/ipovw/poweredge-r7715)
+    - [Dell PowerEdge R7715 Installation and Service Manual](https://www.dell.com/support/manuals/en-us/poweredge-r7715/r7715_ism_pub/poweredge-r7715-system-configurations-and-features?guid=guid-9221c3b4-1346-4fe6-8a8d-5cd85038219b&lang=en-us)
+    - [Dell PowerEdge R7715 Spec Sheet](https://serverhero.de/mediafiles/datasheet/Dell/poweredge-r7715-spec-sheet.pdf)
+  - **Dimensions & Form Factor:** **2U** rack server; **86.8 mm (3.41 in)** height × **482.0 mm (18.97 in)** width across rack ears (verify exact chassis depth and weight against the specific drive cage, riser, and bezel BOM).
+  - **Airflow & Cooling Method:** **`front-to-rear`** airflow with **Air Cooling** standard (**up to six hot-plug fans**, High-Performance Gold / Very High Performance) or optional **Direct Liquid Cooling (DLC)**.
+  - **CPU:** **One 5th Gen AMD EPYC 9005 Series** processor with up to **160 Zen 5 cores** per processor.
+  - **PCIe Slots & Networking:**
+    - Up to **8x PCIe Gen5 x16** expansion slots across compatible risers (supports 10GbE/25GbE/100GbE/400GbE NICs, Fibre Channel adapters, and DPUs such as NVIDIA BlueField-3 on supported risers).
+    - Up to **2x OCP NIC 3.0** slots (`Slot 4` and `Slot 10`) and **1 Gb dedicated BMC / iDRAC** management port.
+  - **RAM:** **24x DDR5 DIMM slots**, registered ECC DDR5 RDIMM only, up to **6 TB** maximum (`24 x 256 GB`) at speeds up to **5200 MT/s** (1 DPC).
+  - **Storage & Controllers:** Front bays supporting up to **12x 3.5-inch SAS/SATA**, up to **24x 2.5-inch** drives (e.g., 16x SAS4/SATA + 8x NVMe direct), or up to **40x EDSFF E3.S Gen5 NVMe** drives; internal **PERC H365i, H965i, H975i** RAID controllers and **BOSS-N1** (`HWRAID 1`, `2 x M.2` NVMe) internal boot.
+  - **Power Supply & Global Power Consumption:** Redundant hot-plug PSUs (`PSU1`–`PSU2`); global power draw scales with PSU rating, CPU TDP, memory population, front drive count, PCIe/OCP cards, and fan/DLC cooling load.
+console-ports:
+  - name: Front-USB-C
+    type: usb-c
+    description: "Front USB Type-C console/management port"
+  - name: Front-USB-2.0
+    type: usb-a
+    description: "Front USB 2.0 Type-A port"
+  - name: Rear-USB-1
+    type: usb-a
+    description: "Rear USB Type-A port 1"
+  - name: Rear-USB-2
+    type: usb-a
+    description: "Rear USB Type-A port 2"
+  - name: Rear-VGA
+    type: other
+    description: "Rear VGA video console port"
+power-ports:
+  - name: PSU1
+    type: iec-60320-c20
+    maximum_draw: 2400
+    allocated_draw: 2400
+    description: "Hot-plug redundant PSU Bay 1 (verify PSU wattage & inlet per BOM)"
+  - name: PSU2
+    type: iec-60320-c20
+    maximum_draw: 2400
+    allocated_draw: 2400
+    description: "Hot-plug redundant PSU Bay 2 (verify PSU wattage & inlet per BOM)"
 interfaces:
-  - name: iDRAC
+  - name: BMC
     type: 1000base-t
     mgmt_only: true
+    description: "Dedicated 1GbE BMC / iDRAC out-of-band management port"
 module-bays:
-  - name: OCP 1 (3.0)
-    position: OCP-1
-  - name: OCP 2 (3.0)
-    position: OCP-2
-  - name: PSU-1
-    label: '1'
-    position: PSU-1
-  - name: PSU-2
-    label: '2'
-    position: PSU-2
-  - name: PCIe Slot 1
-    position: PCIe-1
-  - name: PCIe Slot 2
-    position: PCIe-2
-  - name: PCIe Slot 3
-    position: PCIe-3
-  - name: PCIe Slot 4
-    position: PCIe-4
-  - name: PCIe Slot 5
-    position: PCIe-5
-  - name: PCIe Slot 6
-    position: PCIe-6
-  - name: PCIe Slot 7
-    position: PCIe-7
-  - name: PCIe Slot 8
-    position: PCIe-8
+  - name: OCP-3.0-4
+    position: '4'
+    label: OCP NIC 3.0 Slot 4
+  - name: OCP-3.0-10
+    position: '10'
+    label: OCP NIC 3.0 Slot 10
+  - name: PCIe-Slot-1
+    position: '1'
+    label: PCIe Gen5 x16 Slot 1
+  - name: PCIe-Slot-2
+    position: '2'
+    label: PCIe Gen5 x16 Slot 2
+  - name: PCIe-Slot-3
+    position: '3'
+    label: PCIe Gen5 x16 Slot 3
+  - name: PCIe-Slot-4
+    position: '4'
+    label: PCIe Gen5 x16 Slot 4
+  - name: PCIe-Slot-5
+    position: '5'
+    label: PCIe Gen5 x16 Slot 5
+  - name: PCIe-Slot-6
+    position: '6'
+    label: PCIe Gen5 x16 Slot 6
+  - name: PCIe-Slot-7
+    position: '7'
+    label: PCIe Gen5 x16 Slot 7
+  - name: PCIe-Slot-8
+    position: '8'
+    label: PCIe Gen5 x16 Slot 8
+  - name: BOSS-N1
+    position: '1'
+    label: BOSS-N1 Boot Module (HWRAID 1, 2x M.2 NVMe)
+  - name: Drive-0
+    position: '0'
+    label: Front Drive Bay 0 (E3.S / 2.5" / 3.5")
+  - name: Drive-1
+    position: '1'
+    label: Front Drive Bay 1 (E3.S / 2.5" / 3.5")
+  - name: Drive-2
+    position: '2'
+    label: Front Drive Bay 2 (E3.S / 2.5" / 3.5")
+  - name: Drive-3
+    position: '3'
+    label: Front Drive Bay 3 (E3.S / 2.5" / 3.5")
+  - name: Drive-4
+    position: '4'
+    label: Front Drive Bay 4 (E3.S / 2.5" / 3.5")
+  - name: Drive-5
+    position: '5'
+    label: Front Drive Bay 5 (E3.S / 2.5" / 3.5")
+  - name: Drive-6
+    position: '6'
+    label: Front Drive Bay 6 (E3.S / 2.5" / 3.5")
+  - name: Drive-7
+    position: '7'
+    label: Front Drive Bay 7 (E3.S / 2.5" / 3.5")

@@ -1,0 +1,84 @@
+---
+manufacturer: Dell
+model: PowerEdge XR8620t
+part_number: PowerEdge XR8620t
+slug: dell-poweredge-xr8620t
+subdevice_role: parent
+airflow: rear-to-front
+description: 'PowerEdge XR8620t, Dell 2U Half-Width Rugged Edge Server Sled for XR8000r (1x 4th/5th Gen Intel Xeon, 8x DDR5, M.2/BOSS-N1 NVMe, up to 3x PCIe Gen5 x16)'
+front_image: false
+rear_image: false
+u_height: 2
+is_full_depth: false
+weight: 13.27
+weight_unit: lb
+custom_fields:
+  dimensions: '2U Half-Width Sled (83.28 mm / 3.27 in H x 184.8 mm / 7.27 in W x 433.5 mm / 17.06 in D; 6.02 kg / 13.27 lb)'
+  airflow_direction: 'rear-to-front (reverse airflow; up to 8 standard cabled sled fans; -5°C to 55°C / 23°F to 131°F)'
+  cooling_method: 'Air Cooling (up to 8 standard cabled reverse-airflow fans inside sled)'
+  cpu: '1x 4th Gen Intel Xeon Scalable (optional vRAN Boost, up to 32 cores, up to 205W TDP) or 5th Gen Intel Xeon Scalable (up to 16 cores)'
+  pcie: 'Up to 3x PCIe Gen5 x16 FH/HL slots (3 x16 Gen5) + optional 2x 25GbE SFP28 LOM + 1x RJ45 iDRAC9'
+  ram: '8x DDR5 ECC RDIMM slots (8 channels, 1 DPC, up to 512 GB max / 8x 64GB; up to 4800 MT/s [4th Gen] or up to 5600 MT/s [5th Gen])'
+  storage: '2x M.2 2280/22110 direct-connect NVMe (dual M.2 direct riser, non-RAID), 2x M.2 2280/22110 on ROR-N1 (RAID 0/1), BOSS-N1 (2x M.2 2280 RAID 0/1), or single M.2 2280 riser'
+  power_supply: 'Powered via XR8000r chassis (up to 2x 60mm RAF PSUs): 1800W Titanium (200-240 VAC), 1400W Platinum (100-240 VAC or 240 HVDC), or 1400W/1100W/800W DC (-48 to -60 VDC)'
+  global_power_consumption: 'XR8000r chassis supports up to 2x 2U sleds or mixed 2U/1U sleds across dual 60mm RAF PSUs (up to 1800W AC or 1400W/1100W/800W DC); sled draw scales with Xeon TDP, 8x DDR5 DIMMs, M.2 drives, PCIe cards, and up to 8 fans'
+  datasheet_hardware_reference: https://www.dell.com/en-us/shop/ipovw/poweredge-xr8620t
+comments: |
+  **Dell PowerEdge XR8620t Verified Hardware Specifications, Spec Sheet & Technical Guide Notes:**
+  
+  - **Datasheet / Hardware Reference:**
+    - [Dell PowerEdge XR8620t Product Page](https://www.dell.com/en-us/shop/ipovw/poweredge-xr8620t)
+    - [Dell PowerEdge XR8000 Series Spec Sheet](https://www.xbyte.com/document/dell-poweredge-xr8000-series-spec-sheet)
+    - [Dell PowerEdge XR8000r, XR8610t and XR8620t Technical Guide](https://device.report/m/a48e37d44a62a2087110b88d6bf2d751376712eaf02a4bdb67faa77673b16a3b)
+  - **Dimensions & Weight:** **2U half-width** server sled for the **XR8000r** chassis (`430 mm` depth to rear); **83.28 mm (3.27 in)** height × **184.8 mm (7.27 in)** width × **433.5 mm (17.06 in)** depth; weight **6.02 kg (13.27 lb)**.
+  - **Airflow & Cooling Method:** **`rear-to-front`** reverse airflow with **Air Cooling** using up to **8 standard cabled cooling fans** inside the sled (`-5°C to 55°C` / `23°F to 131°F` rugged operating range).
+  - **CPU:** **One 4th Gen Intel Xeon Scalable** processor (optional vRAN Boost, up to 32 cores, up to 205 W TDP) or **one 5th Gen Intel Xeon Scalable** processor (up to 16 cores).
+  - **PCIe Slots & Networking:**
+    - Up to **3x PCIe Gen5 x16** full-height, half-length (FH/HL) expansion slots (`3 x16 Gen5`).
+    - Optional **2x 25GbE SFP28** onboard LOM ports, front **1x RJ45 iDRAC9** management port, and **1x RJ45 Alert / Dry contact input connector**.
+  - **RAM:** **8x DDR5 DIMM slots** (8 channels, 1 DPC), registered ECC RDIMM only, up to **512 GB** max (`8 x 64 GB`); up to **4800 MT/s** (4th Gen Xeon) or up to **5600 MT/s** (5th Gen Xeon).
+  - **Storage & Boot:** **2 x M.2 2280 or 22110** direct-connect NVMe drives with dual M.2 NVMe direct riser (non-RAID), **2 x M.2 2280 or 22110** on **ROR-N1** riser (RAID 0/1), **BOSS-N1** (`2 x M.2 2280` NVMe RAID 0/1), or single M.2 riser (`1 x M.2 2280`).
+  - **Power Supply & Global Power Consumption:** Powered via **XR8000r** chassis (up to 2x 60 mm reverse-airflow PSUs: **1800 W Titanium** `200–240 VAC`, **1400 W Platinum** `100–240 VAC` or `240 HVDC`, or **1400 W / 1100 W / 800 W DC** `-48 to -60 VDC`).
+console-ports:
+  - name: Front-iDRAC-Direct
+    type: usb-micro-ab
+    description: "Front 1x iDRAC Direct (Micro-AB USB) port"
+  - name: Front-USB-3.0-1
+    type: usb-a
+    description: "Front USB 3.0 Type-A port 1"
+  - name: Front-USB-3.0-2
+    type: usb-a
+    description: "Front USB 3.0 Type-A port 2"
+  - name: Front-Serial
+    type: usb-micro-ab
+    description: "Front 1x Serial console port"
+  - name: Front-Mini-DP
+    type: other
+    description: "Front 1x Mini-DisplayPort video console port"
+interfaces:
+  - name: LOM1
+    type: 25gbase-x-sfp28
+    description: "Optional onboard 25GbE SFP28 LOM port 1"
+  - name: LOM2
+    type: 25gbase-x-sfp28
+    description: "Optional onboard 25GbE SFP28 LOM port 2"
+  - name: iDRAC
+    type: 1000base-t
+    mgmt_only: true
+    description: "Front 1x RJ45 iDRAC9 out-of-band management port"
+  - name: Front-Alert-Dry-Contact
+    type: 1000base-t
+    description: "Front 1x RJ45 Alert / Dry contact input connector"
+module-bays:
+  - name: PCIe-Slot-1
+    position: '1'
+    label: PCIe Gen5 x16 FH/HL Slot 1
+  - name: PCIe-Slot-2
+    position: '2'
+    label: PCIe Gen5 x16 FH/HL Slot 2
+  - name: PCIe-Slot-3
+    position: '3'
+    label: PCIe Gen5 x16 FH/HL Slot 3
+  - name: Storage-M2-Riser
+    position: '1'
+    label: M.2 NVMe / ROR-N1 / BOSS-N1 Storage Module

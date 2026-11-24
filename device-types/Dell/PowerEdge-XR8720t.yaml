@@ -1,0 +1,90 @@
+---
+manufacturer: Dell
+model: PowerEdge XR8720t
+part_number: PowerEdge XR8720t
+slug: dell-poweredge-xr8720t
+subdevice_role: parent
+airflow: rear-to-front
+description: 'PowerEdge XR8720t, Dell 2U Half-Width Rugged Edge Server Sled for XR8000r (1x Intel Xeon 6 SoC up to 72c, 4-8x DDR5-6400, up to 3x M.2 NVMe, 3x PCIe Gen5)'
+front_image: false
+rear_image: false
+u_height: 2
+is_full_depth: false
+weight: 17.15
+weight_unit: lb
+custom_fields:
+  dimensions: '2U Half-Width Sled (82.95 mm / 3.26 in H x 184.8 mm / 7.27 in W x 431.13 mm / 16.97 in D; 7.78 kg / 17.15 lb)'
+  airflow_direction: 'rear-to-front (reverse airflow; 8 cabled fans in two 4-fan modules; -20°C to 55°C operating with Heater Manager, 50 mm min rear exhaust clearance)'
+  cooling_method: 'Air Cooling (8 cabled reverse-airflow fans in two 4-fan modules + Heater Manager subsystem up to 470W)'
+  cpu: '1x Intel Xeon 6 SoC (P-cores): HCC up to 40 cores (e.g., 6716P-B 40c 235W) or XCC up to 72 cores (e.g., 6766P-B 64c 305W, 6776P-B 72c 325W)'
+  pcie: 'Up to 3x PCIe Gen5 FH/HL slots (Slot 1: x8 Gen5, Slot 2: x8 Gen5, Slot 3: x16 Gen5) + up to 2x DSFF OCP NIC 3.0 (8x SFP 10/25GbE each) + embedded 2x QSFP 100GbE or 8x SFP 10/25GbE'
+  ram: 'DDR5 RDIMM up to 6400 MT/s: HCC 4 slots (up to 384 GB max) or XCC 8 slots (up to 768 GB max)'
+  storage: 'Up to 3x M.2 NVMe internal drives (up to 5.76 TB max, non-hot-swappable across HPM and riser)'
+  power_supply: 'Powered via XR8000r chassis reverse-airflow PSUs (e.g., 1400W -48 VDC hot-swap redundant or 1800W Titanium per XR8000r PSU config)'
+  global_power_consumption: 'XR8000r chassis supports up to 2x 2U sleds or mixed 2U/1U sleds; sled draw scales with Xeon 6 TDP (235W-325W), 4-8x DDR5-6400 DIMMs, up to 3x M.2 drives, PCIe/OCP cards, 8 fans, and up to 470W Heater Manager'
+  datasheet_hardware_reference: https://www.dell.com/en-us/shop/ipovw/poweredge-xr8720t
+comments: |
+  **Dell PowerEdge XR8720t Verified Hardware Specifications, Spec Sheet & Technical Guide Notes:**
+  
+  - **Datasheet / Hardware Reference:**
+    - [Dell PowerEdge XR8720t Product Page](https://www.dell.com/en-us/shop/ipovw/poweredge-xr8720t)
+    - [Dell PowerEdge XR8720t Installation and Service Manual](https://www.dell.com/support/manuals/en-us/poweredge-xr8720t/xr8720t_ism/memory-specifications?guid=guid-068031a8-0e62-4a2c-bdc1-02b556ce0c48&lang=en-us)
+    - [Dell InfoHub: SPECpower Analysis of PowerEdge XR8720t](https://www.dell.com/en-us/infohub/articles/maximizing-energy-efficiency-at-the-edge-a-specpower-analysis-of-the-dell-poweredge-xr8720t)
+  - **Dimensions & Weight:** **2U half-width** server sled for the **XR8000r** chassis; **82.95 mm (3.26 in)** height × **184.8 mm (7.27 in)** width × **431.13 mm (16.97 in)** depth; weight **7.78 kg (17.15 lb)**.
+  - **Airflow & Cooling Method:** **`rear-to-front`** reverse airflow with **Air Cooling** using **8 cabled cooling fans** (two 4-fan modules) and an integrated **Heater Manager subsystem** (heaters up to **470 W** for cold-start/boot down to `-20°C` / `-4°F` operating; up to `55°C` / `131°F` max operating with `50 mm` minimum rear exhaust gap).
+  - **CPU:** **One Intel Xeon 6 SoC processor** (P-cores): **HCC** up to 40 cores (e.g., 6716P-B, 40c, 235 W TDP) or **XCC** up to 72 cores (e.g., 6766P-B 64c / 305 W TDP, 6776P-B 72c / 325 W TDP).
+  - **PCIe Slots & Networking:**
+    - Up to **3x PCIe Gen5 FH/HL** expansion slots: **Slot 1** (`x8 Gen5 FH/HL`), **Slot 2** (`x8 Gen5 FH/HL`), and **Slot 3** (`x16 Gen5 FH/HL`).
+    - Up to **2x DSFF OCP NIC 3.0** (`8 x SFP 10/25GbE` per card) plus flexible/network-optimized embedded NIC options (`2 x QSFP 100GbE` or `8 x SFP 10/25GbE`), **1x RJ45 dedicated iDRAC Direct**, **1x RJ45 dry contact**, and optional GNSS/ePPS SMA timing ports.
+  - **RAM:** **DDR5 RDIMM** up to **6400 MT/s**; **HCC** supports 4 DIMM slots (up to **384 GB** max per Dell product spec) and **XCC** supports 8 DIMM slots (up to **768 GB** max per Dell product spec).
+  - **Storage & Boot:** Up to **3x M.2 NVMe** internal drives (up to **5.76 TB** max, non-hot-swappable across HPM and riser).
+  - **Power Supply & Global Power Consumption:** Powered via **XR8000r** reverse-airflow PSUs (e.g., **1400 W -48 VDC** hot-swap redundant or **1800 W Titanium** per XR8000r PSU option); total draw scales with active sleds, CPU TDP, memory, M.2 drives, I/O, fans, and Heater Manager load.
+console-ports:
+  - name: Front-USB-Management
+    type: usb-c
+    description: "Front USB-C system management port"
+  - name: Front-USB-3.0
+    type: usb-a
+    description: "Front USB 3.0 Type-A port"
+  - name: Front-Mini-DP
+    type: other
+    description: "Front Mini-DisplayPort video console port"
+interfaces:
+  - name: iDRAC-Direct
+    type: 1000base-t
+    mgmt_only: true
+    description: "Front RJ45 dedicated iDRAC Direct management port"
+  - name: Front-Dry-Contact
+    type: 1000base-t
+    description: "Front RJ45 dry contact sensor input port"
+  - name: Emb-QSFP-1
+    type: 100gbase-x-qsfp28
+    description: "Embedded 100GbE QSFP port 1 (flexible configuration)"
+  - name: Emb-QSFP-2
+    type: 100gbase-x-qsfp28
+    description: "Embedded 100GbE QSFP port 2 (flexible configuration)"
+module-bays:
+  - name: OCP-DSFF-1
+    position: '1'
+    label: DSFF OCP NIC 3.0 Bay 1 (up to 8x SFP 10/25GbE)
+  - name: OCP-DSFF-2
+    position: '2'
+    label: DSFF OCP NIC 3.0 Bay 2 (up to 8x SFP 10/25GbE)
+  - name: PCIe-Slot-1
+    position: '1'
+    label: PCIe Gen5 x8 FH/HL Slot 1
+  - name: PCIe-Slot-2
+    position: '2'
+    label: PCIe Gen5 x8 FH/HL Slot 2
+  - name: PCIe-Slot-3
+    position: '3'
+    label: PCIe Gen5 x16 FH/HL Slot 3
+  - name: M2-Bay-1
+    position: '1'
+    label: Internal M.2 NVMe Bay 1
+  - name: M2-Bay-2
+    position: '2'
+    label: Internal M.2 NVMe Bay 2
+  - name: M2-Bay-3
+    position: '3'
+    label: Internal M.2 NVMe Bay 3

@@ -1,45 +1,113 @@
 ---
 manufacturer: Dell
 model: PowerEdge R470
+part_number: PowerEdge R470
 slug: dell-poweredge-r470
+subdevice_role: parent
+airflow: front-to-rear
+description: 'PowerEdge R470, Dell 1U Air-Cooled Rack Server (1x Intel Xeon 6 up to 144c E-core / 86c P-core, 16x DDR5-6400, up to 16 E3.S / 10 2.5" / 4 3.5" drives, up to 4x PCIe Gen5)'
+front_image: false
+rear_image: false
 u_height: 1
 is_full_depth: true
-airflow: front-to-rear
-weight: 19.11
-weight_unit: kg
-description: Dell PowerEdge R470 1U Rack Server
-comments: >-
-  1U single-socket rack server with one Intel Xeon 6 processor (E-cores or
-  P-cores) and 16 DDR5 DIMM slots. Front bays support up to 16x EDSFF E3.S Gen5
-  NVMe, up to 10x 2.5-inch or 4x 3.5-inch drives. Available in rear I/O (hot
-  aisle) and front I/O (cold aisle) configurations. Hot swap redundant M-CRPS
-  power supplies from 800 W to 1500 W. The rear I/O configuration modelled here
-  has PCIe slots 1 and 4 and one OCP NIC 3.0 slot. In the front I/O
-  configuration the OCP NIC 3.0 slots are 31 and 32 on the front riser.
-  BOSS-N1 DC-MHS is installed at the rear. Dimensions: 42.8 mm x 482 mm x
-  815.14 mm (rear I/O, without bezel). Weight is the maximum configuration
-  (8x E3.S).
-  [Technical Guide](https://www.delltechnologies.com/asset/en-us/products/servers/technical-support/poweredge-r470-technical-guide.pdf)
-  [Specification Sheet](https://www.delltechnologies.com/asset/en-us/products/servers/technical-support/poweredge-r470-spec-sheet.pdf)
+custom_fields:
+  dimensions: '1U (42.8 mm / 1.69 in H x 482.0 mm / 19.0 in W; 816.92 mm / 32.16 in D w/ bezel; 815.14 mm / 32.09 in w/o bezel; Front I/O 829.44 mm w/o bezel)'
+  airflow_direction: 'front-to-rear'
+  cooling_method: 'Air Cooling (up to 4 sets / dual-fan modules of hot-swappable cooling fans)'
+  cpu: '1x Intel Xeon 6 processor: E-core up to 144 cores (up to 330W max TDP, 88 PCIe Gen5 lanes) or P-core up to 86 cores w/ R1S option (up to 350W max TDP, up to 136 PCIe Gen5 lanes w/ R1S)'
+  pcie: 'Up to 4x PCIe Gen5 slots with x16 lanes in total (riser-dependent; up to 2x-4x 75W SW accelerators; no discrete high-TDP GPU) + Flex I/O / OCP options + 1GbE dedicated BMC/iDRAC10'
+  ram: '16x DDR5 ECC RDIMM slots (8 channels, up to 1 TB max per spec sheet; speeds up to 6400 MT/s depending on CPU & DIMM population)'
+  storage: 'Front: up to 8x/16x EDSFF E3.S Gen5 NVMe, up to 8x/10x 2.5" SAS/SATA/NVMe, or up to 4x 3.5" SAS/SATA + optional rear 2x E3.S or 2x 2.5" + PERC H965i DC-MHS + BOSS-N1 DC-MHS (2x M.2 NVMe HWRAID 1)'
+  power_supply: 'Dual hot-swap 60mm M-CRPS PSUs: 800W/1100W Platinum/Titanium (100-240 VAC / 240 HVDC), 1500W Titanium (AC/HVDC or 227/277 VAC / HVDC), or 1400W -48 VDC Titanium'
+  global_power_consumption: 'Up to 2x 1500W Titanium PSUs (5,625 BTU/hr max each; 1050W low-line 100-120 VAC derate); scales with Xeon 6 TDP, 16x DDR5 DIMMs, front/rear drives, SW accelerators, and up to 4 dual-fan modules'
+  datasheet_hardware_reference: https://servermall.com/upload/iblock/157/gumt3gfj2dx3p7hsrc2bl6vqhdln0ajw/poweredge_r470_technical_guide.pdf
+comments: |
+  **Dell PowerEdge R470 Verified Hardware Specifications, Spec Sheet & Technical Guide Notes:**
+
+  - **Datasheet / Hardware Reference:**
+    - [Dell PowerEdge R470 Technical Guide](https://servermall.com/upload/iblock/157/gumt3gfj2dx3p7hsrc2bl6vqhdln0ajw/poweredge_r470_technical_guide.pdf)
+    - [Dell PowerEdge R470 Installation and Service Manual](https://www.dell.com/support/manuals/en-us/poweredge-r470/r470_ism/technical-specifications?guid=guid-4dab03e4-40da-4268-a059-a74ab1cc558a&lang=en-us)
+  - **Dimensions & Form Factor:** **1U** rack server; **42.8 mm (1.69 in)** height × **482.0 mm (19.0 in)** width across rack ears; **816.92 mm (32.16 in)** depth with bezel (**815.14 mm / 32.09 in** without bezel; Front I/O configuration `829.44 mm` without bezel).
+  - **Airflow & Cooling Method:** **`front-to-rear`** airflow with **Air Cooling** using **up to 4 sets (dual-fan modules) of hot-swappable cooling fans**.
+  - **CPU:** **One Intel Xeon 6 processor**: E-core up to **144 cores** (up to 330 W max TDP, 88 PCIe Gen5 lanes) or P-core up to **86 cores** with R1S option (up to 350 W max TDP, up to 136 PCIe Gen5 lanes with R1S option).
+  - **PCIe Slots & Networking:**
+    - Up to **4x PCIe Gen5 slots** with x16 lanes in total (riser-dependent; supports up to `2x` or `4x` single-width 75 W accelerators depending on configuration; no discrete high-TDP GPU).
+    - Flex I/O / OCP options and **1 GbE dedicated BMC / iDRAC10** management port (plus iDRAC Direct and Redfish API).
+  - **RAM:** **16x DDR5 DIMM slots** (8 channels, single CPU), registered ECC DDR5 RDIMM only, up to **1 TB** max (configuration-dependent), speeds up to **6400 MT/s**.
+  - **Storage & Controllers:** Front bays supporting up to **8x/16x EDSFF E3.S Gen5 NVMe**, up to **8x/10x 2.5" SAS/SATA/NVMe**, or up to **4x 3.5" SAS/SATA** drives, plus optional rear bays (`2x E3.S` or `2x 2.5"`); internal **PERC H965i DC-MHS** RAID controller and **BOSS-N1 DC-MHS** (`HWRAID 1`, `2 x M.2` NVMe) or USB boot.
+  - **Power Supply & Global Power Consumption:** Dual hot-swap 60 mm M-CRPS PSUs: **800 W** (`100–240 VAC` or `240 HVDC`, up to `3,000 BTU/hr`), **1100 W** (`100–240 VAC` or `240 HVDC`, 1050 W at `100–120 VAC`, up to `4,100 BTU/hr`), **1500 W Titanium** (`100–240 VAC` / `240 HVDC` or `227/277 VAC` / `HVDC`, 1050 W at `100–120 VAC`, up to `5,625 BTU/hr`), and **1400 W -48 VDC** Titanium (up to `5,310 BTU/hr`).
 console-ports:
-  - name: iDRAC Direct
+  - name: Front-USB-2.0-C
     type: usb-c
+    description: "Front 1x USB 2.0 Type-C (iDRAC Direct) console/management port"
+  - name: Front-USB-2.0-A
+    type: usb-a
+    description: "Front optional 1x USB 2.0 Type-A port"
+  - name: Front-Mini-DP
+    type: other
+    description: "Front optional 1x Mini-DisplayPort video console port"
+  - name: Rear-USB-3.1-1
+    type: usb-a
+    description: "Rear USB 3.1 Type-A port 1"
+  - name: Rear-USB-3.1-2
+    type: usb-a
+    description: "Rear USB 3.1 Type-A port 2"
+  - name: Rear-VGA
+    type: other
+    description: "Rear 1x VGA video console port"
+power-ports:
+  - name: PSU1
+    type: iec-60320-c14
+    maximum_draw: 1500
+    allocated_draw: 1500
+    description: "Hot-plug redundant PSU Bay 1 (800W/1100W/1500W AC/HVDC or 1400W -48VDC)"
+  - name: PSU2
+    type: iec-60320-c14
+    maximum_draw: 1500
+    allocated_draw: 1500
+    description: "Hot-plug redundant PSU Bay 2 (800W/1100W/1500W AC/HVDC or 1400W -48VDC)"
 interfaces:
-  - name: iDRAC
+  - name: BMC
     type: 1000base-t
     mgmt_only: true
+    description: "Dedicated 1GbE BMC / iDRAC10 out-of-band management port"
 module-bays:
-  - name: OCP NIC Slot (3.0)
-    position: OCP-1
-  - name: PSU-1
-    label: '1'
-    position: PSU-1
-  - name: PSU-2
-    label: '2'
-    position: PSU-2
-  - name: PCIe Slot 1
-    label: '1'
-    position: PCIe-1
-  - name: PCIe Slot 4
-    label: '4'
-    position: PCIe-4
+  - name: PCIe-Slot-1
+    position: '1'
+    label: PCIe Gen5 x16 FH/HL Slot 1
+  - name: PCIe-Slot-2
+    position: '2'
+    label: PCIe Gen5 Slot 2 (Riser-dependent)
+  - name: PCIe-Slot-3
+    position: '3'
+    label: PCIe Gen5 Slot 3 (Riser-dependent)
+  - name: PCIe-Slot-4
+    position: '4'
+    label: PCIe Gen5 x16 FH/HL Slot 4
+  - name: BOSS-N1
+    position: '1'
+    label: BOSS-N1 DC-MHS Boot Module (HWRAID 1, 2x M.2 NVMe)
+  - name: Drive-0
+    position: '0'
+    label: Front Drive Bay 0 (E3.S / 2.5" / 3.5")
+  - name: Drive-1
+    position: '1'
+    label: Front Drive Bay 1 (E3.S / 2.5" / 3.5")
+  - name: Drive-2
+    position: '2'
+    label: Front Drive Bay 2 (E3.S / 2.5" / 3.5")
+  - name: Drive-3
+    position: '3'
+    label: Front Drive Bay 3 (E3.S / 2.5" / 3.5")
+  - name: Drive-4
+    position: '4'
+    label: Front Drive Bay 4 (E3.S / 2.5" / 3.5")
+  - name: Drive-5
+    position: '5'
+    label: Front Drive Bay 5 (E3.S / 2.5" / 3.5")
+  - name: Drive-6
+    position: '6'
+    label: Front Drive Bay 6 (E3.S / 2.5" / 3.5")
+  - name: Drive-7
+    position: '7'
+    label: Front Drive Bay 7 (E3.S / 2.5" / 3.5")

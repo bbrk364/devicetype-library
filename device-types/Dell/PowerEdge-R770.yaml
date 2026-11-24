@@ -1,55 +1,147 @@
 ---
 manufacturer: Dell
 model: PowerEdge R770
+part_number: PowerEdge R770
 slug: dell-poweredge-r770
+subdevice_role: parent
+airflow: front-to-rear
+description: 'PowerEdge R770, Dell 2U Dual-Socket Rack Server (Up to 2x Intel Xeon 6 up to 144c E-core / 86c P-core, 32x DDR5-6400 up to 8TB, up to 40 E3.S / 24 2.5" / 12 3.5" drives, up to 8x PCIe Gen5)'
+front_image: false
+rear_image: false
 u_height: 2
 is_full_depth: true
-airflow: front-to-rear
-weight: 32.0
-weight_unit: kg
-description: Dell PowerEdge R770 2U Rack Server
-comments: >-
-  2U dual-socket server (4th Gen Intel Xeon Scalable / Xeon 6).
-  Up to 32 DDR5 DIMMs, up to 24x 2.5" drive bays.
-  Managed via iDRAC10 (dedicated management Ethernet port).
-  OCP 3.0 slot for network expansion.
+weight: 79.58
+weight_unit: lb
+custom_fields:
+  dimensions: '2U (86.80 mm / 3.42 in H x 482.00 mm / 18.97 in W; Rear I/O 802.40 mm / 31.59 in w/ bezel, 801.51 mm / 31.56 in w/o bezel; Front I/O 814.52 mm / 32.07 in w/o bezel; 28.53-36.1 kg / 62.89-79.58 lb)'
+  airflow_direction: 'front-to-rear'
+  cooling_method: 'Air Cooling standard (up to 6 hot-swappable fans: HPR SLVR or HPR GOLD) or Optional Direct Liquid Cooling (DLC w/ rack manifold & CDU)'
+  cpu: 'Up to 2x Intel Xeon 6 processors: up to 144 E-cores or up to 86 P-cores per CPU (up to 3.6 GHz, up to 350W max TDP, UPI 16/20/24 GT/s, 88 PCIe 5.0 lanes/CPU; CXL 2.0 on P-core)'
+  pcie: 'Up to 8x PCIe Gen5 slots (up to 6x x16 width; Slots 1, 2, 3, 4, 8, 9 rear & Slots 31, 36 front; up to 6x 75W SW FHHL or 2x 350W-450W DW GPUs or BlueField-3 DPUs) + up to 4x OCP NIC 3.0 (Slots 4, 10, 34, 38) + iDRAC10'
+  ram: '32x DDR5 ECC RDIMM slots (16/CPU, up to 8 TB max / 32x 256GB at up to 6400 MT/s)'
+  storage: 'Front: up to 8x/16x/32x/40x EDSFF E3.S Gen5 NVMe (including 8x/16x FIO), up to 8x/16x/24x 2.5" SAS/SATA/NVMe/Universal, or up to 12x 3.5" SAS/SATA + Rear up to 4x E3.S or 2x/4x 2.5" + PERC H975i/H965i/H365i + BOSS-N1 DC-MHS (2x M.2 NVMe HWRAID 1)'
+  power_supply: 'Dual hot-swap redundant 60mm PSUs: 800W/1100W Platinum, 700W/800W/1100W/1500W/1800W HLAC/2400W/2800W/3200W Titanium (AC/HVDC/277VAC/336HVDC options), or 1400W/1100W DC (-48 to -60 VDC)'
+  global_power_consumption: 'Up to 2x 3200W Titanium PSUs; scales with dual Xeon 6 TDP (up to 350W/CPU), 32x DDR5-6400 DIMMs, front/rear E3.S/2.5"/3.5" drives, DW/SW GPUs or DPUs, OCP NIC 3.0 cards, and up to 6 HPR SLVR/GOLD fans or DLC'
+  datasheet_hardware_reference: https://www.dell.com/support/manuals/en-bh/poweredge-r770/r770_ism_pub/poweredge-r770-system-configurations-and-features?guid=guid-01a358f4-bfc5-4207-ad85-51052333bdce&lang=en-us
+comments: |
+  **Dell PowerEdge R770 Verified Hardware Specifications, Spec Sheet & Technical Guide Notes:**
+
+  - **Datasheet / Hardware Reference:**
+    - [Dell PowerEdge R770 Installation and Service Manual](https://www.dell.com/support/manuals/en-bh/poweredge-r770/r770_ism_pub/poweredge-r770-system-configurations-and-features?guid=guid-01a358f4-bfc5-4207-ad85-51052333bdce&lang=en-us)
+    - [Dell PowerEdge R770 Technical Guide](https://servermall.com/upload/iblock/78d/d4h91x3q50njtkn3w9g6u0jjuxyzpap2/poweredge_r770_technical_guide.pdf)
+    - [Dell PowerEdge R770 Spec Sheet](https://www.xbyte.com/document/dell-poweredge-r770-spec-sheet)
+  - **Dimensions & Weight:** **2U** rack server (supports rear I/O hot-aisle and front I/O cold-aisle configurations); **86.80 mm (3.42 in)** height × **482.00 mm (18.97 in)** width across rack ears. Rear I/O depth: `802.40 mm (31.59 in)` with bezel / `801.51 mm (31.56 in)` without bezel; Front I/O depth: `814.52 mm (32.07 in)` without bezel (no front bezel supported).
+  - **Airflow & Cooling Method:** **`front-to-rear`** airflow with **Air Cooling** standard (**up to 6 hot-swappable fans**: HPR SLVR or HPR GOLD) or optional **Direct Liquid Cooling (DLC)** (requires rack manifold and CDU for required CPU SKUs/configurations).
+  - **CPU:** **Up to two Intel Xeon 6 processors**: up to **144 E-cores** or up to **86 P-cores** per processor, up to **3.6 GHz**, up to **350 W** max TDP, UPI speeds of `16 GT/s`, `20 GT/s`, or `24 GT/s`, and **88 integrated PCIe 5.0 lanes** per CPU (**CXL 2.0** supported on P-core processors).
+  - **PCIe Slots, Accelerators & Networking:**
+    - Up to **8x PCIe Gen5 expansion slots** (up to `6x` x16 width / up to `4x` x16 Gen5 on applicable risers; includes front riser slots `31`, `36` and rear riser slots `1`, `2`, `3`, `4`, `8`, `9` across riser options; supports up to **6x 75 W single-width FHHL** or **2x 350 W–450 W double-width** GPUs/accelerators plus NVIDIA BlueField-3 DPUs such as `B3220` / `B3140H`).
+    - **Up to 4x OCP NIC 3.0** slots (`Slot 4`, `Slot 10`, `Slot 34`, `Slot 38`; 2 front for front I/O or 2 rear for rear I/O; 1GbE–400GbE), optional `2 x 1GbE LOM`, and dedicated **iDRAC10** / **iDRAC Direct** management.
+  - **RAM:** **32x DDR5 DIMM slots** (16 per processor), registered ECC DDR5 RDIMM only, up to **8 TB** maximum (`32 x 256 GB`) at speeds up to **6400 MT/s**.
+  - **Storage & Controllers:** Front bays supporting up to **8x/16x/32x/40x EDSFF E3.S Gen5 NVMe** (including 8x/16x FIO options), up to **8x/16x/24x 2.5" SAS/SATA/NVMe/Universal**, or up to **12x 3.5" SAS/SATA**, plus optional **rear bays** up to **4x EDSFF E3.S Gen5 NVMe** or **2x/4x 2.5" SAS/SATA/NVMe**; internal **PERC H975i, H965i, H365i**; internal boot **BOSS-N1 DC-MHS** (`HWRAID 1`, `2 x M.2` NVMe) or M.2 Interposer board (DC-MHS) or USB.
+  - **Power Supply & Global Power Consumption:** Dual hot-swap redundant 60 mm PSUs (**800 W / 1100 W Platinum**, **700 W / 800 W / 1100 W / 1500 W / 1800 W HLAC / 2400 W / 2800 W / 3200 W Titanium**, and **1400 W / 1100 W DC -48 to -60 VDC**); global power consumption scales with PSU configuration, dual Xeon 6 TDP, 32x DDR5-6400 DIMMs, front/rear drives, DW/SW GPUs or DPUs, OCP NIC 3.0 cards, and up to 6 HPR SLVR/GOLD fans or DLC.
 console-ports:
-  - name: Front USB Console
+  - name: Front-USB-2.0-C
+    type: usb-c
+    description: "Front 1x USB 2.0 Type-C (Host/iDRAC Direct) console/management port"
+  - name: Front-USB-2.0-A
     type: usb-a
+    description: "Front optional 1x USB 2.0 Type-A port"
+  - name: Front-Mini-DP
+    type: other
+    description: "Front optional 1x Mini-DisplayPort video console port"
+  - name: Rear-USB-3.1-1
+    type: usb-a
+    description: "Rear USB 3.1 Type-A port 1"
+  - name: Rear-USB-3.1-2
+    type: usb-a
+    description: "Rear USB 3.1 Type-A port 2"
+  - name: Rear-VGA
+    type: other
+    description: "Rear 1x VGA video console port"
+  - name: Internal-USB-3.1
+    type: usb-a
+    description: "Internal 1x USB 3.1 Type-A port"
+power-ports:
+  - name: PSU1
+    type: iec-60320-c20
+    maximum_draw: 3200
+    allocated_draw: 3200
+    description: "Hot-plug redundant PSU Bay 1 (700W-3200W AC/HVDC or 1100W/1400W -48 to -60VDC)"
+  - name: PSU2
+    type: iec-60320-c20
+    maximum_draw: 3200
+    allocated_draw: 3200
+    description: "Hot-plug redundant PSU Bay 2 (700W-3200W AC/HVDC or 1100W/1400W -48 to -60VDC)"
 interfaces:
-  - name: iDRAC
+  - name: BMC-Rear
     type: 1000base-t
     mgmt_only: true
+    description: "Rear 1GbE dedicated BMC / iDRAC10 out-of-band management Ethernet port"
+  - name: BMC-Front
+    type: 1000base-t
+    mgmt_only: true
+    description: "Front 1GbE dedicated BMC / iDRAC10 management port (front I/O config)"
 module-bays:
-  - name: PSU-1
-    label: '1'
-    position: PSU-1
-  - name: PSU-2
-    label: '2'
-    position: PSU-2
-  - name: NUMA 0 - OCP slot 1
-    position: OCP-1
-  - name: NUMA 0 - PCIe slot 1 - FH
-    label: '1'
-    position: PCIe-1
-  - name: NUMA 0 - PCIe slot 2 - FH
-    label: '2'
-    position: PCIe-2
-  - name: NUMA 0 - PCIe slot 3 - LP
-    label: '3'
-    position: PCIe-3
-  - name: NUMA 0 - PCIe slot 4 - FH
-    label: '4'
-    position: PCIe-4
-  - name: NUMA 1 - PCIe slot 5 - FH
-    label: '5'
-    position: PCIe-5
-  - name: NUMA 1 - PCIe slot 6 - LP
-    label: '6'
-    position: PCIe-6
-  - name: NUMA 1 - PCIe slot 7 - FH
-    label: '7'
-    position: PCIe-7
-  - name: NUMA 1 - PCIe slot 8 - FH
-    label: '8'
-    position: PCIe-8
+  - name: OCP-3.0-4
+    position: '4'
+    label: OCP NIC 3.0 Slot 4 (x8 or x16 Gen5)
+  - name: OCP-3.0-10
+    position: '10'
+    label: OCP NIC 3.0 Slot 10 (x8 or x16 Gen5)
+  - name: OCP-3.0-34
+    position: '34'
+    label: OCP NIC 3.0 Slot 34 (Front Riser x16 Gen5 / BOSS)
+  - name: OCP-3.0-38
+    position: '38'
+    label: OCP NIC 3.0 Slot 38 (Front Riser x16 Gen5)
+  - name: PCIe-Slot-1
+    position: '1'
+    label: PCIe Gen5 x8 FH/HL Slot 1 (Rear Riser)
+  - name: PCIe-Slot-2
+    position: '2'
+    label: PCIe Gen5 x16 DW FL or x8 FH/HL Slot 2 (Rear Riser)
+  - name: PCIe-Slot-3
+    position: '3'
+    label: PCIe Gen5 x16 FH/HL or LP Slot 3 (Rear Riser)
+  - name: PCIe-Slot-4
+    position: '4'
+    label: PCIe Gen5 x16/x8 FH/HL or OCP 3.0 Slot 4 (Rear Riser)
+  - name: PCIe-Slot-8
+    position: '8'
+    label: PCIe Gen5 x16/x8 FH/HL Slot 8 (Rear Riser)
+  - name: PCIe-Slot-9
+    position: '9'
+    label: PCIe Gen5 x16/x8 FH/HL or x16 LP/HL Slot 9 (Rear Riser)
+  - name: PCIe-Slot-31
+    position: '31'
+    label: PCIe Gen5 x16 FH/HL or FL Slot 31 (Front Riser)
+  - name: PCIe-Slot-36
+    position: '36'
+    label: PCIe Gen5 x16 FH/HL Slot 36 (Front Riser)
+  - name: BOSS-N1
+    position: '1'
+    label: BOSS-N1 DC-MHS Boot Module (HWRAID 1, 2x M.2 NVMe)
+  - name: Drive-0
+    position: '0'
+    label: Front Drive Bay 0 (E3.S / 2.5" / 3.5")
+  - name: Drive-1
+    position: '1'
+    label: Front Drive Bay 1 (E3.S / 2.5" / 3.5")
+  - name: Drive-2
+    position: '2'
+    label: Front Drive Bay 2 (E3.S / 2.5" / 3.5")
+  - name: Drive-3
+    position: '3'
+    label: Front Drive Bay 3 (E3.S / 2.5" / 3.5")
+  - name: Drive-4
+    position: '4'
+    label: Front Drive Bay 4 (E3.S / 2.5" / 3.5")
+  - name: Drive-5
+    position: '5'
+    label: Front Drive Bay 5 (E3.S / 2.5" / 3.5")
+  - name: Drive-6
+    position: '6'
+    label: Front Drive Bay 6 (E3.S / 2.5" / 3.5")
+  - name: Drive-7
+    position: '7'
+    label: Front Drive Bay 7 (E3.S / 2.5" / 3.5")

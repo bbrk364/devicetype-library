@@ -1,0 +1,96 @@
+---
+manufacturer: Dell
+model: PowerEdge R8815
+part_number: PowerEdge R8815
+slug: dell-poweredge-r8815
+subdevice_role: parent
+airflow: front-to-rear
+description: 'PowerEdge R8815, Dell 1U Air-Cooled Rack Server (1x 6th Gen AMD EPYC SP7 up to 168c, 16x DDR5 RDIMM/MRDIMM, up to 3x PCIe Gen6 x16, PERC H975i/H965i)'
+front_image: false
+rear_image: false
+u_height: 1
+is_full_depth: true
+weight: 51.3
+weight_unit: lb
+custom_fields:
+  dimensions: '1U (42.80 mm / 1.68 in H x 434.00 mm / 17.08 in W x 960.73 mm / 37.82 in D w/ bezel; 958.90 mm / 37.75 in w/o bezel; max 23.28 kg / 51.30 lb)'
+  airflow_direction: 'front-to-rear'
+  cooling_method: 'Air Cooling (1U air-cooled chassis)'
+  cpu: '1x 6th Gen AMD EPYC SP7 processor (up to 168 cores; AMD chipset)'
+  pcie: 'Up to 3x PCIe Gen6 slots (x16 connectors) + OCP 3.0 support + 2x LOM + 1x dedicated BMC Ethernet'
+  ram: '16x DDR5 DIMM slots: RDIMM up to 2 TB max (up to 8000 MT/s) or MRDIMM up to 2 TB max (up to 12800 MT/s)'
+  storage: '1U high-density storage bays (up to 4.9 PB max raw per Dell EPYC server listing) + internal PERC H975i / PERC H965i RAID controllers'
+  power_supply: 'Redundant hot-swap PSU bays (PSU1-PSU2; configure wattage & AC/HVDC/DC input per BOM)'
+  global_power_consumption: 'Scales with installed PSU rating, 6th Gen EPYC SP7 TDP, 16x DDR5 RDIMM/MRDIMM modules, drive count, PCIe Gen6 cards, and fan load'
+  datasheet_hardware_reference: https://www.dell.com/en-us/shop/cty/pdp/spd/poweredge-r8815/
+comments: |
+  **Dell PowerEdge R8815 Verified Hardware Specifications, Spec Sheet & Technical Guide Notes:**
+
+  - **Datasheet / Hardware Reference:**
+    - [Dell PowerEdge R8815 Product Page & Tech Specs](https://www.dell.com/en-us/shop/cty/pdp/spd/poweredge-r8815/)
+    - [Dell PowerEdge Servers with AMD](https://www.dell.com/en-us/shop/servers/lp/amd-servers)
+  - **Dimensions & Weight:** **1U** full-depth rack server; **42.80 mm (1.68 in)** height × **434.00 mm (17.08 in)** width × **960.73 mm (37.82 in)** depth with bezel (**958.90 mm / 37.75 in** without bezel); maximum weight **23.28 kg (51.30 lb)**.
+  - **Airflow & Cooling Method:** **`front-to-rear`** airflow with **Air Cooling** in a 1U rack chassis.
+  - **CPU:** **One 6th Gen AMD EPYC SP7** processor with up to **168 cores** (AMD chipset).
+  - **PCIe Slots & Networking:** Up to **3x PCIe Gen6 slots (x16 connectors)**, **2x LOM** embedded ports, **1x dedicated BMC Ethernet** port, and **OCP 3.0** bay support.
+  - **RAM:** **16x DDR5 DIMM slots**; supports **RDIMM** up to **2 TB** max at speeds up to **8000 MT/s** and **MRDIMM** up to **2 TB** max at speeds up to **12800 MT/s**.
+  - **Storage & Controllers:** High-density 1U front storage (up to `4.9 PB` raw per Dell EPYC server listing) with internal **PERC H975i** or **PERC H965i** RAID controllers.
+  - **Global Power Consumption:** Scales with installed PSU rating, CPU TDP, DDR5 RDIMM/MRDIMM population, drive load, PCIe Gen6 cards, and cooling fans.
+  - **Ports:** Front `1 x USB 2.0 Type-A`, `1 x USB 2.0 Type-C`, `1 x Mini-DisplayPort (mDP)`; Rear `1 x Dedicated BMC Ethernet`, `2 x USB 3.1 Type-A`, `1 x VGA`, `2 x LOM`; Internal `1 x USB 3.0 Type-A`.
+console-ports:
+  - name: Front-USB-2.0-C
+    type: usb-c
+    description: "Front 1x USB 2.0 Type-C console/management port"
+  - name: Front-USB-2.0-A
+    type: usb-a
+    description: "Front 1x USB 2.0 Type-A port"
+  - name: Front-Mini-DP
+    type: other
+    description: "Front 1x Mini-DisplayPort video console port"
+  - name: Rear-USB-3.1-1
+    type: usb-a
+    description: "Rear USB 3.1 Type-A port 1"
+  - name: Rear-USB-3.1-2
+    type: usb-a
+    description: "Rear USB 3.1 Type-A port 2"
+  - name: Rear-VGA
+    type: other
+    description: "Rear 1x VGA video console port"
+  - name: Internal-USB-3.0
+    type: usb-a
+    description: "Internal 1x USB 3.0 Type-A port"
+power-ports:
+  - name: PSU1
+    type: iec-60320-c14
+    maximum_draw: 1800
+    allocated_draw: 1800
+    description: "Hot-swap redundant PSU Bay 1 (verify PSU wattage & inlet per BOM)"
+  - name: PSU2
+    type: iec-60320-c14
+    maximum_draw: 1800
+    allocated_draw: 1800
+    description: "Hot-swap redundant PSU Bay 2 (verify PSU wattage & inlet per BOM)"
+interfaces:
+  - name: BMC
+    type: 1000base-t
+    mgmt_only: true
+    description: "Rear dedicated BMC out-of-band management Ethernet port"
+  - name: LOM1
+    type: 1000base-t
+    description: "Rear embedded LOM port 1"
+  - name: LOM2
+    type: 1000base-t
+    description: "Rear embedded LOM port 2"
+module-bays:
+  - name: OCP-3.0
+    position: '1'
+    label: OCP NIC 3.0 Slot
+  - name: PCIe-Slot-1
+    position: '1'
+    label: PCIe Gen6 x16 Slot 1
+  - name: PCIe-Slot-2
+    position: '2'
+    label: PCIe Gen6 x16 Slot 2
+  - name: PCIe-Slot-3
+    position: '3'
+    label: PCIe Gen6 x16 Slot 3

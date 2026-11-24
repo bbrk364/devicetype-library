@@ -1,0 +1,108 @@
+---
+manufacturer: Dell
+model: PowerEdge XE9640
+part_number: PowerEdge XE9640
+slug: dell-poweredge-xe9640
+subdevice_role: parent
+airflow: front-to-rear
+description: 'PowerEdge XE9640, Dell 2U Liquid-Cooled AI Rack Server (Up to 2x 4th/5th Gen Intel Xeon, 4x H100 SXM or 4x Max 1550 OAM, 32x DDR5, up to 4x 2.5" NVMe, 4x PCIe Gen5 x16)'
+front_image: false
+rear_image: false
+u_height: 2
+is_full_depth: true
+weight: 102.07
+weight_unit: lb
+custom_fields:
+  dimensions: '2U (86.8 mm / 3.41 in H x 482.0 mm / 18.97 in W x 926.5 mm / 36.47 in D w/ bezel; 912.8 mm / 35.93 in w/o bezel; 46.3 kg / 102.07 lb NVIDIA build, 43.2 kg / 95.23 lb Intel build)'
+  airflow_direction: 'front-to-rear'
+  cooling_method: 'Direct Liquid Cooling (DLC) with internal manifold for GPUs and processors (rack liquid manifold support) + 4 dual-fan HPR Gold hot-swap fan modules'
+  cpu: 'Up to 2x 4th Gen Intel Xeon Scalable (up to 56 cores/CPU) or 5th Gen Intel Xeon Scalable (up to 64 cores/CPU); Intel C741 chipset'
+  pcie: 'Up to 4x PCIe Gen5 x16 expansion slots (2-CPU config) + 1x OCP 3.0 (x8 PCIe lanes) + optional 2x 1GbE LOM; 4x NVIDIA H100 700W SXM (NVLink) or 4x Intel Max 1550 600W OAM (XeLink)'
+  ram: '32x DDR5 ECC RDIMM slots (up to 2 TB max on NVIDIA GPU builds; up to 1 TB max / 16 DIMMs max [8/CPU] on Intel GPU builds; up to 5600/4800 MT/s 1 DPC, 4400 MT/s 2 DPC)'
+  storage: 'Front bays: up to 4x 2.5" NVMe SSDs (up to 61.44 TB max) + BOSS-N1 internal boot (HWRAID 1, 2x M.2 NVMe SSDs) + S160 software RAID'
+  power_supply: '2800W Titanium hot-swap redundant PSUs (200-240 VAC or 240 VDC)'
+  global_power_consumption: 'Redundant 2800W Titanium PSUs; total draw scales with 4x 700W H100 SXM or 4x 600W Intel Max 1550 OAM GPUs, dual Xeon CPUs, DDR5 DIMMs, NVMe drives, and 4 dual-fan HPR Gold modules'
+  datasheet_hardware_reference: https://www.dell.com/support/manuals/en-us/poweredge-xe9640/xe9640_ism_pub/dell-poweredge-xe9640-system-configurations-and-features?guid=guid-ad2ee52a-b08d-40f4-bba9-37078ad410b9&lang=en-us
+comments: |
+  **Dell PowerEdge XE9640 Verified Hardware Specifications, Spec Sheet & Technical Guide Notes:**
+
+  - **Datasheet / Hardware Reference:**
+    - [Dell PowerEdge XE9640 Installation and Service Manual](https://www.dell.com/support/manuals/en-us/poweredge-xe9640/xe9640_ism_pub/dell-poweredge-xe9640-system-configurations-and-features?guid=guid-ad2ee52a-b08d-40f4-bba9-37078ad410b9&lang=en-us)
+    - [Dell PowerEdge XE9640 Memory Specifications](https://www.dell.com/support/manuals/en-us/poweredge-xe9640/xe9640_ism_pub/memory-specifications?guid=guid-429800e0-b9e0-46a9-a4e3-314a7f92128e&lang=en-us)
+  - **Dimensions & Weight:** **2U** rack server (`Intel C741` chipset); **86.8 mm (3.41 in)** height, **482.0 mm (18.97 in)** width, **926.5 mm (36.47 in)** depth with bezel (**912.8 mm / 35.93 in** without bezel); **46.3 kg (102.07 lb)** for NVIDIA GPU builds or **43.2 kg (95.23 lb)** for Intel GPU builds.
+  - **Airflow & Cooling Method:** **`front-to-rear`** airflow with **Direct Liquid Cooling (DLC)** using an internal manifold for GPUs and processors (supports rack liquid-cooling manifolds) and **4 dual-fan High-Performance (HPR) Gold hot-swap fan modules** for processors.
+  - **CPU & Accelerators:** Up to **two 4th Gen Intel Xeon Scalable** (up to 56 cores/CPU) or **two 5th Gen Intel Xeon Scalable** (up to 64 cores/CPU) processors paired with **4x NVIDIA H100 (700 W SXM, NVLink)** or **4x Intel Data Center Max GPU Series 1550 (600 W OAM, XeLink)**.
+  - **PCIe Slots & Networking:** Up to **4x PCIe Gen5 x16** expansion slots (2-CPU configuration), **1x OCP NIC 3.0 (`x8` PCIe lanes)** slot, optional **2x 1GbE** embedded NICs, and dedicated **RJ45 iDRAC9** port.
+  - **RAM:** **32x DDR5 RDIMM slots** (288-pin ECC registered RDIMM only); up to **2 TB** max across 8, 16, or 32 DIMMs on NVIDIA GPU builds, or up to **1 TB** max capped at 16 DIMMs (8 per CPU) on Intel GPU builds; speeds up to **5600 MT/s** (1 DPC) / **4800 MT/s** (1 DPC) / **4400 MT/s** (2 DPC).
+  - **Storage & Boot:** Front bays supporting up to **4x 2.5-inch NVMe SSDs** (up to **61.44 TB** raw) plus **BOSS-N1** internal boot (`HWRAID 1`, `2 x M.2` NVMe SSDs) and **S160** software RAID.
+  - **Power Supply & Global Power Consumption:** Redundant hot-swap **2800 W Titanium** (`200–240 VAC` or `240 VDC`) PSUs; total draw scales with GPU/CPU load, memory, NVMe storage, and HPR Gold fan modules.
+  - **Front & Rear Ports:** Front `1 x iDRAC Direct (Micro-AB USB)`, `1 x USB 2.0`, `1 x VGA`; Rear `1 x USB 2.0`, `1 x USB 3.0`, `1 x Dedicated iDRAC9 RJ45 Ethernet`.
+console-ports:
+  - name: Front-iDRAC-Direct
+    type: usb-micro-ab
+    description: "Front 1x iDRAC Direct (Micro-AB USB) port"
+  - name: Front-USB-2.0
+    type: usb-a
+    description: "Front 1x USB 2.0 port"
+  - name: Front-VGA
+    type: other
+    description: "Front 1x VGA video console port"
+  - name: Rear-USB-2.0
+    type: usb-a
+    description: "Rear 1x USB 2.0 port"
+  - name: Rear-USB-3.0
+    type: usb-a
+    description: "Rear 1x USB 3.0 port"
+power-ports:
+  - name: PSU1
+    type: iec-60320-c20
+    maximum_draw: 2800
+    allocated_draw: 2800
+    description: "PSU Bay 1 (2800W Titanium, 200-240 VAC or 240 VDC)"
+  - name: PSU2
+    type: iec-60320-c20
+    maximum_draw: 2800
+    allocated_draw: 2800
+    description: "PSU Bay 2 (2800W Titanium, 200-240 VAC or 240 VDC)"
+interfaces:
+  - name: LOM1
+    type: 1000base-t
+    description: "Optional embedded 1GbE LOM port 1"
+  - name: LOM2
+    type: 1000base-t
+    description: "Optional embedded 1GbE LOM port 2"
+  - name: iDRAC
+    type: 1000base-t
+    mgmt_only: true
+    description: "Dedicated rear iDRAC9 out-of-band management port"
+module-bays:
+  - name: OCP-3.0
+    position: '1'
+    label: OCP NIC 3.0 Slot (x8 PCIe lanes)
+  - name: PCIe-Slot-1
+    position: '1'
+    label: PCIe Gen5 x16 Slot 1
+  - name: PCIe-Slot-2
+    position: '2'
+    label: PCIe Gen5 x16 Slot 2
+  - name: PCIe-Slot-3
+    position: '3'
+    label: PCIe Gen5 x16 Slot 3
+  - name: PCIe-Slot-4
+    position: '4'
+    label: PCIe Gen5 x16 Slot 4
+  - name: BOSS-N1
+    position: '1'
+    label: BOSS-N1 Boot Module (HWRAID 1, 2x M.2 NVMe)
+  - name: Drive-0
+    position: '0'
+    label: Front Drive Bay 0 (2.5" NVMe)
+  - name: Drive-1
+    position: '1'
+    label: Front Drive Bay 1 (2.5" NVMe)
+  - name: Drive-2
+    position: '2'
+    label: Front Drive Bay 2 (2.5" NVMe)
+  - name: Drive-3
+    position: '3'
+    label: Front Drive Bay 3 (2.5" NVMe)

@@ -1,82 +1,140 @@
 ---
 manufacturer: Dell
 model: PowerEdge R7615
+part_number: PowerEdge R7615
 slug: dell-poweredge-r7615
+subdevice_role: parent
+airflow: front-to-rear
+description: 'PowerEdge R7615, Dell 2U Rack Server (1x AMD EPYC 9004 up to 128c, 12x DDR5 up to 3TB, up to 36 E3.S / 28 2.5" / 12 3.5" drives, up to 8x PCIe Gen5/Gen4)'
 front_image: true
 rear_image: true
 u_height: 2
 is_full_depth: true
-airflow: front-to-rear
-weight: 34.5
-weight_unit: kg
+custom_fields:
+  dimensions: '2U (86.8 mm / 3.41 in H x 482.0 mm / 18.97 in W x 772.13 mm / 30.39 in D w/ bezel; 758.29 mm / 29.85 in w/o bezel; verify exact depth & weight per BOM)'
+  airflow_direction: 'front-to-rear'
+  cooling_method: 'Air Cooling standard (up to 6 hot-plug fans: HPR SLVR or HPR Gold/VHP) or Optional Direct Liquid Cooling (DLC w/ rack manifold & CDU)'
+  cpu: '1x 4th Gen AMD EPYC 9004 Series processor (Genoa/Genoa-X/Bergamo, SP5, up to 128 cores/CPU, xGMI up to 32 GT/s, up to 128 PCIe lanes)'
+  pcie: 'Up to 8x PCIe slots (riser-dependent, up to 4x Gen5 + 4x Gen4; up to 3x 300W DW or 6x 75W SW GPUs) + 1x OCP 3.0 (x8/x16) + optional 2x 1GbE LOM (BCM5720)'
+  ram: '12x DDR5 ECC RDIMM slots (12 channels, 1 DPC, up to 3 TB max / 12x 256GB; up to 4800 MT/s)'
+  storage: 'Front: up to 8x/12x 3.5" SAS/SATA, 8x/16x/24x 2.5" SAS/SATA/NVMe, or up to 32x E3.S Gen5 NVMe + Rear up to 2x/4x 2.5" or 4x E3.S + PERC H965i/H755/H755N/H355/HBA355i/S160 + BOSS-N1 (2x M.2 NVMe HWRAID)'
+  power_supply: 'Hot-swap redundant PSUs: 700W/1100W Titanium, 800W/1400W/2400W Platinum, 1800W Titanium (200-240 VAC / 240 HVDC), 1100W (-48 to -60 VDC), or 277 VAC / 336 HVDC options'
+  global_power_consumption: 'Up to 2x 2400W PSUs (1400W at 100-120 VAC; 1050W on 1400W/1100W AC PSUs at 100-120 VAC); scales with EPYC 9004 TDP, 12x DDR5 DIMMs, drives, up to 3x 300W DW or 6x 75W SW GPUs, and up to 6 fans or DLC'
+  datasheet_hardware_reference: https://www.dell.com/support/manuals/en-us/poweredge-r7615/per7615_ism_pub/psu-specifications?guid=guid-e3098870-bc2b-4cfa-b9f9-38597b42bdaa&lang=en-us
 comments: |
-  [Specsheet](https://www.delltechnologies.com/asset/en-gb/solutions/oem-solutions/technical-support/poweredge-r7615-oem-spec-sheet.pdf)
-  [Technical Guide](https://www.delltechnologies.com/asset/en-us/products/servers/technical-support/poweredge-r7615-technical-guide.pdf)
+  **Dell PowerEdge R7615 Verified Hardware Specifications, Spec Sheet & Technical Guide Notes:**
+
+  - **Datasheet / Hardware Reference:**
+    - [Dell PowerEdge R7615 Installation and Service Manual](https://www.dell.com/support/manuals/en-us/poweredge-r7615/per7615_ism_pub/psu-specifications?guid=guid-e3098870-bc2b-4cfa-b9f9-38597b42bdaa&lang=en-us)
+    - [Dell PowerEdge R7615 Technical Guide](https://gk-ht.ru/assets/files/data/4032/ppgk36rl9ry5f9abapbg234sbkwpbo1r.pdf)
+  - **Dimensions & Form Factor:** **2U** rack server; **86.8 mm (3.41 in)** height × **482.0 mm (18.97 in)** width across rack ears; **772.13 mm (30.39 in)** depth with bezel / **758.29 mm (29.85 in)** depth without bezel (shorter chassis variants also exist; verify exact depth and weight per riser/drive BOM).
+  - **Airflow & Cooling Method:** **`front-to-rear`** airflow with **Air Cooling** standard (**up to six hot-plug fans**: HPR SLVR or HPR Gold/VHP) or optional **Direct Liquid Cooling (DLC)** (requires rack manifold and CDU).
+  - **CPU:** **One 4th Gen AMD EPYC 9004 Series** processor (SP5 socket, up to **128 cores** per CPU, xGMI up to 32 GT/s, up to 128 PCIe lanes).
+  - **PCIe Slots, Accelerators & Networking:**
+    - Up to **8x PCIe expansion slots** (riser-dependent, up to `4x PCIe Gen5 + 4x PCIe Gen4`; supports up to **3x double-wide 300 W GPUs** or **6x single-wide 75 W GPUs** on supported risers).
+    - **1x OCP NIC 3.0** (`x8`/`x16` PCIe lanes), optional **2x 1GbE LOM** (BCM5720; supports LOM, OCP 3.0, or both), and dedicated **iDRAC9** port.
+  - **RAM:** **12x DDR5 DIMM slots** (12 memory channels, 1 DPC), registered ECC DDR5 RDIMM only, up to **3 TB** maximum (`12 x 256 GB`) at speeds up to **4800 MT/s**.
+  - **Storage & Controllers:** Front bays supporting up to **8x/12x 3.5" SAS/SATA** (up to 240 TB), up to **8x/16x/24x 2.5" SAS/SATA/NVMe** (up to 368.64 TB), or up to **32x EDSFF E3.S Gen5 NVMe**, plus rear bays up to **2x/4x 2.5" SAS/SATA/NVMe** or **4x E3.S**; internal **PERC H965i, H755, H755N, H355, HBA355i**, external **HBA355e**, software RAID **S160**, and **BOSS-N1** (`HWRAID`, `2 x M.2` NVMe) boot.
+  - **Power Supply & Global Power Consumption:** Redundant hot-swap PSUs (**700 W / 1100 W / 1800 W Titanium**, **800 W / 1400 W / 2400 W Platinum**, **1100 W -48 to -60 VDC**, or **277 VAC / 336 HVDC** options per SKU); global power draw scales with PSU rating, CPU TDP, memory, drives, GPUs, and fan/DLC load.
 console-ports:
-  - name: Rear Serial
-    type: de-9
+  - name: Front-iDRAC-Direct
+    type: usb-micro-ab
+    description: "Front 1x iDRAC Direct (Micro-AB USB) port"
+  - name: Front-USB-2.0
+    type: usb-a
+    description: "Front 1x USB 2.0 Type-A port"
+  - name: Front-VGA
+    type: other
+    description: "Front 1x VGA video console port"
+  - name: Rear-USB-2.0
+    type: usb-a
+    description: "Rear 1x USB 2.0 Type-A port"
+  - name: Rear-USB-3.0
+    type: usb-a
+    description: "Rear 1x USB 3.0 Type-A port"
+  - name: Rear-VGA
+    type: other
+    description: "Rear 1x VGA video console port"
+  - name: Rear-VGA-DLC
+    type: other
+    description: "Optional rear VGA port (for Direct Liquid Cooling configuration)"
+  - name: Internal-USB-3.0
+    type: usb-a
+    description: "Optional internal 1x USB 3.0 Type-A port"
+power-ports:
+  - name: PSU1
+    type: iec-60320-c20
+    maximum_draw: 2400
+    allocated_draw: 2400
+    description: "Hot-swap redundant PSU Bay 1 (700W-2400W AC/HVDC or 1100W -48 to -60VDC)"
+  - name: PSU2
+    type: iec-60320-c20
+    maximum_draw: 2400
+    allocated_draw: 2400
+    description: "Hot-swap redundant PSU Bay 2 (700W-2400W AC/HVDC or 1100W -48 to -60VDC)"
 interfaces:
-  - name: Gig-E 1
+  - name: LOM1
     type: 1000base-t
-  - name: Gig-E 2
+    description: "Optional embedded 1GbE LOM port 1 (BCM5720)"
+  - name: LOM2
     type: 1000base-t
+    description: "Optional embedded 1GbE LOM port 2 (BCM5720)"
   - name: iDRAC
     type: 1000base-t
     mgmt_only: true
+    description: "Dedicated rear iDRAC9 out-of-band management port"
 module-bays:
-  - name: OCP 3.0
-    position: OCP-1
-  - name: PCIe Slot 1
-    position: PCIe-1
-    description: FullLength
-  - name: PCIe Slot 2
-    position: PCIe-2
-    description: FullLength
-  - name: PCIe Slot 3
-    position: PCIe-3
-    description: HalfLength
-  - name: PCIe Slot 4
-    position: PCIe-4
-    description: FullLength
-  - name: PCIe Slot 5
-    position: PCIe-5
-    description: FullLength
-  - name: PCIe Slot 6
-    position: PCIe-6
-    description: HalfLength
-  - name: PCIe Slot 7
-    position: PCIe-7
-    description: FullLength
-  - name: PCIe Slot 8
-    position: PCIe-8
-    description: FullLength
-  - name: PSU-1
-    label: '1'
-    position: PSU-1
-  - name: PSU-2
-    label: '2'
-    position: PSU-2
-  - name: PCIe slot 1 - FH
-    position: PCIe-1
-    label: '1'
-  - name: PCIe slot 2 - FH
-    position: PCIe-2
-    label: '2'
-  - name: PCIe slot 3 - LP
-    position: PCIe-3
-    label: '3'
-  - name: PCIe slot 4 - FH
-    position: PCIe-4
-    label: '4'
-  - name: PCIe slot 5 - FH
-    position: PCIe-5
-    label: '5'
-  - name: PCIe slot 6 - LP
-    position: PCIe-6
-    label: '6'
-  - name: PCIe slot 7 - FH
-    position: PCIe-7
-    label: '7'
-  - name: PCIe slot 8 - FH
-    position: PCIe-8
-    label: '8'
+  - name: OCP-3.0
+    position: '1'
+    label: OCP NIC 3.0 Slot (x8/x16 PCIe lanes)
+  - name: PCIe-Slot-1
+    position: '1'
+    label: PCIe Gen5 x8 Slot 1 (FH/HL)
+  - name: PCIe-Slot-2
+    position: '2'
+    label: PCIe Gen5 x8/x16 Slot 2 (FH/HL or FH/FL DW)
+  - name: PCIe-Slot-3
+    position: '3'
+    label: PCIe Gen5 x16 or Gen4 x8/x16 Slot 3 (LP/HL)
+  - name: PCIe-Slot-4
+    position: '4'
+    label: PCIe Gen4 x8 Slot 4 (FH/HL)
+  - name: PCIe-Slot-5
+    position: '5'
+    label: PCIe Gen4 x8/x16 or DW Slot 5 (FH/HL or FH/FL)
+  - name: PCIe-Slot-6
+    position: '6'
+    label: PCIe Gen4 x8/x16 Slot 6 (LP/HL)
+  - name: PCIe-Slot-7
+    position: '7'
+    label: PCIe Gen5 x8/x16 or Gen4 x16 Slot 7 (FH/HL or FH/FL DW)
+  - name: PCIe-Slot-8
+    position: '8'
+    label: PCIe Gen5 x8/x16 Slot 8 (FH/HL)
+  - name: BOSS-N1
+    position: '1'
+    label: BOSS-N1 Boot Module (HWRAID, 2x M.2 NVMe)
+  - name: Drive-0
+    position: '0'
+    label: Front Drive Bay 0 (E3.S / 2.5" / 3.5")
+  - name: Drive-1
+    position: '1'
+    label: Front Drive Bay 1 (E3.S / 2.5" / 3.5")
+  - name: Drive-2
+    position: '2'
+    label: Front Drive Bay 2 (E3.S / 2.5" / 3.5")
+  - name: Drive-3
+    position: '3'
+    label: Front Drive Bay 3 (E3.S / 2.5" / 3.5")
+  - name: Drive-4
+    position: '4'
+    label: Front Drive Bay 4 (E3.S / 2.5" / 3.5")
+  - name: Drive-5
+    position: '5'
+    label: Front Drive Bay 5 (E3.S / 2.5" / 3.5")
+  - name: Drive-6
+    position: '6'
+    label: Front Drive Bay 6 (E3.S / 2.5" / 3.5")
+  - name: Drive-7
+    position: '7'
+    label: Front Drive Bay 7 (E3.S / 2.5" / 3.5")

@@ -1,0 +1,134 @@
+---
+manufacturer: Dell
+model: PowerEdge XE8640
+part_number: PowerEdge XE8640
+slug: dell-poweredge-xe8640
+subdevice_role: parent
+airflow: front-to-rear
+description: 'PowerEdge XE8640, Dell 4U AI Rack Server (Up to 2x 4th/5th Gen Intel Xeon, 4x H100 SXM5 NVLink, 32x DDR5, up to 8x 2.5" NVMe, up to 4x PCIe Gen5 x16)'
+front_image: false
+rear_image: false
+u_height: 4
+is_full_depth: true
+weight: 135.36
+weight_unit: lb
+custom_fields:
+  dimensions: '4U (174.3 mm / 6.86 in H x 481.91 mm / 18.97 in W x 901.4 mm / 35.48 in D w/ bezel; 865.54 mm / 34.07 in w/o bezel; 61.4 kg / 135.36 lb)'
+  airflow_direction: 'front-to-rear'
+  cooling_method: 'Air Cooling for Processors + Liquid Assisted Air Cooling for GPU (up to 6x hot-swap STD mid-tray fans + up to 5x hot-swap HPR Gold front fans)'
+  cpu: 'Up to 2x 4th Gen Intel Xeon Scalable (up to 56 cores/CPU) or 5th Gen Intel Xeon Scalable processors + 4x NVIDIA H100 (700W SXM5) via NVLink'
+  pcie: 'Up to 4x PCIe Gen5 x16 expansion slots (2-CPU config) + optional 1x OCP 3.0 + optional 2x 1GbE LOM'
+  ram: '32x DDR5 ECC RDIMM slots (up to 4 TB max / 32x 128GB; up to 4800 MT/s)'
+  storage: 'Front bays: up to 8x 2.5" NVMe SSDs (up to 122.88 TB max) + BOSS-N1 internal boot (2x M.2 NVMe)'
+  power_supply: 'Up to 4x redundant hot-swap PSUs: 2800W Titanium (200-240 VAC or 240 HVDC; 54V PSU option with C22/C21-to-C20 jumper)'
+  global_power_consumption: 'Up to 4x 2800W Titanium PSUs; actual global draw scales with 4x 700W H100 SXM5 GPUs, dual Xeon CPUs, 32x DDR5 DIMMs, up to 8x 2.5" NVMe drives, and up to 11 hot-swap fans'
+  datasheet_hardware_reference: https://www.dell.com/support/manuals/en-us/poweredge-xe8640/pexe8640_ism_pub/dell-poweredge-xe8640-system-overview?guid=guid-4de6cc62-de26-49db-a0eb-fe1304547f62&lang=en-us
+comments: |
+  **Dell PowerEdge XE8640 Verified Hardware Specifications, Spec Sheet & Technical Guide Notes:**
+
+  - **Datasheet / Hardware Reference:**
+    - [Dell PowerEdge XE8640 Product Page](https://www.dell.com/en-au/shop/ipovw/poweredge-xe8640)
+    - [Dell PowerEdge XE8640 Technical Guide](https://cdn.accentuate.io/8883275759928/8161139785813/dell-poweredge-xe8640-technical-guide-v1713390003044.pdf)
+    - [Dell PowerEdge XE8640 Installation and Service Manual](https://www.dell.com/support/manuals/en-us/poweredge-xe8640/pexe8640_ism_pub/dell-poweredge-xe8640-system-overview?guid=guid-4de6cc62-de26-49db-a0eb-fe1304547f62&lang=en-us)
+  - **Dimensions & Weight:** **4U** rack server; **174.3 mm (6.86 in)** height, **481.91 mm (18.97 in)** width, **901.4 mm (35.48 in)** depth with bezel (**865.54 mm / 34.07 in** without bezel); weight **61.4 kg (135.36 lb)**.
+  - **Airflow & Cooling Method:** **`front-to-rear`** airflow with **Air Cooling for Processors** and **Liquid Assisted Air Cooling for GPU**, using up to **6x hot-swap Standard (STD) fans** in the mid tray and up to **5x hot-swap High-Performance (HPR) Gold grade fans** on the front of the system (optional LCD bezel or security bezel).
+  - **CPU & Accelerators:** Up to **two 4th Gen Intel Xeon Scalable** (up to 56 cores/CPU) or **two 5th Gen Intel Xeon Scalable** processors paired with **4x NVIDIA H100 (700 W SXM5)** GPUs interconnected via NVIDIA NVLink.
+  - **PCIe Slots & Networking:** Up to **4x PCIe Gen5 x16** expansion slots (2-CPU configuration), optional **1x OCP NIC 3.0** slot, optional **2x 1GbE LOM** embedded ports, and dedicated **RJ45 iDRAC9** port.
+  - **RAM:** **32x DDR5 DIMM slots**, registered ECC RDIMM only, up to **4 TB** max (`32 x 128 GB`); up to **4800 MT/s**.
+  - **Storage & Boot:** Front bays supporting up to **8x 2.5-inch NVMe SSDs** (up to **122.88 TB** raw) plus **BOSS-N1** internal boot (`2 x M.2` NVMe).
+  - **Power Supply & Global Power Consumption:** Up to **4x redundant hot-swap 2800 W Titanium** (`200–240 VAC` or `240 HVDC`; `54V` PSU option with C22/C21-to-C20 jumper) PSUs; total draw scales with GPU/CPU load, memory, NVMe storage, and fans.
+  - **Front & Rear Ports:** Front `1 x iDRAC Direct (Micro-AB USB)`, `1 x USB 2.0`, `1 x VGA`; Rear `1 x USB 2.0`, `1 x USB 3.0`, `1 x VGA`, `1 x RJ45 iDRAC9 Ethernet`.
+console-ports:
+  - name: Front-iDRAC-Direct
+    type: usb-micro-ab
+    description: "Front 1x iDRAC Direct (Micro-AB USB) port"
+  - name: Front-USB-2.0
+    type: usb-a
+    description: "Front 1x USB 2.0 port"
+  - name: Front-VGA
+    type: other
+    description: "Front 1x VGA video console port"
+  - name: Rear-USB-2.0
+    type: usb-a
+    description: "Rear 1x USB 2.0 port"
+  - name: Rear-USB-3.0
+    type: usb-a
+    description: "Rear 1x USB 3.0 port"
+  - name: Rear-VGA
+    type: other
+    description: "Rear 1x VGA video console port"
+power-ports:
+  - name: PSU1
+    type: iec-60320-c20
+    maximum_draw: 2800
+    allocated_draw: 2800
+    description: "PSU Bay 1 (2800W Titanium, 200-240 VAC or 240 HVDC)"
+  - name: PSU2
+    type: iec-60320-c20
+    maximum_draw: 2800
+    allocated_draw: 2800
+    description: "PSU Bay 2 (2800W Titanium, 200-240 VAC or 240 HVDC)"
+  - name: PSU3
+    type: iec-60320-c20
+    maximum_draw: 2800
+    allocated_draw: 2800
+    description: "PSU Bay 3 (2800W Titanium, 200-240 VAC or 240 HVDC)"
+  - name: PSU4
+    type: iec-60320-c20
+    maximum_draw: 2800
+    allocated_draw: 2800
+    description: "PSU Bay 4 (2800W Titanium, 200-240 VAC or 240 HVDC)"
+interfaces:
+  - name: LOM1
+    type: 1000base-t
+    description: "Optional embedded 1GbE LOM port 1"
+  - name: LOM2
+    type: 1000base-t
+    description: "Optional embedded 1GbE LOM port 2"
+  - name: iDRAC
+    type: 1000base-t
+    mgmt_only: true
+    description: "Dedicated rear iDRAC9 out-of-band management port"
+module-bays:
+  - name: OCP-3.0
+    position: '1'
+    label: OCP NIC 3.0 Slot (Optional)
+  - name: PCIe-Slot-1
+    position: '1'
+    label: PCIe Gen5 x16 Slot 1
+  - name: PCIe-Slot-2
+    position: '2'
+    label: PCIe Gen5 x16 Slot 2
+  - name: PCIe-Slot-3
+    position: '3'
+    label: PCIe Gen5 x16 Slot 3
+  - name: PCIe-Slot-4
+    position: '4'
+    label: PCIe Gen5 x16 Slot 4
+  - name: BOSS-N1
+    position: '1'
+    label: BOSS-N1 Boot Module (2x M.2 NVMe)
+  - name: Drive-0
+    position: '0'
+    label: Front Drive Bay 0 (2.5" NVMe)
+  - name: Drive-1
+    position: '1'
+    label: Front Drive Bay 1 (2.5" NVMe)
+  - name: Drive-2
+    position: '2'
+    label: Front Drive Bay 2 (2.5" NVMe)
+  - name: Drive-3
+    position: '3'
+    label: Front Drive Bay 3 (2.5" NVMe)
+  - name: Drive-4
+    position: '4'
+    label: Front Drive Bay 4 (2.5" NVMe)
+  - name: Drive-5
+    position: '5'
+    label: Front Drive Bay 5 (2.5" NVMe)
+  - name: Drive-6
+    position: '6'
+    label: Front Drive Bay 6 (2.5" NVMe)
+  - name: Drive-7
+    position: '7'
+    label: Front Drive Bay 7 (2.5" NVMe)

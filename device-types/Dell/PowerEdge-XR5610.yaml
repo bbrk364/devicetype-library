@@ -1,0 +1,109 @@
+---
+manufacturer: Dell
+model: PowerEdge XR5610
+part_number: PowerEdge XR5610
+slug: dell-poweredge-xr5610
+subdevice_role: parent
+airflow: front-to-rear
+description: 'PowerEdge XR5610, Dell 1U Rugged Edge Rack Server (1x 4th/5th Gen Intel Xeon, 8x DDR5, up to 4x 2.5" SAS/SATA/NVMe, 2x PCIe Gen5, 4x 25GbE SFP28)'
+front_image: false
+rear_image: false
+u_height: 1
+is_full_depth: false
+weight: 25.06
+weight_unit: lb
+custom_fields:
+  dimensions: '1U Rugged (42.8 mm / 1.68 in H x 482.6 mm / 19 in w/ ears [434 mm / 17 in chassis]; Rear Accessed: 487.7 mm w/ bezel / 463 mm w/o bezel [11.27 kg / 24.84 lb]; Front Accessed: 566.05 mm w/ bezel / 472.7 mm w/o bezel [11.37 kg / 25.06 lb])'
+  airflow_direction: 'front-to-rear'
+  cooling_method: 'Air Cooling (6 standard cold-swap fans; optional front bezel or security bezel with dust filter)'
+  cpu: '1x 4th Gen Intel Xeon Scalable (including Xeon Edge-Enhanced) or 5th Gen Intel Xeon Scalable processor (up to 32 cores)'
+  pcie: 'Up to 2x PCIe Gen5 x16 expansion slots (Slot 1 & Slot 2 on Riser 3; up to 2x 75W SW GPUs) + 1x OCP NIC 3.0 (1GbE/10GbE/25GbE) + 4x 25GbE SFP28 LOM + 1x 1GbE iDRAC9'
+  ram: '8x DDR5 ECC RDIMM slots (up to 1 TB max / 8x 128GB; up to 4800 MT/s on 4th Gen Xeon or up to 5600 MT/s on 5th Gen Xeon)'
+  storage: 'Up to 4x 2.5" SAS/SATA/NVMe front drive bays (up to 30.72 TB max) + PERC H965i/H755/H355/HBA355i/HBA355e/H965e/S160 + BOSS-N1 (2x M.2 NVMe HWRAID 1)'
+  power_supply: 'Redundant hot-swap 800W Platinum (AC/240 HVDC or -48 to -60 VDC), 1100W Titanium (AC/240 HVDC) or 1100W DC (-48 to -60 VDC), 1400W Platinum, or 1800W Titanium (200-240 VAC / 240 HVDC)'
+  global_power_consumption: 'Up to 1800W PSU options (800W up to 3,000 BTU/hr; 1100W up to 4,299 BTU/hr; 1400W/1800W up to 5,406 BTU/hr); scales with Xeon TDP, 8x DDR5 DIMMs, 4x 2.5" drives, 6 fans, and up to 2x 75W GPUs'
+  datasheet_hardware_reference: https://www.dell.com/support/manuals/en-us/poweredge-xr5610/pexr5610_ism_pub/nic-port-specifications?guid=guid-2a79fcde-5755-42a1-8aac-c2397e25cccd&lang=en-us
+comments: |
+  **Dell PowerEdge XR5610 Verified Hardware Specifications, Spec Sheet & Technical Guide Notes:**
+  
+  - **Datasheet / Hardware Reference:**
+    - [Dell PowerEdge XR5610 Installation and Service Manual](https://www.dell.com/support/manuals/en-us/poweredge-xr5610/pexr5610_ism_pub/nic-port-specifications?guid=guid-2a79fcde-5755-42a1-8aac-c2397e25cccd&lang=en-us)
+    - [Dell PowerEdge XR5610 Product Page](https://www.dell.com/en-us/shop/ipovw/poweredge-xr5610)
+  - **Dimensions & Weight:** **1U** rugged rack server; **42.8 mm (1.68 in)** height, **482.6 mm (19 in)** width across rack ears (**434 mm / 17 in** chassis width). Rear Accessed: `400 mm (15.74 in)` ear-to-rear wall, `463 mm (18.22 in)` without bezel, `487.7 mm (19.20 in)` with bezel, `11.27 kg (24.84 lb)`. Front Accessed: `400 mm (15.74 in)` ear-to-rear wall, `472.7 mm (18.61 in)` without bezel, `566.05 mm (22.28 in)` with bezel, `11.37 kg (25.06 lb)`.
+  - **Airflow & Cooling Method:** **`front-to-rear`** airflow with **Air Cooling** (**6 standard cold-swap fans**; optional front bezel or security bezel with dust filter; supports rugged operating temperatures up to `45°C` / `113°F` at altitudes `<= 900 m`).
+  - **CPU:** **One 4th Gen Intel Xeon Scalable** processor (including Xeon Edge-Enhanced) or **5th Gen Intel Xeon Scalable** processor with up to **32 cores**.
+  - **PCIe Slots & Networking:**
+    - Up to **2x PCIe Gen5 x16 expansion slots** (`Slot 1` and `Slot 2` on Riser 3; supports up to 2x single-width 75 W GPUs/accelerators).
+    - **1x OCP NIC 3.0** slot (1GbE / 10GbE / 25GbE), **4x 25GbE SFP28 LOM** embedded ports, and **1x 1GbE RJ45** dedicated iDRAC9 management port.
+  - **RAM:** **8x DDR5 DIMM slots** (single processor), registered ECC RDIMM only, up to **1 TB** max (`8 x 128 GB`); up to **4800 MT/s** (4th Gen Xeon) or up to **5600 MT/s** (5th Gen Xeon).
+  - **Storage & Controllers:** Front bays supporting up to **4x 2.5-inch SAS, SATA, or NVMe** SSDs (up to **30.72 TB** raw); internal **PERC H965i, H755, H355, HBA355i**, external **HBA355e, H965e**, software RAID **S160**, and **BOSS-N1** (`HWRAID 1`, `2 x M.2` NVMe) boot.
+  - **Power Supply & Global Power Consumption:** Redundant hot-swap **800 W Platinum** (AC/240 HVDC or `-48 to -60 VDC`), **1100 W Titanium** (AC/240 HVDC) or **1100 W DC** (`-48 to -60 VDC`), **1400 W Platinum**, or **1800 W Titanium** (`200–240 VAC` / `240 HVDC`) PSUs.
+console-ports:
+  - name: Front-iDRAC-Direct
+    type: usb-micro-ab
+    description: "Front 1x iDRAC Direct (Micro-AB USB 2.0) port"
+  - name: Front-USB-2.0
+    type: usb-a
+    description: "Front 1x USB 2.0 Type-A port"
+  - name: Rear-USB-3.0
+    type: usb-a
+    description: "Rear 1x USB 3.0 Type-A port"
+  - name: Rear-Serial
+    type: usb-micro-ab
+    description: "Rear 1x Serial (Micro-AB USB 2.0) console port"
+  - name: Rear-Mini-DP
+    type: other
+    description: "Rear 1x Mini-DisplayPort video console port"
+power-ports:
+  - name: PSU1
+    type: iec-60320-c14
+    maximum_draw: 1800
+    allocated_draw: 1800
+    description: "PSU Bay 1 (800W, 1100W, 1400W, or 1800W AC/HVDC/DC PSU)"
+  - name: PSU2
+    type: iec-60320-c14
+    maximum_draw: 1800
+    allocated_draw: 1800
+    description: "PSU Bay 2 (800W, 1100W, 1400W, or 1800W AC/HVDC/DC PSU)"
+interfaces:
+  - name: LOM1
+    type: 25gbase-x-sfp28
+    description: "Embedded 25GbE SFP28 LOM port 1"
+  - name: LOM2
+    type: 25gbase-x-sfp28
+    description: "Embedded 25GbE SFP28 LOM port 2"
+  - name: LOM3
+    type: 25gbase-x-sfp28
+    description: "Embedded 25GbE SFP28 LOM port 3"
+  - name: LOM4
+    type: 25gbase-x-sfp28
+    description: "Embedded 25GbE SFP28 LOM port 4"
+  - name: iDRAC
+    type: 1000base-t
+    mgmt_only: true
+    description: "Dedicated 1GbE RJ45 iDRAC9 out-of-band management port"
+module-bays:
+  - name: OCP-3.0
+    position: '1'
+    label: OCP NIC 3.0 Slot (1GbE/10GbE/25GbE)
+  - name: PCIe-Slot-1
+    position: '1'
+    label: PCIe Gen5 x16 Riser Slot 1 (up to 75W SW GPU)
+  - name: PCIe-Slot-2
+    position: '2'
+    label: PCIe Gen5 x16 Riser Slot 2 (up to 75W SW GPU)
+  - name: BOSS-N1
+    position: '1'
+    label: BOSS-N1 Boot Module (HWRAID 1, 2x M.2 NVMe)
+  - name: Drive-0
+    position: '0'
+    label: Front Drive Bay 0 (2.5" SAS/SATA/NVMe)
+  - name: Drive-1
+    position: '1'
+    label: Front Drive Bay 1 (2.5" SAS/SATA/NVMe)
+  - name: Drive-2
+    position: '2'
+    label: Front Drive Bay 2 (2.5" SAS/SATA/NVMe)
+  - name: Drive-3
+    position: '3'
+    label: Front Drive Bay 3 (2.5" SAS/SATA/NVMe)

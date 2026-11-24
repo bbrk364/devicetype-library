@@ -1,33 +1,114 @@
 ---
 manufacturer: Dell
 model: PowerEdge R360
+part_number: PowerEdge R360
 slug: dell-poweredge-r360
-u_height: 1
-is_full_depth: true
-comments: |
-  [Dell R360 Data Sheet](https://www.delltechnologies.com/asset/en-us/products/servers/technical-support/poweredge-r360-spec-sheet.pdf)
-weight: 9
-weight_unit: kg
+subdevice_role: parent
 airflow: front-to-rear
+description: 'PowerEdge R360, Dell 1U Rack Server (1x Intel Xeon 6300/E-2400 or Pentium, 4x DDR5 ECC UDIMM, up to 8x 2.5" or 4x 3.5" drives, up to 2x PCIe Gen4, 2x 1GbE)'
+front_image: false
+rear_image: false
+u_height: 1
+is_full_depth: false
+custom_fields:
+  dimensions: '1U (42.8 mm / 1.685 in H x 482.0 mm / 18.97 in W; chassis D 534.59-563.3 mm per technical guide; up to 598.9 mm w/ bezel / 585.3 mm w/o bezel per spec sheet)'
+  airflow_direction: 'front-to-rear'
+  cooling_method: 'Air Cooling (up to 3 STD fans + 1 HPR fan + air shroud)'
+  cpu: '1x Intel Xeon 6300 series, Xeon E-2400 series (up to 95W TDP), or Pentium (up to 2 cores, up to 46W TDP) on Socket V0 (LGA-1700)'
+  pcie: 'Up to 2x PCIe Gen4 expansion slots on riser (16 PCIe Gen5 + 4 PCIe Gen4 lanes integrated on CPU; up to 1x 60W SW card) + 2x 1GbE LOM (BCM5720) + 1GbE dedicated management port'
+  ram: '4x DDR5 ECC UDIMM slots (up to 128 GB max / 4x 32GB; operates up to 4400 MT/s)'
+  storage: 'Front: up to 8x 2.5" SAS/SATA, 4x 3.5" SAS/SATA, or 6x 2.5" SAS/SATA + 2x 2.5" NVMe direct + PERC H355/H755 + BOSS-N1 boot'
+  power_supply: 'Up to 2x hot-swap redundant 60mm PSUs: 600W Platinum (100-240 VAC / 240 VDC, 2250 BTU/hr) or 700W Titanium (200-240 VAC / 240 VDC high-line only, 2625 BTU/hr)'
+  global_power_consumption: 'Up to 2x 700W Titanium (high-line) or 600W Platinum PSUs; scales with Xeon 6300/E-2400/Pentium TDP (46W-95W), 4x DDR5 DIMMs, front drives, PCIe Gen4 cards, and STD/HPR fans'
+  datasheet_hardware_reference: https://szerverplaza.eu/pdf/R360-Technical%20Guide.pdf
+comments: |
+  **Dell PowerEdge R360 Verified Hardware Specifications, Spec Sheet & Technical Guide Notes:**
+
+  - **Datasheet / Hardware Reference:**
+    - [Dell PowerEdge R360 Technical Guide](https://szerverplaza.eu/pdf/R360-Technical%20Guide.pdf)
+    - [Dell PowerEdge R360 Installation and Service Manual](https://www.dell.com/support/manuals/en-us/poweredge-r360/r360_ism/technical-specifications?guid=guid-94e9da8c-ba80-4275-9c3b-2790a62dccfb&lang=en-us)
+  - **Dimensions & Form Factor:** **1U** rack server (`Socket V0 / LGA-1700`); **42.8 mm (1.685 in)** height × **482.0 mm (18.97 in)** width across rack ears; technical guide chassis depth `534.59 mm` to `563.3 mm` (spec sheet listings up to `598.9 mm` with bezel / `585.3 mm` without bezel depending on drive cage and bezel option).
+  - **Airflow & Cooling Method:** **`front-to-rear`** airflow with **Air Cooling** using **up to 3 Standard (STD) fans and 1 High-Performance (HPR) fan** (plus air shroud).
+  - **CPU:** **One Intel Xeon 6300 series** or **Intel Xeon E-2400 series** processor (up to 95 W TDP) or **one Intel Pentium** processor (up to 2 cores, up to 46 W TDP) on Socket V0 (LGA-1700), with 16 integrated PCIe Gen5 lanes and 4 PCIe Gen4 lanes.
+  - **PCIe Slots & Networking:**
+    - Up to **2x PCIe Gen4 expansion slots** on riser (supports up to **1x 60 W** single-wide card on supported configurations).
+    - **2x 1GbE LOM** embedded ports (Broadcom BCM5720), optional add-in NICs, and **1 Gb dedicated management network port** (iDRAC9).
+  - **RAM:** **4x DDR5 DIMM slots** (single processor), registered ECC DDR5 UDIMM only, up to **128 GB** max (`4 x 32 GB`), operating at speeds up to **4400 MT/s**.
+  - **Storage & Controllers:** Front bays supporting up to **8x 2.5-inch SAS/SATA**, up to **4x 3.5-inch SAS/SATA**, or mixed **6x 2.5-inch SAS/SATA + 2x 2.5-inch NVMe** direct-attach drives; internal **PERC H355, PERC H755** (PERC 11), software RAID **S150/S160**, and **BOSS-N1** internal boot.
+  - **Power Supply & Global Power Consumption:** Up to **2x hot-swap redundant 60 mm PSUs**: **600 W Platinum** (`100–240 VAC` or `240 VDC`, up to `2,250 BTU/hr`) or **700 W Titanium** (`200–240 VAC` or `240 VDC` high-line only, up to `2,625 BTU/hr`).
+  - **Ports:** Front `1 x iDRAC Direct (Micro-AB USB)`, `1 x USB 2.0`; Rear `1 x Dedicated Management Network Port (1GbE)`, `1 x USB 3.2 Gen1`, `1 x USB 2.0`, `1 x VGA`, `2 x 1GbE LOM`; Internal `1 x USB 3.2 Gen1`.
 console-ports:
-  - name: Serial
-    type: de-9
-module-bays:
-  - name: PSU 1
-    position: '1'
-  - name: PSU 2
-    position: '2'
-  - name: PCIe slot 1
-    position: PCIe-1
-    description: Half Length, LP 8x
-  - name: PCIe slot 2
-    position: PCIe-2
-    description: Half Length, LP 16x
+  - name: Front-iDRAC-Direct
+    type: usb-micro-ab
+    description: "Front 1x iDRAC Direct (Micro-AB USB) port"
+  - name: Front-USB-2.0
+    type: usb-a
+    description: "Front 1x USB 2.0 Type-A port"
+  - name: Rear-USB-3.2
+    type: usb-a
+    description: "Rear 1x USB 3.2 Gen1 Type-A port"
+  - name: Rear-USB-2.0
+    type: usb-a
+    description: "Rear 1x USB 2.0 Type-A port"
+  - name: Rear-VGA
+    type: other
+    description: "Rear 1x VGA video console port"
+  - name: Internal-USB-3.2
+    type: usb-a
+    description: "Internal 1x USB 3.2 Gen1 Type-A port"
+power-ports:
+  - name: PSU1
+    type: iec-60320-c14
+    maximum_draw: 700
+    allocated_draw: 700
+    description: "Hot-swap redundant PSU Bay 1 (600W Platinum AC/DC or 700W Titanium 200-240VAC / 240VDC)"
+  - name: PSU2
+    type: iec-60320-c14
+    maximum_draw: 700
+    allocated_draw: 700
+    description: "Hot-swap redundant PSU Bay 2 (600W Platinum AC/DC or 700W Titanium 200-240VAC / 240VDC)"
 interfaces:
-  - name: Gig-E 1
+  - name: LOM1
     type: 1000base-t
-  - name: Gig-E 2
+    description: "Rear embedded 1GbE LOM port 1 (BCM5720)"
+  - name: LOM2
     type: 1000base-t
+    description: "Rear embedded 1GbE LOM port 2 (BCM5720)"
   - name: iDRAC
     type: 1000base-t
     mgmt_only: true
+    description: "Rear 1GbE dedicated management network port (iDRAC9)"
+module-bays:
+  - name: PCIe-Slot-1
+    position: '1'
+    label: PCIe Gen4 Riser Slot 1
+  - name: PCIe-Slot-2
+    position: '2'
+    label: PCIe Gen4 Riser Slot 2
+  - name: BOSS-N1
+    position: '1'
+    label: BOSS-N1 Boot Module (M.2 NVMe)
+  - name: Drive-0
+    position: '0'
+    label: Front Drive Bay 0 (2.5" SAS/SATA/NVMe or 3.5")
+  - name: Drive-1
+    position: '1'
+    label: Front Drive Bay 1 (2.5" SAS/SATA/NVMe or 3.5")
+  - name: Drive-2
+    position: '2'
+    label: Front Drive Bay 2 (2.5" SAS/SATA/NVMe or 3.5")
+  - name: Drive-3
+    position: '3'
+    label: Front Drive Bay 3 (2.5" SAS/SATA/NVMe or 3.5")
+  - name: Drive-4
+    position: '4'
+    label: Front Drive Bay 4 (2.5" SAS/SATA or NVMe)
+  - name: Drive-5
+    position: '5'
+    label: Front Drive Bay 5 (2.5" SAS/SATA or NVMe)
+  - name: Drive-6
+    position: '6'
+    label: Front Drive Bay 6 (2.5" SAS/SATA or NVMe)
+  - name: Drive-7
+    position: '7'
+    label: Front Drive Bay 7 (2.5" SAS/SATA or NVMe)

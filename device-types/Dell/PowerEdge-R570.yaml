@@ -1,0 +1,142 @@
+---
+manufacturer: Dell
+model: PowerEdge R570
+part_number: PowerEdge R570
+slug: dell-poweredge-r570
+subdevice_role: parent
+airflow: front-to-rear
+description: 'PowerEdge R570, Dell 2U Air-Cooled Rack Server (1x Intel Xeon 6 up to 144c E-core / 86c P-core, 16x DDR5-6400 up to 4TB, up to 32 E3.S / 24 2.5" / 12 3.5" drives, up to 6x PCIe)'
+front_image: false
+rear_image: false
+u_height: 2
+is_full_depth: true
+custom_fields:
+  dimensions: '2U (86.8 mm / 3.42 in H x 482.0 mm / 18.98 in W; 802.38 mm / 31.59 in D w/ bezel; 801.49 mm / 31.55 in w/o bezel; Front I/O / cold-aisle 814.5 mm / 32.06 in w/o bezel)'
+  airflow_direction: 'front-to-rear'
+  cooling_method: 'Air Cooling (hot-swappable cooling fans, fan cage assembly, air shroud, and optional rear E3.S module cooling fan)'
+  cpu: '1x Intel Xeon 6 processor: E-core up to 144 cores (up to 330W max TDP, 88 PCIe Gen5 lanes) or P-core up to 86 cores w/ R1S option (up to 350W max TDP, up to 136 PCIe Gen5 lanes)'
+  pcie: 'Up to 6x PCIe slots (x16 connector; up to 4x Gen5 slots; up to 3x 400W DW or 4x 75W SW GPUs; Slots 2, 3, 4, 7, 9, 31, 36 + optional Slot 6/34 x4 Gen4 BOSS) + OCP 3.0 (Slots 4, 10, 34, 38) + 1GbE dedicated BMC'
+  ram: '16x DDR5 ECC RDIMM slots (8 channels/CPU, up to 6400 MT/s; up to 1 TB max on E-core or up to 4 TB max on P-core w/ R1S option)'
+  storage: 'Front: up to 12x 3.5" SATA, 24x 2.5" SATA (or 16x 2.5" SATA / 8x 2.5" NVMe/SATA/Universal), or up to 32x EDSFF E3.S Gen5 NVMe + Rear up to 4x E3.S + PERC H365i/H965i/H965e/HBA 465e + BOSS-N1 DC-MHS (2x M.2 NVMe)'
+  power_supply: 'Dual hot-swap redundant 60mm M-CRPS PSUs: 800W/1100W Platinum/Titanium (100-240 VAC / 240 HVDC), 1500W Titanium (AC/HVDC or 277 VAC/HVDC), 1400W -48 VDC, or 1800W Titanium'
+  global_power_consumption: 'Up to 2x 1800W Titanium PSUs; scales with Xeon 6 TDP (up to 330W E-core / 350W P-core), 16x DDR5 DIMMs, front/rear drives, up to 3x 400W DW or 4x 75W SW GPUs, OCP NICs, and cooling fans'
+  datasheet_hardware_reference: https://szerverplaza.eu/pdf/R570-Technical%20Guide.pdf
+comments: |
+  **Dell PowerEdge R570 Verified Hardware Specifications, Spec Sheet & Technical Guide Notes:**
+
+  - **Datasheet / Hardware Reference:**
+    - [Dell PowerEdge R570 Technical Guide](https://szerverplaza.eu/pdf/R570-Technical%20Guide.pdf)
+    - [Dell PowerEdge R570 Specification Sheet](https://www.itc.by/wp-content/uploads/2025/10/poweredge-r570-spec-sheet.pdf)
+    - [Dell PowerEdge R570 Installation and Service Manual](https://www.dell.com/support/manuals/en-us/poweredge-r570/r570_ism_pub/technical-specifications?guid=guid-8d762e7b-f6db-4c0d-9392-6e61e4f76d5d&lang=en-us)
+  - **Dimensions & Form Factor:** **2U** rack server (DC-MHS); **86.8 mm (3.42 in)** height × **482.0 mm (18.98 in)** width across rack ears; **802.38 mm (31.59 in)** depth with bezel / **801.49 mm (31.55 in)** without bezel (Front I/O / cold-aisle configuration `814.5 mm / 32.06 in` without bezel).
+  - **Airflow & Cooling Method:** **`front-to-rear`** airflow with **Air Cooling** using hot-swappable cooling fans, fan cage assembly, air shroud, and optional rear E3.S module cooling fan.
+  - **CPU:** **One Intel Xeon 6 processor**: E-core up to **144 cores** (up to 330 W max TDP, 88 PCIe Gen5 lanes) or P-core up to **86 cores** with R1S option (up to 350 W max TDP, up to 136 PCIe Gen5 lanes).
+  - **PCIe Slots, GPUs & Networking:**
+    - Up to **6x PCIe slots** with x16 connectors (up to **4x PCIe Gen5** slots on applicable risers; supports up to **3x 400 W DW GPUs** or **4x 75 W SW GPUs** per spec sheet; slots include `Slot 2`, `Slot 3`, `Slot 4`, `Slot 7`, `Slot 9`, `Slot 31`, `Slot 36`, plus optional `Slot 6` / `Slot 34` x4 Gen4 BOSS).
+    - **OCP NIC 3.0** bays (`Slot 4`, `Slot 10`, `Slot 34`, `Slot 38` — 2 slots on front for front I/O configuration or 1 slot on rear for rear I/O configuration) and **1 GbE dedicated BMC** management port.
+  - **RAM:** **16x DDR5 DIMM slots** (8 channels per CPU, registered ECC DDR5 RDIMM only), speeds up to **6400 MT/s**: up to **1 TB** max on E-core processors or up to **4 TB** max (`16 x 256 GB`) on P-core processors with R1S option.
+  - **Storage & Controllers:** Front bays supporting up to **12x 3.5" SATA** (HDD), up to **24x 2.5" SATA** (or **16x 2.5" SATA**, **8x 2.5" NVMe / SATA / Universal**), or up to **32x EDSFF E3.S Gen5 NVMe** (hot-aisle or cold-aisle), plus optional rear bays up to **4x EDSFF E3.S Gen5 NVMe**; internal **PERC H365i DC-MHS, H965i DC-MHS, H365i Adapter, H965i Adapter**, external **PERC H965e, HBA 465e**, and **BOSS-N1 DC-MHS** (`2 x M.2` NVMe) or USB boot.
+  - **Power Supply & Global Power Consumption:** Dual hot-swap redundant 60 mm M-CRPS PSUs (**800 W / 1100 W Platinum/Titanium**, **1500 W Titanium**, **1400 W -48 VDC**, and **1800 W Titanium**); global power draw scales with PSU rating, CPU TDP, 16x DDR5 DIMMs, front/rear drives, DW/SW GPUs, OCP NICs, and cooling fans.
+console-ports:
+  - name: Front-USB-2.0-C
+    type: usb-c
+    description: "Front 1x USB 2.0 Type-C (HOST/BMC Direct) console/management port"
+  - name: Front-USB-2.0-A
+    type: usb-a
+    description: "Front optional 1x USB 2.0 Type-A port (LCP KVM)"
+  - name: Front-Mini-DP
+    type: other
+    description: "Front optional 1x Mini-DisplayPort video console port (LCP KVM)"
+  - name: Rear-USB-3.1-1
+    type: usb-a
+    description: "Rear USB 3.1 Type-A port 1"
+  - name: Rear-USB-3.1-2
+    type: usb-a
+    description: "Rear USB 3.1 Type-A port 2"
+  - name: Rear-VGA
+    type: other
+    description: "Rear 1x VGA video console port"
+  - name: Internal-USB-3.1
+    type: usb-a
+    description: "Internal 1x USB 3.1 Type-A port"
+power-ports:
+  - name: PSU1
+    type: iec-60320-c20
+    maximum_draw: 1800
+    allocated_draw: 1800
+    description: "Hot-plug redundant PSU Bay 1 (800W-1800W AC/HVDC or 1400W -48VDC)"
+  - name: PSU2
+    type: iec-60320-c20
+    maximum_draw: 1800
+    allocated_draw: 1800
+    description: "Hot-plug redundant PSU Bay 2 (800W-1800W AC/HVDC or 1400W -48VDC)"
+interfaces:
+  - name: BMC-Rear
+    type: 1000base-t
+    mgmt_only: true
+    description: "Rear 1GbE dedicated BMC out-of-band management Ethernet port"
+  - name: BMC-Front
+    type: 1000base-t
+    mgmt_only: true
+    description: "Front 1GbE dedicated BMC out-of-band management port (front I/O config)"
+module-bays:
+  - name: OCP-3.0-4
+    position: '4'
+    label: OCP NIC 3.0 Slot 4
+  - name: OCP-3.0-10
+    position: '10'
+    label: OCP NIC 3.0 Slot 10
+  - name: OCP-3.0-34
+    position: '34'
+    label: OCP NIC 3.0 Slot 34 (or x4 Gen4 BOSS)
+  - name: OCP-3.0-38
+    position: '38'
+    label: OCP NIC 3.0 Slot 38
+  - name: PCIe-Slot-2
+    position: '2'
+    label: PCIe Gen5 x16 Slot 2 (FH/HL or FH/FL)
+  - name: PCIe-Slot-3
+    position: '3'
+    label: PCIe Gen5 x16 Slot 3 (FH/HL)
+  - name: PCIe-Slot-4
+    position: '4'
+    label: PCIe Gen5 x16 Slot 4 (FH/HL, FH/FL, or OCP 3.0)
+  - name: PCIe-Slot-7
+    position: '7'
+    label: PCIe Gen5 x16 Slot 7 (FH/HL or FH/FL)
+  - name: PCIe-Slot-9
+    position: '9'
+    label: PCIe Gen5 x16 Slot 9 (FH/HL)
+  - name: PCIe-Slot-31
+    position: '31'
+    label: PCIe x16 Slot 31 (FH/HL)
+  - name: PCIe-Slot-36
+    position: '36'
+    label: PCIe x16 Slot 36 (FH/HL)
+  - name: BOSS-N1
+    position: '1'
+    label: BOSS-N1 DC-MHS Boot Module (2x M.2 NVMe)
+  - name: Drive-0
+    position: '0'
+    label: Front Drive Bay 0 (E3.S / 2.5" / 3.5")
+  - name: Drive-1
+    position: '1'
+    label: Front Drive Bay 1 (E3.S / 2.5" / 3.5")
+  - name: Drive-2
+    position: '2'
+    label: Front Drive Bay 2 (E3.S / 2.5" / 3.5")
+  - name: Drive-3
+    position: '3'
+    label: Front Drive Bay 3 (E3.S / 2.5" / 3.5")
+  - name: Drive-4
+    position: '4'
+    label: Front Drive Bay 4 (E3.S / 2.5" / 3.5")
+  - name: Drive-5
+    position: '5'
+    label: Front Drive Bay 5 (E3.S / 2.5" / 3.5")
+  - name: Drive-6
+    position: '6'
+    label: Front Drive Bay 6 (E3.S / 2.5" / 3.5")
+  - name: Drive-7
+    position: '7'
+    label: Front Drive Bay 7 (E3.S / 2.5" / 3.5")

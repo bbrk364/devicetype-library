@@ -1,36 +1,105 @@
 ---
 manufacturer: Dell
 model: PowerEdge XR7620
+part_number: PowerEdge XR7620
 slug: dell-poweredge-xr7620
-u_height: 2
-is_full_depth: true
-weight: 15.78
-weight_unit: kg
+subdevice_role: parent
 airflow: front-to-rear
-comments: '[Technical Guide](https://www.delltechnologies.com/asset/en-us/products/servers/technical-support/poweredge-xr7620-techincal-guide.pdf)'
+description: 'PowerEdge XR7620, Dell 2U Short-Depth Rugged Edge Rack Server (Up to 2x 4th/5th Gen Intel Xeon, 16x DDR5, up to 8x E3.S or 4x 2.5" NVMe/SAS/SATA, 5x PCIe)'
+front_image: false
+rear_image: false
+u_height: 2
+is_full_depth: false
+weight: 46.64
+weight_unit: lb
+custom_fields:
+  dimensions: '2U Short-Depth (86.8 mm / 3.41 in H x 482.6 mm / 19 in W; Rear Accessed: 448.8 mm ear-to-rear, 471.8 mm w/o bezel, 496.3 mm w/ bezel; Front Accessed: 471.8 mm w/o bezel, 572 mm w/ bezel; max 21.16 kg / 46.64 lb)'
+  airflow_direction: 'front-to-rear (Rear Accessed / Normal; rear-to-front on Front Accessed / Reverse)'
+  cooling_method: 'Air Cooling (6 cold-swap fans + 1U/2U air shrouds; optional security bezel with dust filter; -5°C to 55°C / 23°F to 131°F rugged operating range)'
+  cpu: 'Up to 2x 4th Gen Intel Xeon Scalable (up to 32 cores/CPU) or 5th Gen Intel Xeon Scalable (up to 16 cores/CPU)'
+  pcie: 'Up to 5x PCIe slots across Risers 1-3 (4x x16 Gen4/5 + 1x x16 LP Gen4; supports up to 2x DW GPUs up to 300W-350W or up to 4x SW GPUs + LP card) + optional 1x OCP 3.0 + 2x 1GbE LOM'
+  ram: '16x DDR5 ECC RDIMM slots (up to 1 TB-2 TB max; up to 4800 MT/s on 4th Gen Xeon or up to 5200 MT/s on 5th Gen Xeon)'
+  storage: 'Front bays: up to 8x E3.S NVMe direct (up to 51.2 TB) or 4x 2.5" SAS/SATA/NVMe (up to 61.44 TB) + PERC H965i/H755/H355/HBA355i/S160 + BOSS-N1 (2x M.2 NVMe HWRAID 1) or internal USB'
+  power_supply: 'Redundant hot-swap 1800W Titanium (200-240 VAC / 240 HVDC), 1400W Platinum (100-240 VAC / 240 HVDC), 1100W Titanium (100-240 VAC / 240 HVDC), or 1100W DC (-48 to -60 VDC)'
+  global_power_consumption: 'Up to 1800W PSU options; actual global draw scales with dual Xeon TDP, 16x DDR5 DIMMs, front NVMe/SAS/SATA drives, 6 cold-swap fans, and GPU/riser load'
+  datasheet_hardware_reference: https://www.dell.com/en-us/shop/ipovw/poweredge-xr7620
+comments: |
+  **Dell PowerEdge XR7620 Verified Hardware Specifications, Spec Sheet & Technical Guide Notes:**
+
+  - **Datasheet / Hardware Reference:**
+    - [Dell PowerEdge XR7620 Product Page](https://www.dell.com/en-us/shop/ipovw/poweredge-xr7620)
+    - [Dell PowerEdge XR7620 Spec Sheet](https://cdn.accentuate.io/8890231816504/8155358527573/dell-poweredge-xr7620-spec-sheet-v1701888280603.pdf)
+    - [Dell PowerEdge XR7620 Installation and Service Manual](https://www.dell.com/support/manuals/en-us/oth-xr7620/xr7620_ism/system-overview?guid=guid-8c2556e7-c0e9-4104-af60-7b6846437a66&lang=en-us)
+  - **Dimensions & Weight:** **2U** short-depth rack server; **86.8 mm (3.41 in)** height × **482.6 mm (19 in)** width; max weight **21.16 kg (46.64 lb)**. Rear Accessed: `448.8 mm (17.6 in)` ear to rear wall, `471.8 mm (18.57 in)` without bezel, `496.3 mm (19.53 in)` with bezel. Front Accessed: `471.8 mm (18.57 in)` without bezel, `572.0 mm (22.51 in)` with bezel.
+  - **Airflow & Cooling Method:** **`front-to-rear`** airflow on Rear Accessed builds (`rear-to-front` reverse airflow on Front Accessed builds) with **Air Cooling** (**6 cold-swap fans**, 1U/2U air shrouds, optional security bezel with dust filter; MIL-810H and NEBS Level 3 tested for `-5°C` to `55°C` / `23°F` to `131°F` edge operation).
+  - **CPU:** Up to **two 4th Gen Intel Xeon Scalable** processors (up to 32 cores per CPU) or **two 5th Gen Intel Xeon Scalable** processors (up to 16 cores per CPU).
+  - **PCIe Slots & Networking:** Up to **5 PCIe expansion slots** across Risers 1, 2, and 3 (`4 x16 Gen4/5` + `1 x16 LP Gen4`; supports up to `2 x` double-width GPUs or `4 x` single-width GPUs + LP slot depending on riser layout), plus optional **1x OCP 3.0**, **2x 1GbE LOM**, and dedicated **iDRAC** port.
+  - **RAM:** **16x DDR5 DIMM slots**, registered ECC RDIMM only, up to **1 TB–2 TB** max (up to **4800 MT/s** on 4th Gen Xeon / up to **5200 MT/s** on 5th Gen Xeon).
+  - **Storage & Controllers:** Front bays supporting up to **8x E3.S NVMe** direct drives (up to `51.2 TB`) or up to **4x 2.5-inch SAS/SATA/NVMe** SSDs (up to `61.44 TB`); internal **PERC H965i, H755, H355, HBA355i**, software RAID **S160**, and **BOSS-N1** (`HWRAID 1`, `2 x M.2` NVMe cold-swap) or internal USB boot.
+  - **Power Supply & Global Power Consumption:** Redundant hot-swap **1800 W Titanium** (`200–240 VAC` or `240 HVDC`), **1400 W Platinum** (`100–240 VAC` or `240 HVDC`), **1100 W Titanium** (`100–240 VAC` or `240 HVDC`), or **1100 W DC** (`-48 to -60 VDC`) PSUs.
 console-ports:
-  - name: Rear Serial
-    type: de-9
+  - name: Front-iDRAC-Direct
+    type: usb-micro-ab
+    description: "Front 1x iDRAC Direct (Micro-AB USB 2.0) port"
+  - name: Front-USB-2.0
+    type: usb-a
+    description: "Front 1x USB 2.0 port"
+  - name: Rear-USB-2.0
+    type: usb-a
+    description: "Rear 1x USB 2.0 port"
+  - name: Rear-USB-3.0
+    type: usb-a
+    description: "Rear 1x USB 3.0 port"
+  - name: Rear-VGA
+    type: other
+    description: "Rear 1x VGA video console port"
+power-ports:
+  - name: PSU1
+    type: iec-60320-c14
+    maximum_draw: 1800
+    allocated_draw: 1800
+    description: "PSU Bay 1 (1100W/1400W/1800W AC/HVDC or -48 to -60 VDC PSU)"
+  - name: PSU2
+    type: iec-60320-c14
+    maximum_draw: 1800
+    allocated_draw: 1800
+    description: "PSU Bay 2 (1100W/1400W/1800W AC/HVDC or -48 to -60 VDC PSU)"
 interfaces:
-  - name: Gig-E 1
+  - name: LOM1
     type: 1000base-t
-  - name: Gig-E 2
+    description: "Embedded 1GbE LOM port 1"
+  - name: LOM2
     type: 1000base-t
+    description: "Embedded 1GbE LOM port 2"
   - name: iDRAC
     type: 1000base-t
     mgmt_only: true
+    description: "Dedicated iDRAC management port"
 module-bays:
-  - name: OCP 1
-    position: OCP-1
-  - name: OCP 2
-    position: OCP-2
-  - name: OCP 3
-    position: OCP-3
-  - name: OCP 4
-    position: OCP-4
-  - name: PSU-1
-    label: '1'
-    position: PSU-1
-  - name: PSU-2
-    label: '2'
-    position: PSU-2
+  - name: OCP-3.0
+    position: '1'
+    label: OCP NIC 3.0 Slot (Optional)
+  - name: Riser-1
+    position: '1'
+    label: Expansion Card Riser 1 (PCIe Gen4/5)
+  - name: Riser-2
+    position: '2'
+    label: Expansion Card Riser 2 (PCIe Gen4/5)
+  - name: Riser-3
+    position: '3'
+    label: Expansion Card Riser 3 (PCIe Gen4/5)
+  - name: BOSS-N1
+    position: '1'
+    label: BOSS-N1 Boot Module (HWRAID 1, 2x M.2 NVMe)
+  - name: Drive-0
+    position: '0'
+    label: Front Drive Bay 0 (E3.S NVMe or 2.5" SAS/SATA/NVMe)
+  - name: Drive-1
+    position: '1'
+    label: Front Drive Bay 1 (E3.S NVMe or 2.5" SAS/SATA/NVMe)
+  - name: Drive-2
+    position: '2'
+    label: Front Drive Bay 2 (E3.S NVMe or 2.5" SAS/SATA/NVMe)
+  - name: Drive-3
+    position: '3'
+    label: Front Drive Bay 3 (E3.S NVMe or 2.5" SAS/SATA/NVMe)

@@ -1,0 +1,123 @@
+---
+manufacturer: Dell
+model: PowerEdge R9815
+part_number: PowerEdge R9815
+slug: dell-poweredge-r9815
+subdevice_role: parent
+airflow: front-to-rear
+description: 'PowerEdge R9815, Dell 2U Single-Socket Rack Server (1x 6th Gen AMD EPYC 9006 up to 256c, 16x DDR5 RDIMM/MRDIMM, up to 16/24x E3.S Gen6 NVMe, PCIe Gen6)'
+front_image: false
+rear_image: false
+u_height: 2
+is_full_depth: true
+weight: 61.9
+weight_unit: lb
+custom_fields:
+  dimensions: '2U (86.80 mm / 3.42 in H x 434.00 mm / 17.09 in W x 841.80 mm / 33.14 in D w/ bezel; 840.02 mm / 33.07 in w/o bezel; 28.08 kg / 61.90 lb)'
+  airflow_direction: 'front-to-rear'
+  cooling_method: 'Air Cooling standard (up to 4 hot-swappable fans) or Optional Direct Liquid Cooling (DLC)'
+  cpu: '1x 6th Gen AMD EPYC 9006 (SP7) processor (up to 256 cores; AMD chipset)'
+  pcie: 'Up to 4x PCIe Gen6 (x16 connectors) or 3x PCIe Gen6 (x16) + 2x PCIe Gen6 (x8); supports up to 2x 450W DW FHFL, 2x SW FHFL, or 4x SW FHHL + 1x Gen4x4 OCP 3.0 + 1GbE dedicated BMC'
+  ram: '16x DDR5 DIMM slots (1 DPC): RDIMM up to 4 TB max (up to 8000 MT/s) or MRDIMM up to 2 TB max (up to 12800 MT/s)'
+  storage: 'Front bays: up to 16x EDSFF E3.S Gen6 NVMe (up to 983.04 TB) or up to 24x EDSFF E3.S Gen6 NVMe + PERC H975i/H965i + BOSS-N1/N2 internal boot (HWRAID 1, 2x M.2 NVMe)'
+  power_supply: 'Hot-swap redundant PSUs: 800W/1100W Platinum/Titanium (100-240 VAC/240 HVDC), 1500W/3200W Titanium (100-240 VAC/240 HVDC or 277 VAC/336 HVDC), 1800W/2400W Titanium, or 1400W DC (-48V)'
+  global_power_consumption: 'Up to 3200W PSU options; actual global draw scales with 6th Gen EPYC TDP, 16x DDR5 RDIMM/MRDIMM modules, 16-24x E3.S Gen6 NVMe drives, cooling fans/DLC, and up to 2x 450W DW or 4x SW accelerators'
+  datasheet_hardware_reference: https://www.dell.com/en-us/shop/ipovw/poweredge-r9815
+comments: |
+  **Dell PowerEdge R9815 Verified Hardware Specifications, Spec Sheet & Technical Guide Notes:**
+
+  - **Datasheet / Hardware Reference:**
+    - [Dell PowerEdge R9815 Product Page & Tech Specs](https://www.dell.com/en-us/shop/ipovw/poweredge-r9815)
+    - [Dell PowerEdge R9815 Support & Manuals](https://www.dell.com/support/product-details/en-us/product/poweredge-r9815/resources/manuals)
+    - [Dell PowerEdge R9815 Architecture & Performance Overview](https://www.dell.com/en-us/infohub/articles/more-than-double-the-throughput-in-the-same-2u-what-the-dell-poweredge-r9815-means-for-single-socket-server-customers)
+  - **Dimensions & Weight:** **2U** rack server; **86.80 mm (3.42 in)** height × **434.00 mm (17.09 in)** width × **841.80 mm (33.14 in)** depth with bezel (**840.02 mm / 33.07 in** without bezel); reference weight **28.08 kg (61.90 lb)**.
+  - **Airflow & Cooling Method:** **`front-to-rear`** airflow with **Air Cooling** standard (**up to 4 hot-swappable fans**) or optional **Direct Liquid Cooling (DLC)**.
+  - **CPU:** **One 6th Gen AMD EPYC 9006 (SP7)** processor with up to **256 cores** (e.g., EPYC 9996).
+  - **PCIe Slots, Accelerators & Networking:**
+    - Up to **4x PCIe Gen6 (x16 connectors)** or **3x PCIe Gen6 (x16 connectors) + 2x PCIe Gen6 (x8 connectors)**; supports up to **2 x 450 W DW FHFL**, **2 x SW FHFL**, or **4 x SW FHHL** accelerators.
+    - **1x Gen4x4 OCP 3.0** slot and **1 Gb dedicated BMC Ethernet** management port (front and rear management I/O).
+  - **RAM:** **16x DDR5 DIMM slots** (1 DPC): **RDIMM** up to **4 TB** max at up to **8000 MT/s** or **MRDIMM** up to **2 TB** max at up to **12800 MT/s**.
+  - **Storage & Controllers:** Front bays supporting up to **16x EDSFF E3.S Gen6 NVMe** (up to `983.04 TB`) or up to **24x EDSFF E3.S Gen6 NVMe**; internal **PERC H975i** or **PERC H965i**; internal boot **BOSS-N1/N2** (`HWRAID 1`, `2 x M.2` NVMe SSDs).
+  - **Power Supply & Global Power Consumption:** Redundant hot-swap **800W/1100W Platinum/Titanium**, **1500W/1800W/2400W/3200W Titanium** (AC/HVDC/277V/336V options), or **1400W DC (-48V)** PSUs; global draw scales with CPU, memory, E3.S NVMe drives, cooling, and PCIe accelerator load.
+console-ports:
+  - name: Front-USB-2.0-C
+    type: usb-c
+    description: "Front 1x USB 2.0 Type-C console/management port"
+  - name: Front-USB-2.0-A
+    type: usb-a
+    description: "Front optional 1x USB 2.0 Type-A port"
+  - name: Front-Mini-DP
+    type: other
+    description: "Front 1x Mini-DisplayPort video console port"
+  - name: Rear-USB-3.1-1
+    type: usb-a
+    description: "Rear USB 3.1 Type-A port 1"
+  - name: Rear-USB-3.1-2
+    type: usb-a
+    description: "Rear USB 3.1 Type-A port 2"
+  - name: Rear-VGA
+    type: other
+    description: "Rear 1x VGA video console port"
+power-ports:
+  - name: PSU1
+    type: iec-60320-c20
+    maximum_draw: 3200
+    allocated_draw: 3200
+    description: "PSU Bay 1 (800W-3200W AC/HVDC or 1400W -48VDC hot-swap redundant)"
+  - name: PSU2
+    type: iec-60320-c20
+    maximum_draw: 3200
+    allocated_draw: 3200
+    description: "PSU Bay 2 (800W-3200W AC/HVDC or 1400W -48VDC hot-swap redundant)"
+interfaces:
+  - name: BMC-Front
+    type: 1000base-t
+    mgmt_only: true
+    description: "Front 1GbE dedicated BMC management port"
+  - name: BMC-Rear
+    type: 1000base-t
+    mgmt_only: true
+    description: "Rear 1GbE dedicated BMC management port"
+module-bays:
+  - name: OCP-3.0
+    position: '1'
+    label: OCP NIC 3.0 Slot (Gen4x4)
+  - name: PCIe-Slot-1
+    position: '1'
+    label: PCIe Gen6 x16 Slot 1
+  - name: PCIe-Slot-2
+    position: '2'
+    label: PCIe Gen6 x16 Slot 2
+  - name: PCIe-Slot-3
+    position: '3'
+    label: PCIe Gen6 x16 Slot 3
+  - name: PCIe-Slot-4
+    position: '4'
+    label: PCIe Gen6 x16 Slot 4 (or Gen6 x8 per riser)
+  - name: BOSS-Boot
+    position: '1'
+    label: BOSS-N1/N2 Boot Module (HWRAID 1, 2x M.2 NVMe)
+  - name: Drive-E3S-0
+    position: '0'
+    label: Front EDSFF E3.S Gen6 NVMe Bay 0
+  - name: Drive-E3S-1
+    position: '1'
+    label: Front EDSFF E3.S Gen6 NVMe Bay 1
+  - name: Drive-E3S-2
+    position: '2'
+    label: Front EDSFF E3.S Gen6 NVMe Bay 2
+  - name: Drive-E3S-3
+    position: '3'
+    label: Front EDSFF E3.S Gen6 NVMe Bay 3
+  - name: Drive-E3S-4
+    position: '4'
+    label: Front EDSFF E3.S Gen6 NVMe Bay 4
+  - name: Drive-E3S-5
+    position: '5'
+    label: Front EDSFF E3.S Gen6 NVMe Bay 5
+  - name: Drive-E3S-6
+    position: '6'
+    label: Front EDSFF E3.S Gen6 NVMe Bay 6
+  - name: Drive-E3S-7
+    position: '7'
+    label: Front EDSFF E3.S Gen6 NVMe Bay 7

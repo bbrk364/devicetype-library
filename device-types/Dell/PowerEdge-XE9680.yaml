@@ -1,0 +1,159 @@
+---
+manufacturer: Dell
+model: PowerEdge XE9680
+part_number: PowerEdge XE9680
+slug: dell-poweredge-xe9680
+subdevice_role: parent
+airflow: front-to-rear
+description: 'PowerEdge XE9680, Dell 6U Air-Cooled AI Rack Server (2x 4th/5th Gen Intel Xeon, 8x SXM/OAM GPUs, 32x DDR5, up to 16x E3.S or 8x 2.5" NVMe, up to 10x PCIe Gen5 x16)'
+front_image: false
+rear_image: false
+u_height: 6
+is_full_depth: true
+weight: 251.44
+weight_unit: lb
+custom_fields:
+  dimensions: '6U (263.2 mm / 10.36 in H x 482.0 mm / 18.97 in W [447.0 mm top / 434.0 mm bottom] x 1008.77 mm / 39.71 in D w/ bezel [995.0 mm w/o bezel; 973.0 mm ear to fan handle]; up to 114.05 kg / 251.44 lb)'
+  airflow_direction: 'front-to-rear (N+1 hot-swap fan redundancy; ASHRAE A2 10-35°C)'
+  cooling_method: 'Air Cooling (6x HPR Gold mid-tray fans + 10x HPR Gold rear GPU fans [12x with Gaudi 3])'
+  cpu: 'Up to 2x 4th Gen Intel Xeon Scalable (up to 56 cores/CPU, 4800 MT/s, 16 GT/s UPI) or 5th Gen Intel Xeon Scalable (up to 64 cores/CPU, 5600 MT/s, 20 GT/s UPI); 225W-350W TDP, 80 PCIe 5.0 lanes/CPU'
+  pcie: 'Up to 10x PCIe Gen5 x16 FH/HL slots (8x slots 32-39 on RS1-RS4 + 2x slots 31 & 40 on PBB for >75W DPUs/SmartNICs; 8 slots on Gaudi 3 w/ slots 33 & 38 blocked) + 1x OCP 3.0 + 2x 1GbE LOM'
+  ram: '32x DDR5 ECC RDIMM slots (16/CPU, 8 channels/CPU; up to 4 TB max / 32x 128GB; up to 5600 MT/s [5th Gen] or 4800 MT/s [4th Gen] at 1 DPC, 4400 MT/s at 2 DPC)'
+  storage: 'Up to 8x 2.5" NVMe/SAS/SATA or 16x EDSFF E3.S NVMe front bays (up to 122.88 TB raw; 8x 2.5" NVMe on Gaudi 3) + PERC H965i + BOSS-N1 (HWRAID 1, 2x M.2 NVMe)'
+  power_supply: 'Up to 6x 86mm hot-plug Titanium PSUs (5+1 or 3+3 redundancy): 2800W (200-240 VAC / 240 HVDC or 54 VDC) or 3200W (277 VAC / 336 HVDC; 3000W at 209.1-240 VAC on Gaudi 3)'
+  global_power_consumption: 'Up to 6x 2800W/3200W PSUs (~10,500-11,000 BTU/hr per PSU); scales with 8x HGX H100/H200 (700W each), MI300X (750W each), or Gaudi 3 (900W each), dual Xeon CPUs, 32x DDR5 DIMMs, NVMe drives, and 16-18 HPR Gold fans'
+  datasheet_hardware_reference: https://www.dell.com/support/manuals/en-gb/poweredge-xe9680/xe9680_ism_pub/expansion-card-riser-specifications?guid=guid-6e15bb5e-cf28-417a-98bc-0e682ec54e20&lang=en-us
+comments: |
+  **Dell PowerEdge XE9680 Verified Hardware Specifications, Spec Sheet & Technical Guide Notes:**
+
+  - **Datasheet / Hardware Reference:**
+    - [Dell PowerEdge XE9680 Installation and Service Manual — Expansion Card Riser Specifications](https://www.dell.com/support/manuals/en-gb/poweredge-xe9680/xe9680_ism_pub/expansion-card-riser-specifications?guid=guid-6e15bb5e-cf28-417a-98bc-0e682ec54e20&lang=en-us)
+    - [Dell PowerEdge XE9680 Installation and Service Manual — PSU Specifications](https://www.dell.com/support/manuals/en-jm/poweredge-xe9680/xe9680_ism_pub/psu-specifications?guid=guid-276c1120-86cd-46f1-94ac-30187636b996&lang=en-us)
+  - **Dimensions & Weight:** **6U** rack server; **263.2 mm (10.36 in)** height × **482.0 mm (18.97 in)** width across ears (**447.0 mm** top layer / **434.0 mm** bottom layer) × **1008.77 mm (39.71 in)** depth with bezel (**995.0 mm** without bezel; **973.0 mm** ear to fan handle); weight **105.0 kg to 114.05 kg (up to 251.44 lb)**.
+  - **Airflow & Cooling Method:** **`front-to-rear`** airflow with **Air Cooling** (`N+1` hot-swap fan redundancy): **6x HPR Gold mid-tray fans** + **10x HPR Gold rear GPU fans** (12x rear fans with Intel Gaudi 3); ASHRAE A2 (`10°C–35°C`).
+  - **CPU & Accelerators:** Up to **two 4th Gen Intel Xeon Scalable** (up to 56 cores/CPU, 4800 MT/s, 16 GT/s UPI) or **5th Gen Intel Xeon Scalable** (up to 64 cores/CPU, 5600 MT/s, 20 GT/s UPI) processors paired with 8-way SXM5/OAM accelerators (NVIDIA HGX H100/H200, AMD Instinct MI300X, or Intel Gaudi 3).
+  - **PCIe Slots & Networking:**
+    - Up to **10x PCIe Gen5 x16 FH/HL** front-facing slots: **8x slots (`32–39`)** across risers `RS1–RS4` (`32–35` on Processor 2; `36–39` on Processor 1) + **2x slots (`31, 40`)** on the PCIe Base Board for high-power DPUs/SmartNICs (>75 W). On Gaudi 3 builds, 8 PCIe slots are supported (`33` and `38` blocked for airflow).
+    - **1x OCP NIC 3.0** slot, **2x 1GbE LOM** embedded ports, and dedicated **iDRAC9** port.
+  - **RAM:** **32x DDR5 RDIMM slots** (16 per socket across 8 channels), ECC registered RDIMM only, up to **4 TB** max (`32 x 128 GB`); up to **5600 MT/s** (5th Gen Xeon) or **4800 MT/s** (4th Gen Xeon) at 1 DPC (**4400 MT/s** at 2 DPC).
+  - **Storage & Boot:** Front bays supporting up to **8x 2.5" NVMe/SAS/SATA** SSDs or up to **16x EDSFF E3.S NVMe** SSDs (up to **122.88 TB** raw; Gaudi 3 supports 8x 2.5" NVMe without PERC) + **PERC H965i** RAID + **BOSS-N1** (`HWRAID 1`, `2 x M.2` NVMe).
+  - **Power Supply & Global Power Consumption:** Up to **6x 86 mm hot-plug Titanium PSUs** (`5+1` or `3+3` FTR redundancy): **2800 W** (`200–240 VAC` / `240 HVDC` or `54 VDC` C22/C21) or **3200 W** (`277 VAC` / `336 HVDC`; `3000 W` at `209.1–240 VAC` on Gaudi 3 multi-rated PSUs).
+console-ports:
+  - name: Front-iDRAC-Direct
+    type: usb-micro-ab
+    description: "Front dedicated iDRAC Direct Micro-AB USB port"
+  - name: Front-USB-2.0
+    type: usb-a
+    description: "Front USB 2.0 Type-A port"
+  - name: Rear-VGA
+    type: other
+    description: "Rear VGA video console port"
+  - name: Rear-USB-2.0
+    type: usb-a
+    description: "Rear USB 2.0 Type-A port"
+  - name: Rear-USB-3.0
+    type: usb-a
+    description: "Rear USB 3.0 Type-A port"
+power-ports:
+  - name: PSU1
+    type: iec-60320-c20
+    maximum_draw: 3200
+    allocated_draw: 3200
+    description: "PSU Bay 1 (2800W/3200W Titanium AC/HVDC or 54VDC)"
+  - name: PSU2
+    type: iec-60320-c20
+    maximum_draw: 3200
+    allocated_draw: 3200
+    description: "PSU Bay 2 (2800W/3200W Titanium AC/HVDC or 54VDC)"
+  - name: PSU3
+    type: iec-60320-c20
+    maximum_draw: 3200
+    allocated_draw: 3200
+    description: "PSU Bay 3 (2800W/3200W Titanium AC/HVDC or 54VDC)"
+  - name: PSU4
+    type: iec-60320-c20
+    maximum_draw: 3200
+    allocated_draw: 3200
+    description: "PSU Bay 4 (2800W/3200W Titanium AC/HVDC or 54VDC)"
+  - name: PSU5
+    type: iec-60320-c20
+    maximum_draw: 3200
+    allocated_draw: 3200
+    description: "PSU Bay 5 (2800W/3200W Titanium AC/HVDC or 54VDC)"
+  - name: PSU6
+    type: iec-60320-c20
+    maximum_draw: 3200
+    allocated_draw: 3200
+    description: "PSU Bay 6 (2800W/3200W Titanium AC/HVDC or 54VDC)"
+interfaces:
+  - name: LOM1
+    type: 1000base-t
+    description: "Embedded 1GbE LOM port 1"
+  - name: LOM2
+    type: 1000base-t
+    description: "Embedded 1GbE LOM port 2"
+  - name: iDRAC
+    type: 1000base-t
+    mgmt_only: true
+    description: "Dedicated rear iDRAC9 out-of-band management port"
+module-bays:
+  - name: OCP-3.0
+    position: '1'
+    label: OCP NIC 3.0 Slot
+  - name: PCIe-Slot-31
+    position: '31'
+    label: PCIe Gen5 x16 FH/HL Slot 31 (PBB - >75W DPU/SmartNIC)
+  - name: PCIe-Slot-32
+    position: '32'
+    label: PCIe Gen5 x16 FH/HL Slot 32 (Riser 4 / CPU2)
+  - name: PCIe-Slot-33
+    position: '33'
+    label: PCIe Gen5 x16 FH/HL Slot 33 (Riser 4 / CPU2)
+  - name: PCIe-Slot-34
+    position: '34'
+    label: PCIe Gen5 x16 FH/HL Slot 34 (Riser 3 / CPU2)
+  - name: PCIe-Slot-35
+    position: '35'
+    label: PCIe Gen5 x16 FH/HL Slot 35 (Riser 3 / CPU2)
+  - name: PCIe-Slot-36
+    position: '36'
+    label: PCIe Gen5 x16 FH/HL Slot 36 (Riser 2 / CPU1)
+  - name: PCIe-Slot-37
+    position: '37'
+    label: PCIe Gen5 x16 FH/HL Slot 37 (Riser 2 / CPU1)
+  - name: PCIe-Slot-38
+    position: '38'
+    label: PCIe Gen5 x16 FH/HL Slot 38 (Riser 1 / CPU1)
+  - name: PCIe-Slot-39
+    position: '39'
+    label: PCIe Gen5 x16 FH/HL Slot 39 (Riser 1 / CPU1)
+  - name: PCIe-Slot-40
+    position: '40'
+    label: PCIe Gen5 x16 FH/HL Slot 40 (PBB - >75W DPU/SmartNIC)
+  - name: BOSS-N1
+    position: '1'
+    label: BOSS-N1 Boot Module (HWRAID 1, 2x M.2 NVMe)
+  - name: Drive-0
+    position: '0'
+    label: Front Drive Bay 0 (2.5" NVMe/SAS/SATA or E3.S)
+  - name: Drive-1
+    position: '1'
+    label: Front Drive Bay 1 (2.5" NVMe/SAS/SATA or E3.S)
+  - name: Drive-2
+    position: '2'
+    label: Front Drive Bay 2 (2.5" NVMe/SAS/SATA or E3.S)
+  - name: Drive-3
+    position: '3'
+    label: Front Drive Bay 3 (2.5" NVMe/SAS/SATA or E3.S)
+  - name: Drive-4
+    position: '4'
+    label: Front Drive Bay 4 (2.5" NVMe/SAS/SATA or E3.S)
+  - name: Drive-5
+    position: '5'
+    label: Front Drive Bay 5 (2.5" NVMe/SAS/SATA or E3.S)
+  - name: Drive-6
+    position: '6'
+    label: Front Drive Bay 6 (2.5" NVMe/SAS/SATA or E3.S)
+  - name: Drive-7
+    position: '7'
+    label: Front Drive Bay 7 (2.5" NVMe/SAS/SATA or E3.S)
