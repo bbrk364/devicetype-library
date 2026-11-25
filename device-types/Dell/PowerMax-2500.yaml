@@ -1,0 +1,94 @@
+---
+manufacturer: Dell
+model: PowerMax 2500
+part_number: PowerMax 2500
+slug: dell-powermax-2500
+subdevice_role: parent
+airflow: front-to-rear
+description: 'PowerMax 2500, Dell 3U Dual-Node Pair NVMe Mission-Critical Storage Array (Intel Xeon @ 2.8 GHz, 64-72C/node pair, 896 GB-15.36 TB cache, up to 96 drives / 8.8 PBe, 8x I/O modules/node pair)'
+front_image: false
+rear_image: false
+u_height: 3
+is_full_depth: true
+custom_fields:
+  dimensions: '3U Node Pair module (2U 48x 2.5" NVMe DMEs; single-bay cabinet reference 199.2 cm / 78.4 in H x 114.8 cm / 45.2 in D in 19-in rack)'
+  airflow_direction: 'front-to-rear'
+  cooling_method: 'Air Cooling (redundant hot-pluggable cooling fans + adaptive high-ambient cooling; 10-35C ASHRAE Level 2)'
+  cpu: 'Dual active/active Intel Xeon CPUs per node pair (@ 2.8 GHz): 64 cores/node pair (128 cores / 2 node pairs) on Mem Configs 1-3; 72 cores/node pair (144 cores / 2 node pairs) on Mem Configs 4-5'
+  pcie: '8x PCIe I/O module slots per node pair + 100Gb/s InfiniBand dynamic fabric; up to 32x 16/32/64Gb FC or 32x 10/25/100Gb iSCSI/Ethernet/NVMe-TCP/SRDF per node pair (64/array) + 2x 1GbE mgmt'
+  ram: 'Cache memory: 896 GB to 15.36 TB system max (896 GB, 1.792 TB, 3.584 TB, or 7.680 TB per node pair)'
+  storage: '2-4x NVMe SED vault drives/node pair + up to 2x 2U 48-bay 2.5" NVMe DMEs (96 drives max/array; 3.84/7.68/15.36/30.72 TB TLC & 15.36/30.72 TB QLC; up to 8.8 PBe open @ 5:1 DRR)'
+  power_supply: 'Redundant hot-pluggable PSUs across Zone A & Zone B (200-240 VAC +-10%, 50-60 Hz, single-phase or 3-phase Delta/Wye; IEC320-C13 rack PDU feeds; 30A/32A breakers)'
+  global_power_consumption: 'Planning >35C max combined Zone A+B: 1,982 VA per Node Pair and 1,149 VA per DME (6,262 VA for 2 node pairs + 2 DMEs; scales with cache, I/O modules, drives & ambient temp)'
+  datasheet_hardware_reference: https://www.dell.com/en-us/shop/ipovw/powermax-2500
+comments: |
+  **Dell PowerMax 2500 Verified Hardware Specifications, Spec Sheet & Technical Guide Notes:**
+
+  - **Datasheet / Hardware Reference:**
+    - [Dell PowerMax 2500 Mission-Critical Storage](https://www.dell.com/en-us/shop/ipovw/powermax-2500)
+    - [Dell PowerMax 2500/8500 Spec Sheet](https://www.itc.by/wp-content/uploads/2025/10/powermax-2500-8500-spec-sheet.pdf)
+    - [Dell PowerMax 2500 Power Consumption and Outlet Requirements](https://www.dell.com/support/manuals/en-us/powermax/pmax2_plang/powermax-2500-power-consumption-and-outlet-requirements?guid=guid-a038e475-6c64-46fd-baf0-60e462d25845&lang=en-us)
+  - **Dimensions & Form Factor:** **3U** compute node-pair enclosure (`1` to `2` node pairs per array; `2U` `48x 2.5"` NVMe DME expansion shelves); single-bay rack cabinet reference **199.2 cm (78.4 in)** height × **114.8 cm (45.2 in)** depth (`19-inch` rack cabinet standard).
+  - **Airflow & Cooling Method:** **`front-to-rear`** airflow with **Air Cooling** using redundant, hot-pluggable cooling fans and active temperature-adaptive cooling algorithms across node pairs and DMEs (`10°C to 35°C` ASHRAE Level 2 operating window; higher fan speeds at `>35°C`).
+  - **CPU:** **Intel Xeon** processors (`2.8 GHz` base / turbo operation) in dual active/active nodes per node pair: **64 cores per node pair (128 cores / 2 node pairs)** on Memory Configs 1–3, and **72 cores per node pair (144 cores / 2 node pairs)** on Memory Configs 4–5.
+  - **PCIe Slots & Networking:** **8x I/O module slots per node pair** (PCIe-based I/O and direct-attached PCIe DME connectivity; **100 Gb/s InfiniBand** dynamic fabric). Supports per node pair up to **32x 16/32/64 Gb FC** ports (`64` per array) or **32x 10/25/100 Gb iSCSI/Ethernet/NVMe-TCP/SRDF** ports (`64` per array), plus **dual 1 GbE management** ports.
+  - **RAM & Cache:** **896 GB to 15.36 TB** system cache memory (`896 GB`, `1.792 TB`, `3.584 TB`, or `7.680 TB` per node pair).
+  - **Storage & Expansion:** **2 to 4 NVMe SED Flash vault drives** per node pair + up to **two 2U 48-bay 2.5-inch NVMe DMEs** (**96 drives max** per array; `10` drives minimum per system) supporting `3.84 TB`, `7.68 TB`, `15.36 TB`, and `30.72 TB` NVMe TLC SSDs and `15.36 TB` / `30.72 TB` NVMe QLC SSDs. Scales up to **8.8 PBe** (`8 PiBe`) open systems capacity at 5:1 DRR (`4.1 PBe` / `3.8 PiBe` mainframe at 3:1 DRR).
+  - **Power Supply & Global Power Consumption:** Redundant, hot-pluggable PSUs across **Zone A** and **Zone B** power zones (`200–240 VAC ±10%`, `50–60 Hz`, single-phase or three-phase Delta/Wye; `IEC320-C13` rack PDU outlet feeds; `30 A` or `32 A` circuit breakers per zone). Planning guide `>35°C` combined Zone A + Zone B max draw lists **1,982 VA per Node Pair** and **1,149 VA per DME** (**6,262 VA** combined for a 2-node-pair + 2-DME configuration).
+power-ports:
+  - name: PSU-ZoneA
+    type: iec-60320-c20
+    maximum_draw: 1982
+    allocated_draw: 1982
+    description: "Zone A hot-pluggable AC power feed (200-240VAC,50-60Hz)"
+  - name: PSU-ZoneB
+    type: iec-60320-c20
+    maximum_draw: 1982
+    allocated_draw: 1982
+    description: "Zone B hot-pluggable AC power feed (200-240VAC,50-60Hz)"
+interfaces:
+  - name: MGMT-1
+    type: 1000base-t
+    mgmt_only: true
+    description: "Management port 1 (1GbE)"
+  - name: MGMT-2
+    type: 1000base-t
+    mgmt_only: true
+    description: "Management port 2 (1GbE)"
+module-bays:
+  - name: IOM-1
+    position: '1'
+    label: I/O Module Slot 1 (Node Pair)
+  - name: IOM-2
+    position: '2'
+    label: I/O Module Slot 2 (Node Pair)
+  - name: IOM-3
+    position: '3'
+    label: I/O Module Slot 3 (Node Pair)
+  - name: IOM-4
+    position: '4'
+    label: I/O Module Slot 4 (Node Pair)
+  - name: IOM-5
+    position: '5'
+    label: I/O Module Slot 5 (Node Pair)
+  - name: IOM-6
+    position: '6'
+    label: I/O Module Slot 6 (Node Pair)
+  - name: IOM-7
+    position: '7'
+    label: I/O Module Slot 7 (Node Pair)
+  - name: IOM-8
+    position: '8'
+    label: I/O Module Slot 8 (Node Pair)
+  - name: Vault-0
+    position: '0'
+    label: NVMe SED Vault Bay 0 (Node Pair)
+  - name: Vault-1
+    position: '1'
+    label: NVMe SED Vault Bay 1 (Node Pair)
+  - name: Vault-2
+    position: '2'
+    label: NVMe SED Vault Bay 2 (Node Pair)
+  - name: Vault-3
+    position: '3'
+    label: NVMe SED Vault Bay 3 (Node Pair)

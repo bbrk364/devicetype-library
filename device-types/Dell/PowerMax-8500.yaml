@@ -1,0 +1,94 @@
+---
+manufacturer: Dell
+model: PowerMax 8500
+part_number: PowerMax 8500
+slug: dell-powermax-8500
+subdevice_role: parent
+airflow: front-to-rear
+description: 'PowerMax 8500, Dell 3U Flagship Node-Pair NVMe Mission-Critical Storage Array (Intel Xeon @ 3.9 GHz, 72C/node pair, 1.792-45.056 TB cache, up to 384 drives / 18 PBe, 8x I/O modules/node pair)'
+front_image: false
+rear_image: false
+u_height: 3
+is_full_depth: true
+custom_fields:
+  dimensions: '3U Node Pair module (2U 48x 2.5" NVMe DMEs; single rack bay ref 199.2 cm / 78.4 in H x 60.0 cm / 23.5 in W x 120.0 cm / 47.3 in D; scales 1-8 node pairs / 2-16 nodes)'
+  airflow_direction: 'front-to-rear'
+  cooling_method: 'Air Cooling (redundant hot-pluggable cooling fans + adaptive high-ambient cooling; 10-35C ASHRAE Level 2)'
+  cpu: 'Dual active/active Intel Xeon CPUs per node (4 CPUs/node pair @ 3.9 GHz, 72 cores/node pair, up to 205W/CPU; 1-8 node pairs / up to 16 nodes per array)'
+  pcie: '8x PCIe I/O module slots per node pair + 100Gb/s InfiniBand dynamic fabric; up to 256 front-end ports max/array (16/32/64Gb FC, 10/25/100Gb iSCSI/Ethernet/NVMe-TCP/SRDF, FICON, File) + 2x 1GbE mgmt'
+  ram: 'Cache memory: 1.792 TB up to 45.056 TB system max (896 GB, 1.792 TB, 3.584 TB, or 7.680 TB per node pair; NUMA architecture)'
+  storage: '2-4x NVMe SED vault drives/node pair + up to 8x 2U 48-bay 2.5" NVMe DMEs (384 drives max/array; 3.84/7.68/15.36/30.72 TB TLC & QLC; up to 18 PBe effective capacity)'
+  power_supply: 'Redundant hot-pluggable PSUs across Zone A & Zone B (200-240 VAC +-10% L-L or 220-240 VAC +-10% L-N, 50-60 Hz, 1-ph or 3-ph 30A/32A circuits; IEC320-C13 rack PDU feeds)'
+  global_power_consumption: 'Scales with 1-8 node pairs, cache size, I/O modules, up to 8 DMEs (1,251 VA max >35C per DME upgrade), and <26C vs. >35C ambient cooling load per Dell PowerMax Planning Guide'
+  datasheet_hardware_reference: https://www.dell.com/en-us/shop/ipovw/powermax-8500
+comments: |
+  **Dell PowerMax 8500 Verified Hardware Specifications, Spec Sheet & Technical Guide Notes:**
+
+  - **Datasheet / Hardware Reference:**
+    - [Dell PowerMax 8500 Mission-Critical Storage](https://www.dell.com/en-us/shop/ipovw/powermax-8500)
+    - [Dell PowerMax 2500 & 8500 Spec Sheet](https://www.scribd.com/document/898760627/Powermax-2500-8500-Spec-Sheet)
+    - [Dell PowerMax 8500 Power Consumption and Outlet Requirements](https://www.dell.com/support/manuals/en-us/powermax/pmax2_plang/powermax-8500-power-consumption-and-outlet-requirements?guid=guid-57b846bf-a0b4-4e16-ac9b-a262a62e846e&lang=en-us)
+  - **Dimensions & Form Factor:** **3U** compute node-pair enclosure (`1` to `8` node pairs per array; `2U` `48x 2.5"` NVMe DME expansion shelves). Single 42U/19-inch rack bay reference: **199.2 cm (78.4 in)** height × **60.0 cm (23.5 in)** width × **120.0 cm (47.3 in)** depth (`114.8 cm / 45.2 in` base depth reference); rack weights vary by node-pair/DME density (`~515 kg` to `819 kg` / `1,136 lb` to `1,806 lb` per system bay configuration).
+  - **Airflow & Cooling Method:** **`front-to-rear`** airflow with **Air Cooling** using redundant, hot-pluggable cooling fans and active temperature-adaptive cooling across node pairs and DMEs (`10°C to 35°C` ASHRAE Level 2 operating envelope; higher fan speeds at `>35°C`).
+  - **CPU:** Dual active/active **Intel Xeon** processors per node (`2` sockets/node; `4` CPUs/node pair; **3.9 GHz**, **72 cores per node pair** / up to `576` cores across `8` node pairs; up to `205 W` per processor).
+  - **PCIe Slots & Networking:** **8x PCIe I/O module slots per node pair** (`up to 256 front-end ports max` across full array configurations) + **100 Gb/s InfiniBand** dynamic fabric connectivity. Supports `16/32/64 Gb FC`, `10/25/100 Gb` Ethernet/iSCSI/NVMe-TCP/SRDF, FICON, and File I/O modules + **dual 1 GbE management** ports.
+  - **RAM & Cache:** **1.792 TB up to 45.056 TB** system cache memory per array (`896 GB`, `1.792 TB`, `3.584 TB`, or `7.680 TB` cache-per-node-pair configurations; NUMA director memory architecture).
+  - **Storage & Expansion:** **2 to 4 NVMe SED Flash vault drives** per node pair + up to **eight 2U 48-bay 2.5-inch NVMe DMEs** (**384 drives max** per array) supporting `3.84 TB`, `7.68 TB`, `15.36 TB`, and `30.72 TB` NVMe TLC/QLC SSDs. Delivers up to **18 PBe** effective capacity (`18 PiBe` / `20 PBe` per spec listings).
+  - **Power Supply & Global Power Consumption:** Redundant, hot-pluggable PSUs across **Zone A** and **Zone B** power zones (`200–240 VAC ±10%` L–L North America or `220–240 VAC ±10%` L–N international, `50–60 Hz`, single-phase `30 A / 32 A` or three-phase `30 A / 32 A` circuits; `IEC320-C13` rack PDU outlet feeds). Planning guide `>35°C` max per DME upgrade is **1,251 VA** combined Zone A + Zone B, scaling with node-pair count, cache size, I/O modules, DME count, and ambient temperature (`<26°C` vs. `>35°C`).
+power-ports:
+  - name: PSU-ZoneA
+    type: iec-60320-c20
+    maximum_draw: 2400
+    allocated_draw: 2000
+    description: "Zone A hot-pluggable redundant AC power feed (200-240 VAC, 50-60 Hz; adjust per node-pair & DME configuration)"
+  - name: PSU-ZoneB
+    type: iec-60320-c20
+    maximum_draw: 2400
+    allocated_draw: 2000
+    description: "Zone B hot-pluggable redundant AC power feed (200-240 VAC, 50-60 Hz; adjust per node-pair & DME configuration)"
+interfaces:
+  - name: MGMT-1
+    type: 1000base-t
+    mgmt_only: true
+    description: "Management port 1 (1GbE)"
+  - name: MGMT-2
+    type: 1000base-t
+    mgmt_only: true
+    description: "Management port 2 (1GbE)"
+module-bays:
+  - name: IOM-1
+    position: '1'
+    label: I/O Module Slot 1 (Node Pair)
+  - name: IOM-2
+    position: '2'
+    label: I/O Module Slot 2 (Node Pair)
+  - name: IOM-3
+    position: '3'
+    label: I/O Module Slot 3 (Node Pair)
+  - name: IOM-4
+    position: '4'
+    label: I/O Module Slot 4 (Node Pair)
+  - name: IOM-5
+    position: '5'
+    label: I/O Module Slot 5 (Node Pair)
+  - name: IOM-6
+    position: '6'
+    label: I/O Module Slot 6 (Node Pair)
+  - name: IOM-7
+    position: '7'
+    label: I/O Module Slot 7 (Node Pair)
+  - name: IOM-8
+    position: '8'
+    label: I/O Module Slot 8 (Node Pair)
+  - name: Vault-0
+    position: '0'
+    label: NVMe SED Vault Bay 0 (Node Pair)
+  - name: Vault-1
+    position: '1'
+    label: NVMe SED Vault Bay 1 (Node Pair)
+  - name: Vault-2
+    position: '2'
+    label: NVMe SED Vault Bay 2 (Node Pair)
+  - name: Vault-3
+    position: '3'
+    label: NVMe SED Vault Bay 3 (Node Pair)
