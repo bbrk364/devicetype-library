@@ -1,0 +1,260 @@
+---
+manufacturer: Dell
+model: PowerSwitch Z9864F-ON
+part_number: Z9864F-ON
+slug: dell-powerswitch-z9864f-on
+airflow: front-to-rear
+cooling_method: air
+subdevice_role: parent
+description: 'PowerSwitch Z9864F-ON, Dell 2U Air-Cooled 800GbE Switch (Broadcom Tomahawk 5 102.4 Tbps, 64x OSFP112 + 2x SFP+, Intel Xeon D-1714 4-core, 32 GB DDR4 ECC)'
+front_image: false
+rear_image: false
+u_height: 2
+is_full_depth: true
+weight: 25.29
+weight_unit: kg
+custom_fields:
+  dimensions: '2U (87.3 mm / 3.44 in H x 438.5 mm / 17.26 in W x 630 mm / 24.80 in D; 19.99 kg / 44.07 lb no PSU/fans, 25.29 kg / 55.75 lb w/ 2 PSUs & 4 fans)'
+  pcie_slots: 'User-accessible PCIe expansion slots not specified on public switch datasheet; Broadcom Tomahawk 5 NPU (102.4 Tbps full-duplex, 20.3 Bpps, <700 ns, 165.2 MB buffer) + 64x OSFP112 + 2x SFP+ + 1GbE RJ45 mgmt + RS232 RJ45 + USB-C + USB Type-A'
+  airflow: 'front-to-rear'
+  cooling_method: 'Air Cooling'
+  cpu: 'Intel Xeon D-1714, 4 cores @ 2.3 GHz (up to 3.4 GHz Turbo), TPM 2.0, Secure Boot'
+  ram: '32 GB DDR4 ECC system memory'
+  storage: 'Internal system/boot storage + 1x USB Type-A storage port (onboard SSD/eMMC capacity not separately detailed in public spec summary; 165.2 MB packet buffer)'
+  global_power_consumption: '1,188 W typical (64x 800G OSFP112 DACs, 50% traffic @ 25C) / 1,500 W typical / 2,848 W maximum (3,000 W = 10,236 BTU/hr max thermal output); 1+1 redundant AC (90-264 VAC / 100-240 VAC, C20) or DC (-40 to -72 VDC)'
+  datasheet_hardware_reference: https://www.dell.com/support/product-details/en-sg/product/networking-z9864f-on/resources/manuals
+comments: |
+  **Dell PowerSwitch Z9864F-ON Verified Hardware Specifications, Spec Sheet & Technical Guide Notes:**
+
+  - **Datasheet / Hardware Reference:**
+    - [Dell PowerSwitch Z9864F-ON Manuals & Docs](https://www.dell.com/support/product-details/en-sg/product/networking-z9864f-on/resources/manuals)
+    - [Dell PowerSwitch Z9864F-ON Installation Guide (Chassis Physical Design)](https://www.dell.com/support/manuals/en-ca/networking-z9864f-on/z9864f-on_install_pub/chassis-physical-design?guid=guid-c32a5635-7c85-474d-ab13-f66c2443b738&lang=en-us)
+    - [Dell PowerSwitch Z9864F-ON Installation Guide (Features)](https://www.dell.com/support/manuals/en-ca/networking-z9864f-on/z9864f-on_install_pub/features?guid=guid-7a95810c-9f49-4044-9b80-e548e3c47879&lang=en-us)
+    - [Dell PowerSwitch Z-Series Datasheet](https://cdn.prod.website-files.com/6764579f0a24e5a0083f25bb/67c51c92e9484a5cfe7809ed_Datasheet-Dell-PowerSwitch-Series.pdf)
+  - **Dimensions & Weight:** **2U** fixed chassis; **87.3 mm (3.44 in)** H × **438.5 mm (17.26 in)** W × **630 mm (24.80 in)** D (PSU handle `+23.0 mm / 0.90 in`, PSU latch `+28.5 mm / 1.12 in`, fan tray handle `+25.0 mm / 0.99 in`). **19.99 kg (44.07 lb)** without PSUs/fans; **25.29 kg (55.75 lb)** with two PSUs and four fans.
+  - **Airflow & Cooling Method:** **`front-to-rear`** (I/O-to-PSU) or **`rear-to-front`** (PSU-to-I/O) airflow kits; **Air Cooling** (`4 ×` dual-rotor hot-swappable fans, `3+1` redundancy; `0°C–45°C / 32°F–113°F` continuous operating, `-40°C–70°C` storage, `10%–90%` RH operating, up to `3,050 m` altitude).
+  - **CPU:** **Intel Xeon D-1714**, 4 cores @ 2.3 GHz (up to 3.4 GHz Turbo), TPM 2.0, Secure Boot.
+  - **PCIe Slots & Networking:** **Broadcom Tomahawk 5** NPU (`102.4 Tbps` full-duplex, `20.3 Bpps`, `<700 ns`, `165.2 MB` packet buffer) + **64 × OSFP112** 800GbE ports + **2 × SFP+** 10GbE ports + 1 × RJ45 10/100/1000Base-T management port + 1 × RJ45 RS232 console/management port + 1 × USB Type-C serial console port + 1 × USB Type-A storage port. User-accessible PCIe expansion slots are not specified on the public switch datasheet.
+  - **RAM & Storage:** **32 GB DDR4 ECC** system memory; internal system/boot storage + **1 × USB Type-A** external storage port (onboard SSD/eMMC capacity not separately detailed in public spec summary).
+  - **Power Supply & Global Power Consumption:** Redundant (`1+1`), hot-swappable AC (`90–264 VAC` / `100–240 VAC`, `50–60 Hz`, IEC60320 C20) or DC (`-40` to `-72 VDC`) PSUs; **1,188 W typical** (64 × 800G OSFP112 DACs, 50% traffic @ 25°C) / **1,500 W** typical / **2,848 W maximum** (`3,000 W = 10,236 BTU/hr` max thermal output).
+console-ports:
+  - name: Console-Serial
+    type: rj-45
+    description: "RJ45 RS232 serial console/management port"
+  - name: Console-USB-C
+    type: usb-c
+    description: "USB Type-C serial access console port"
+power-ports:
+  - name: PSU-1
+    type: iec-60320-c20
+    maximum_draw: 2848
+    allocated_draw: 1188
+    description: "Power supply 1 (90-264 VAC / 100-240 VAC or -40 to -72 VDC; 1188W typical / 2848W max)"
+  - name: PSU-2
+    type: iec-60320-c20
+    maximum_draw: 2848
+    allocated_draw: 1188
+    description: "Redundant power supply 2 (90-264 VAC / 100-240 VAC or -40 to -72 VDC; 1188W typical / 2848W max)"
+interfaces:
+  - name: MGMT-OOB
+    type: 1000base-t
+    mgmt_only: true
+    description: "Dedicated RJ45 10/100/1000Base-T out-of-band management port"
+  - name: Ethernet1
+    type: 800gbase-x-osfp
+    description: "OSFP112 Port 1 (100/200/400/800GbE)"
+  - name: Ethernet2
+    type: 800gbase-x-osfp
+    description: "OSFP112 Port 2 (100/200/400/800GbE)"
+  - name: Ethernet3
+    type: 800gbase-x-osfp
+    description: "OSFP112 Port 3 (100/200/400/800GbE)"
+  - name: Ethernet4
+    type: 800gbase-x-osfp
+    description: "OSFP112 Port 4 (100/200/400/800GbE)"
+  - name: Ethernet5
+    type: 800gbase-x-osfp
+    description: "OSFP112 Port 5 (100/200/400/800GbE)"
+  - name: Ethernet6
+    type: 800gbase-x-osfp
+    description: "OSFP112 Port 6 (100/200/400/800GbE)"
+  - name: Ethernet7
+    type: 800gbase-x-osfp
+    description: "OSFP112 Port 7 (100/200/400/800GbE)"
+  - name: Ethernet8
+    type: 800gbase-x-osfp
+    description: "OSFP112 Port 8 (100/200/400/800GbE)"
+  - name: Ethernet9
+    type: 800gbase-x-osfp
+    description: "OSFP112 Port 9 (100/200/400/800GbE)"
+  - name: Ethernet10
+    type: 800gbase-x-osfp
+    description: "OSFP112 Port 10 (100/200/400/800GbE)"
+  - name: Ethernet11
+    type: 800gbase-x-osfp
+    description: "OSFP112 Port 11 (100/200/400/800GbE)"
+  - name: Ethernet12
+    type: 800gbase-x-osfp
+    description: "OSFP112 Port 12 (100/200/400/800GbE)"
+  - name: Ethernet13
+    type: 800gbase-x-osfp
+    description: "OSFP112 Port 13 (100/200/400/800GbE)"
+  - name: Ethernet14
+    type: 800gbase-x-osfp
+    description: "OSFP112 Port 14 (100/200/400/800GbE)"
+  - name: Ethernet15
+    type: 800gbase-x-osfp
+    description: "OSFP112 Port 15 (100/200/400/800GbE)"
+  - name: Ethernet16
+    type: 800gbase-x-osfp
+    description: "OSFP112 Port 16 (100/200/400/800GbE)"
+  - name: Ethernet17
+    type: 800gbase-x-osfp
+    description: "OSFP112 Port 17 (100/200/400/800GbE)"
+  - name: Ethernet18
+    type: 800gbase-x-osfp
+    description: "OSFP112 Port 18 (100/200/400/800GbE)"
+  - name: Ethernet19
+    type: 800gbase-x-osfp
+    description: "OSFP112 Port 19 (100/200/400/800GbE)"
+  - name: Ethernet20
+    type: 800gbase-x-osfp
+    description: "OSFP112 Port 20 (100/200/400/800GbE)"
+  - name: Ethernet21
+    type: 800gbase-x-osfp
+    description: "OSFP112 Port 21 (100/200/400/800GbE)"
+  - name: Ethernet22
+    type: 800gbase-x-osfp
+    description: "OSFP112 Port 22 (100/200/400/800GbE)"
+  - name: Ethernet23
+    type: 800gbase-x-osfp
+    description: "OSFP112 Port 23 (100/200/400/800GbE)"
+  - name: Ethernet24
+    type: 800gbase-x-osfp
+    description: "OSFP112 Port 24 (100/200/400/800GbE)"
+  - name: Ethernet25
+    type: 800gbase-x-osfp
+    description: "OSFP112 Port 25 (100/200/400/800GbE)"
+  - name: Ethernet26
+    type: 800gbase-x-osfp
+    description: "OSFP112 Port 26 (100/200/400/800GbE)"
+  - name: Ethernet27
+    type: 800gbase-x-osfp
+    description: "OSFP112 Port 27 (100/200/400/800GbE)"
+  - name: Ethernet28
+    type: 800gbase-x-osfp
+    description: "OSFP112 Port 28 (100/200/400/800GbE)"
+  - name: Ethernet29
+    type: 800gbase-x-osfp
+    description: "OSFP112 Port 29 (100/200/400/800GbE)"
+  - name: Ethernet30
+    type: 800gbase-x-osfp
+    description: "OSFP112 Port 30 (100/200/400/800GbE)"
+  - name: Ethernet31
+    type: 800gbase-x-osfp
+    description: "OSFP112 Port 31 (100/200/400/800GbE)"
+  - name: Ethernet32
+    type: 800gbase-x-osfp
+    description: "OSFP112 Port 32 (100/200/400/800GbE)"
+  - name: Ethernet33
+    type: 800gbase-x-osfp
+    description: "OSFP112 Port 33 (100/200/400/800GbE)"
+  - name: Ethernet34
+    type: 800gbase-x-osfp
+    description: "OSFP112 Port 34 (100/200/400/800GbE)"
+  - name: Ethernet35
+    type: 800gbase-x-osfp
+    description: "OSFP112 Port 35 (100/200/400/800GbE)"
+  - name: Ethernet36
+    type: 800gbase-x-osfp
+    description: "OSFP112 Port 36 (100/200/400/800GbE)"
+  - name: Ethernet37
+    type: 800gbase-x-osfp
+    description: "OSFP112 Port 37 (100/200/400/800GbE)"
+  - name: Ethernet38
+    type: 800gbase-x-osfp
+    description: "OSFP112 Port 38 (100/200/400/800GbE)"
+  - name: Ethernet39
+    type: 800gbase-x-osfp
+    description: "OSFP112 Port 39 (100/200/400/800GbE)"
+  - name: Ethernet40
+    type: 800gbase-x-osfp
+    description: "OSFP112 Port 40 (100/200/400/800GbE)"
+  - name: Ethernet41
+    type: 800gbase-x-osfp
+    description: "OSFP112 Port 41 (100/200/400/800GbE)"
+  - name: Ethernet42
+    type: 800gbase-x-osfp
+    description: "OSFP112 Port 42 (100/200/400/800GbE)"
+  - name: Ethernet43
+    type: 800gbase-x-osfp
+    description: "OSFP112 Port 43 (100/200/400/800GbE)"
+  - name: Ethernet44
+    type: 800gbase-x-osfp
+    description: "OSFP112 Port 44 (100/200/400/800GbE)"
+  - name: Ethernet45
+    type: 800gbase-x-osfp
+    description: "OSFP112 Port 45 (100/200/400/800GbE)"
+  - name: Ethernet46
+    type: 800gbase-x-osfp
+    description: "OSFP112 Port 46 (100/200/400/800GbE)"
+  - name: Ethernet47
+    type: 800gbase-x-osfp
+    description: "OSFP112 Port 47 (100/200/400/800GbE)"
+  - name: Ethernet48
+    type: 800gbase-x-osfp
+    description: "OSFP112 Port 48 (100/200/400/800GbE)"
+  - name: Ethernet49
+    type: 800gbase-x-osfp
+    description: "OSFP112 Port 49 (100/200/400/800GbE)"
+  - name: Ethernet50
+    type: 800gbase-x-osfp
+    description: "OSFP112 Port 50 (100/200/400/800GbE)"
+  - name: Ethernet51
+    type: 800gbase-x-osfp
+    description: "OSFP112 Port 51 (100/200/400/800GbE)"
+  - name: Ethernet52
+    type: 800gbase-x-osfp
+    description: "OSFP112 Port 52 (100/200/400/800GbE)"
+  - name: Ethernet53
+    type: 800gbase-x-osfp
+    description: "OSFP112 Port 53 (100/200/400/800GbE)"
+  - name: Ethernet54
+    type: 800gbase-x-osfp
+    description: "OSFP112 Port 54 (100/200/400/800GbE)"
+  - name: Ethernet55
+    type: 800gbase-x-osfp
+    description: "OSFP112 Port 55 (100/200/400/800GbE)"
+  - name: Ethernet56
+    type: 800gbase-x-osfp
+    description: "OSFP112 Port 56 (100/200/400/800GbE)"
+  - name: Ethernet57
+    type: 800gbase-x-osfp
+    description: "OSFP112 Port 57 (100/200/400/800GbE)"
+  - name: Ethernet58
+    type: 800gbase-x-osfp
+    description: "OSFP112 Port 58 (100/200/400/800GbE)"
+  - name: Ethernet59
+    type: 800gbase-x-osfp
+    description: "OSFP112 Port 59 (100/200/400/800GbE)"
+  - name: Ethernet60
+    type: 800gbase-x-osfp
+    description: "OSFP112 Port 60 (100/200/400/800GbE)"
+  - name: Ethernet61
+    type: 800gbase-x-osfp
+    description: "OSFP112 Port 61 (100/200/400/800GbE)"
+  - name: Ethernet62
+    type: 800gbase-x-osfp
+    description: "OSFP112 Port 62 (100/200/400/800GbE)"
+  - name: Ethernet63
+    type: 800gbase-x-osfp
+    description: "OSFP112 Port 63 (100/200/400/800GbE)"
+  - name: Ethernet64
+    type: 800gbase-x-osfp
+    description: "OSFP112 Port 64 (100/200/400/800GbE)"
+  - name: Ethernet65
+    type: 10gbase-x-sfpp
+    description: "SFP+ Port 1 (10GbE)"
+  - name: Ethernet66
+    type: 10gbase-x-sfpp
+    description: "SFP+ Port 2 (10GbE)"
