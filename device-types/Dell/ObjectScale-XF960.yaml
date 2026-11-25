@@ -1,0 +1,182 @@
+---
+manufacturer: Dell
+model: ObjectScale XF960
+part_number: XF960
+slug: dell-objectscale-xf960
+airflow: front-to-rear
+subdevice_role: parent
+cooling_method: air
+description: 'ObjectScale XF960, Dell All-Flash NVMe Object Storage Node (16th-Gen PowerEdge Intel x86, 2U form factor w/ 24xNVMe SSD Bays [up to 737.28 TB raw], 2x25GbE FE + 2x100GbE BE, 2x N+1 1400W PSUs)'
+front_image: false
+rear_image: false
+u_height: 2
+is_full_depth: true
+weight: 36.1
+weight_unit: kg
+custom_fields:
+  dimensions: '2U / 2RU per Dell XF960 datasheet (~86.8 mm / 3.42 in H x 482 mm / 18.98 in W w/ ears x 736 mm / 28.98 in D; 36.1 kg / 79.58 lb w/ 24 drives)'
+  pcie_slots: '3x PCIe Gen4/Gen5 expansion slots + 1x OCP 3.0 mezzanine bay; populated w/ 2x 25GbE SFP28 Front-End + 2x 100GbE QSFP28 Back-End + 2x 1GbE LOM + 1x 1GbE iDRAC'
+  airflow: 'front-to-rear'
+  cooling_method: 'Air Cooling (6x Hot-Swappable Chassis Cooling Fans, N+1 Redundancy; 5-32C operating)'
+  cpu: 'Intel x86 server processor (16th-Gen PowerEdge platform; verify exact Xeon SKU per BOM)'
+  ram: 'DDR5 ECC RDIMM system memory (verify exact DIMM population per Dell BOM)'
+  storage: '24x hot-swappable NVMe SSD bays (6 or 24 drives populated; up to 30.72 TB per drive / 737.28 TB raw per node; optional cache SSD)'
+  fan_tray: '6x hot-swappable chassis cooling fan modules (Fan-1 through Fan-6, N+1 redundancy)'
+  global_power_consumption: '2x N+1 1400 W PSUs per node; 1.136 kVA max power / 3,878 BTU/hr max heatload (verify exact input voltage & BOM rating)'
+  datasheet_hardware_reference: https://www.unicomengineering.com/assets/dell-objectscale-xf960.pdf
+comments: |
+  **Dell ObjectScale XF960 All-Flash NVMe Node Hardware Verification & Technical Guide Notes:**
+
+  - **Datasheet / Hardware Reference:**
+    - [Dell ObjectScale XF960 Datasheet (Reference ID h19801)](https://www.unicomengineering.com/assets/dell-objectscale-xf960.pdf)
+    - [Dell ObjectScale Hardware Documentation Info Hub (KB 000311136)](https://www.dell.com/support/kbdoc/en-vn/000311136/dell-objectscale-hardware-documentation-infohub)
+    - [Dell ObjectScale Overview and Architecture](https://www.dell.com/en-us/infohub/articles/dell-objectscale-overview-and-architecture-1)
+  - **Form Factor Note:** Dell's official ObjectScale XF960 datasheet specifies a **2U** (`2RU`) chassis (`736 mm / 28.98 in` depth, `36.1 kg / 79.58 lb` with 24 drives, `1.136 kVA` max power, `3,878 BTU/hr` heatload, `2 × N+1 1400 W` PSUs). Change `u_height: 1` if modeling a custom 1U entry in your inventory.
+  - **Storage & Networking:** **24 NVMe SSD bays** (`DriveBay-0` through `DriveBay-23`, supporting `6` or `24` drives up to `30.72 TB` each / `737.28 TB` raw per node), **2 × 25GbE SFP28** Front-End ports (`FE-25GbE-1`, `FE-25GbE-2`), **2 × 100GbE QSFP28** Back-End ports (`BE-100GbE-1`, `BE-100GbE-2`), **2 × 1GbE** onboard LOM ports, and **1 × 1GbE** dedicated **iDRAC** management port.
+module-bays:
+  - name: DriveBay-0
+    position: "0"
+    description: "Hot-swappable NVMe SSD bay 0 (up to 30.72 TB)"
+  - name: DriveBay-1
+    position: "1"
+    description: "Hot-swappable NVMe SSD bay 1 (up to 30.72 TB)"
+  - name: DriveBay-2
+    position: "2"
+    description: "Hot-swappable NVMe SSD bay 2 (up to 30.72 TB)"
+  - name: DriveBay-3
+    position: "3"
+    description: "Hot-swappable NVMe SSD bay 3 (up to 30.72 TB)"
+  - name: DriveBay-4
+    position: "4"
+    description: "Hot-swappable NVMe SSD bay 4 (up to 30.72 TB)"
+  - name: DriveBay-5
+    position: "5"
+    description: "Hot-swappable NVMe SSD bay 5 (up to 30.72 TB)"
+  - name: DriveBay-6
+    position: "6"
+    description: "Hot-swappable NVMe SSD bay 6 (up to 30.72 TB)"
+  - name: DriveBay-7
+    position: "7"
+    description: "Hot-swappable NVMe SSD bay 7 (up to 30.72 TB)"
+  - name: DriveBay-8
+    position: "8"
+    description: "Hot-swappable NVMe SSD bay 8 (up to 30.72 TB)"
+  - name: DriveBay-9
+    position: "9"
+    description: "Hot-swappable NVMe SSD bay 9 (up to 30.72 TB)"
+  - name: DriveBay-10
+    position: "10"
+    description: "Hot-swappable NVMe SSD bay 10 (up to 30.72 TB)"
+  - name: DriveBay-11
+    position: "11"
+    description: "Hot-swappable NVMe SSD bay 11 (up to 30.72 TB)"
+  - name: DriveBay-12
+    position: "12"
+    description: "Hot-swappable NVMe SSD bay 12 (up to 30.72 TB)"
+  - name: DriveBay-13
+    position: "13"
+    description: "Hot-swappable NVMe SSD bay 13 (up to 30.72 TB)"
+  - name: DriveBay-14
+    position: "14"
+    description: "Hot-swappable NVMe SSD bay 14 (up to 30.72 TB)"
+  - name: DriveBay-15
+    position: "15"
+    description: "Hot-swappable NVMe SSD bay 15 (up to 30.72 TB)"
+  - name: DriveBay-16
+    position: "16"
+    description: "Hot-swappable NVMe SSD bay 16 (up to 30.72 TB)"
+  - name: DriveBay-17
+    position: "17"
+    description: "Hot-swappable NVMe SSD bay 17 (up to 30.72 TB)"
+  - name: DriveBay-18
+    position: "18"
+    description: "Hot-swappable NVMe SSD bay 18 (up to 30.72 TB)"
+  - name: DriveBay-19
+    position: "19"
+    description: "Hot-swappable NVMe SSD bay 19 (up to 30.72 TB)"
+  - name: DriveBay-20
+    position: "20"
+    description: "Hot-swappable NVMe SSD bay 20 (up to 30.72 TB)"
+  - name: DriveBay-21
+    position: "21"
+    description: "Hot-swappable NVMe SSD bay 21 (up to 30.72 TB)"
+  - name: DriveBay-22
+    position: "22"
+    description: "Hot-swappable NVMe SSD bay 22 (up to 30.72 TB)"
+  - name: DriveBay-23
+    position: "23"
+    description: "Hot-swappable NVMe SSD bay 23 (up to 30.72 TB)"
+  - name: Fan-1
+    position: "1"
+    description: "Hot-swappable chassis cooling fan module 1 (N+1 redundancy)"
+  - name: Fan-2
+    position: "2"
+    description: "Hot-swappable chassis cooling fan module 2 (N+1 redundancy)"
+  - name: Fan-3
+    position: "3"
+    description: "Hot-swappable chassis cooling fan module 3 (N+1 redundancy)"
+  - name: Fan-4
+    position: "4"
+    description: "Hot-swappable chassis cooling fan module 4 (N+1 redundancy)"
+  - name: Fan-5
+    position: "5"
+    description: "Hot-swappable chassis cooling fan module 5 (N+1 redundancy)"
+  - name: Fan-6
+    position: "6"
+    description: "Hot-swappable chassis cooling fan module 6 (N+1 redundancy)"
+  - name: PSU-Bay-1
+    position: "1"
+    description: "Hot-swappable N+1 redundant PSU bay 1 (1400W)"
+  - name: PSU-Bay-2
+    position: "2"
+    description: "Hot-swappable N+1 redundant PSU bay 2 (1400W)"
+  - name: OCP-Bay-1
+    position: "1"
+    description: "OCP 3.0 mezzanine network adapter bay"
+  - name: PCIe-Slot-1
+    position: "1"
+    description: "PCIe Gen4/Gen5 expansion slot 1"
+  - name: PCIe-Slot-2
+    position: "2"
+    description: "PCIe Gen4/Gen5 expansion slot 2"
+  - name: PCIe-Slot-3
+    position: "3"
+    description: "PCIe Gen4/Gen5 expansion slot 3"
+console-ports:
+  - name: iDRAC-Serial
+    type: rj-45
+    description: "Rear serial / iDRAC console management port"
+power-ports:
+  - name: PSU-1
+    type: iec-60320-c14
+    maximum_draw: 1400
+    allocated_draw: 1136
+    description: "Primary 1400W N+1 redundant power supply input 1 (1.136 kVA max node draw)"
+  - name: PSU-2
+    type: iec-60320-c14
+    maximum_draw: 1400
+    allocated_draw: 1136
+    description: "Redundant 1400W N+1 power supply input 2 (1.136 kVA max node draw)"
+interfaces:
+  - name: iDRAC-OOB
+    type: 1000base-t
+    mgmt_only: true
+    description: "Dedicated RJ45 1GbE iDRAC out-of-band management port"
+  - name: LOM-1GbE-1
+    type: 1000base-t
+    description: "Onboard LOM Port 1 (1000Base-T RJ45)"
+  - name: LOM-1GbE-2
+    type: 1000base-t
+    description: "Onboard LOM Port 2 (1000Base-T RJ45)"
+  - name: FE-25GbE-1
+    type: 25gbase-x-sfp28
+    description: "Front-End Client/S3 Network Port 1 (25GbE SFP28)"
+  - name: FE-25GbE-2
+    type: 25gbase-x-sfp28
+    description: "Front-End Client/S3 Network Port 2 (25GbE SFP28)"
+  - name: BE-100GbE-1
+    type: 100gbase-x-qsfp28
+    description: "Back-End Inter-Node Replication/Storage Port 1 (100GbE QSFP28)"
+  - name: BE-100GbE-2
+    type: 100gbase-x-qsfp28
+    description: "Back-End Inter-Node Replication/Storage Port 2 (100GbE QSFP28)"

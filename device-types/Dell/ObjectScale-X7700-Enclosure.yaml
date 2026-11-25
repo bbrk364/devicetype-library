@@ -1,0 +1,429 @@
+---
+manufacturer: Dell
+model: ObjectScale X7700 Storage Enclosure (4U 102-Bay)
+part_number: X7700-JBOD-4U102
+slug: dell-objectscale-x7700-enclosure-4u
+airflow: front-to-rear
+subdevice_role: parent
+cooling_method: air
+front_image: false
+rear_image: false
+description: 'ObjectScale X7700 4U 102-Bay High-Density HDD Storage Enclosure (102x3.5-in SATA/SAS HDD Bays [16TB-32TB, up to 3.26 PB], Dual Redundant 12Gb/s SAS IOMs, al 1600W Platinum AC PSUs)'
+u_height: 4
+is_full_depth: true
+weight: 118.8
+weight_unit: kg
+custom_fields:
+  dimensions: '4U / 4RU (175 mm / 6.89 in H x 447 mm / 17.61 in W x 1047 mm / 41.25 in D [1197 mm / 47.13 in w/ CMA]; ~31.8 kg / 70 lb empty, ~118.8 kg / 262 lb w/ 102 HDDs; verify exact BOM mass)'
+  pcie_slots: 'No host PCIe slots; Dual Redundant 12Gb/s SAS-3/SATA I/O Modules (IOM-A, IOM-B) w/ 12x Mini-SAS HD (SFF-8644) host/expansion ports + 2x 1GbE RJ45 SES/Redfish OOB management ports'
+  airflow: 'front-to-rear'
+  cooling_method: 'Air Cooling (4x Main Hot-Swappable Enclosure Fan Modules + IOM & PSU Fans, N+1 Redundancy)'
+  cpu: 'Dual Redundant 12Gb/s SAS-3/SATA Enclosure Expander & SES 2.0 Management Controllers (IOM-A, IOM-B)'
+  ram: 'Enclosure controller cache only (no host system DDR5 DIMMs)'
+  storage: '102x 3.5-in hot-swappable SATA/SAS HDD bays (16TB-32TB drives; 432 TB to 3.26 PB raw per chassis)'
+  fan_tray: '4x hot-swappable main chassis cooling fan modules (Fan-1 through Fan-4, N+1 redundancy)'
+  global_power_consumption: 'Dual 1600 W 80+ Platinum AC PSUs (200-240 VAC, 1+1 redundancy; ~1,100 W typical operating budget with 102 HDDs; verify exact Dell BOM rating)'
+  datasheet_hardware_reference: https://www.dell.com/support/kbdoc/en-us/000311136/dell-objectscale-hardware-documentation-infohub
+comments: |
+  **Dell ObjectScale X7700 — 4U 102-Bay Storage Enclosure Hardware Verification & Technical Guide Notes:**
+
+  - **Datasheet / Hardware Reference:**
+    - [Dell ObjectScale Hardware Documentation Info Hub (KB 000311136)](https://www.dell.com/support/kbdoc/en-us/000311136/dell-objectscale-hardware-documentation-infohub)
+    - [Dell ObjectScale Overview and Architecture (ObjectScale 4.4 / X7700)](https://www.dell.com/en-us/infohub/articles/dell-objectscale-overview-and-architecture-1)
+  - **Drive Capacity:** 102 × 3.5-inch hot-swappable SATA/SAS HDD bays (`DriveBay-0` through `DriveBay-101`), supporting `16 TB`–`32 TB` drives (`432 TB` to `3.26 PB` raw per 4U enclosure; up to 7 enclosures / `22.8 PB` per rack).
+  - **Chassis & Weight:** 4U (`175 mm H × 447 mm W × 1047 mm D` without CMA; `1197 mm D` with CMA); requires deep-rack (1200 mm) cabinet and mechanical lift (`~31.8 kg` empty / `~118.8 kg` populated with 102 HDDs).
+  - **Cooling & Power:** Front-to-rear air cooling via `4 ×` hot-swappable enclosure fan modules (`Fan-1`–`Fan-4`); dual `1600 W` 80+ Platinum AC PSUs (`200–240 VAC`).
+module-bays:
+  - name: DriveBay-0
+    position: "0"
+    description: "3.5-inch hot-swappable SATA/SAS HDD bay 0 (16TB-32TB)"
+  - name: DriveBay-1
+    position: "1"
+    description: "3.5-inch hot-swappable SATA/SAS HDD bay 1 (16TB-32TB)"
+  - name: DriveBay-2
+    position: "2"
+    description: "3.5-inch hot-swappable SATA/SAS HDD bay 2 (16TB-32TB)"
+  - name: DriveBay-3
+    position: "3"
+    description: "3.5-inch hot-swappable SATA/SAS HDD bay 3 (16TB-32TB)"
+  - name: DriveBay-4
+    position: "4"
+    description: "3.5-inch hot-swappable SATA/SAS HDD bay 4 (16TB-32TB)"
+  - name: DriveBay-5
+    position: "5"
+    description: "3.5-inch hot-swappable SATA/SAS HDD bay 5 (16TB-32TB)"
+  - name: DriveBay-6
+    position: "6"
+    description: "3.5-inch hot-swappable SATA/SAS HDD bay 6 (16TB-32TB)"
+  - name: DriveBay-7
+    position: "7"
+    description: "3.5-inch hot-swappable SATA/SAS HDD bay 7 (16TB-32TB)"
+  - name: DriveBay-8
+    position: "8"
+    description: "3.5-inch hot-swappable SATA/SAS HDD bay 8 (16TB-32TB)"
+  - name: DriveBay-9
+    position: "9"
+    description: "3.5-inch hot-swappable SATA/SAS HDD bay 9 (16TB-32TB)"
+  - name: DriveBay-10
+    position: "10"
+    description: "3.5-inch hot-swappable SATA/SAS HDD bay 10 (16TB-32TB)"
+  - name: DriveBay-11
+    position: "11"
+    description: "3.5-inch hot-swappable SATA/SAS HDD bay 11 (16TB-32TB)"
+  - name: DriveBay-12
+    position: "12"
+    description: "3.5-inch hot-swappable SATA/SAS HDD bay 12 (16TB-32TB)"
+  - name: DriveBay-13
+    position: "13"
+    description: "3.5-inch hot-swappable SATA/SAS HDD bay 13 (16TB-32TB)"
+  - name: DriveBay-14
+    position: "14"
+    description: "3.5-inch hot-swappable SATA/SAS HDD bay 14 (16TB-32TB)"
+  - name: DriveBay-15
+    position: "15"
+    description: "3.5-inch hot-swappable SATA/SAS HDD bay 15 (16TB-32TB)"
+  - name: DriveBay-16
+    position: "16"
+    description: "3.5-inch hot-swappable SATA/SAS HDD bay 16 (16TB-32TB)"
+  - name: DriveBay-17
+    position: "17"
+    description: "3.5-inch hot-swappable SATA/SAS HDD bay 17 (16TB-32TB)"
+  - name: DriveBay-18
+    position: "18"
+    description: "3.5-inch hot-swappable SATA/SAS HDD bay 18 (16TB-32TB)"
+  - name: DriveBay-19
+    position: "19"
+    description: "3.5-inch hot-swappable SATA/SAS HDD bay 19 (16TB-32TB)"
+  - name: DriveBay-20
+    position: "20"
+    description: "3.5-inch hot-swappable SATA/SAS HDD bay 20 (16TB-32TB)"
+  - name: DriveBay-21
+    position: "21"
+    description: "3.5-inch hot-swappable SATA/SAS HDD bay 21 (16TB-32TB)"
+  - name: DriveBay-22
+    position: "22"
+    description: "3.5-inch hot-swappable SATA/SAS HDD bay 22 (16TB-32TB)"
+  - name: DriveBay-23
+    position: "23"
+    description: "3.5-inch hot-swappable SATA/SAS HDD bay 23 (16TB-32TB)"
+  - name: DriveBay-24
+    position: "24"
+    description: "3.5-inch hot-swappable SATA/SAS HDD bay 24 (16TB-32TB)"
+  - name: DriveBay-25
+    position: "25"
+    description: "3.5-inch hot-swappable SATA/SAS HDD bay 25 (16TB-32TB)"
+  - name: DriveBay-26
+    position: "26"
+    description: "3.5-inch hot-swappable SATA/SAS HDD bay 26 (16TB-32TB)"
+  - name: DriveBay-27
+    position: "27"
+    description: "3.5-inch hot-swappable SATA/SAS HDD bay 27 (16TB-32TB)"
+  - name: DriveBay-28
+    position: "28"
+    description: "3.5-inch hot-swappable SATA/SAS HDD bay 28 (16TB-32TB)"
+  - name: DriveBay-29
+    position: "29"
+    description: "3.5-inch hot-swappable SATA/SAS HDD bay 29 (16TB-32TB)"
+  - name: DriveBay-30
+    position: "30"
+    description: "3.5-inch hot-swappable SATA/SAS HDD bay 30 (16TB-32TB)"
+  - name: DriveBay-31
+    position: "31"
+    description: "3.5-inch hot-swappable SATA/SAS HDD bay 31 (16TB-32TB)"
+  - name: DriveBay-32
+    position: "32"
+    description: "3.5-inch hot-swappable SATA/SAS HDD bay 32 (16TB-32TB)"
+  - name: DriveBay-33
+    position: "33"
+    description: "3.5-inch hot-swappable SATA/SAS HDD bay 33 (16TB-32TB)"
+  - name: DriveBay-34
+    position: "34"
+    description: "3.5-inch hot-swappable SATA/SAS HDD bay 34 (16TB-32TB)"
+  - name: DriveBay-35
+    position: "35"
+    description: "3.5-inch hot-swappable SATA/SAS HDD bay 35 (16TB-32TB)"
+  - name: DriveBay-36
+    position: "36"
+    description: "3.5-inch hot-swappable SATA/SAS HDD bay 36 (16TB-32TB)"
+  - name: DriveBay-37
+    position: "37"
+    description: "3.5-inch hot-swappable SATA/SAS HDD bay 37 (16TB-32TB)"
+  - name: DriveBay-38
+    position: "38"
+    description: "3.5-inch hot-swappable SATA/SAS HDD bay 38 (16TB-32TB)"
+  - name: DriveBay-39
+    position: "39"
+    description: "3.5-inch hot-swappable SATA/SAS HDD bay 39 (16TB-32TB)"
+  - name: DriveBay-40
+    position: "40"
+    description: "3.5-inch hot-swappable SATA/SAS HDD bay 40 (16TB-32TB)"
+  - name: DriveBay-41
+    position: "41"
+    description: "3.5-inch hot-swappable SATA/SAS HDD bay 41 (16TB-32TB)"
+  - name: DriveBay-42
+    position: "42"
+    description: "3.5-inch hot-swappable SATA/SAS HDD bay 42 (16TB-32TB)"
+  - name: DriveBay-43
+    position: "43"
+    description: "3.5-inch hot-swappable SATA/SAS HDD bay 43 (16TB-32TB)"
+  - name: DriveBay-44
+    position: "44"
+    description: "3.5-inch hot-swappable SATA/SAS HDD bay 44 (16TB-32TB)"
+  - name: DriveBay-45
+    position: "45"
+    description: "3.5-inch hot-swappable SATA/SAS HDD bay 45 (16TB-32TB)"
+  - name: DriveBay-46
+    position: "46"
+    description: "3.5-inch hot-swappable SATA/SAS HDD bay 46 (16TB-32TB)"
+  - name: DriveBay-47
+    position: "47"
+    description: "3.5-inch hot-swappable SATA/SAS HDD bay 47 (16TB-32TB)"
+  - name: DriveBay-48
+    position: "48"
+    description: "3.5-inch hot-swappable SATA/SAS HDD bay 48 (16TB-32TB)"
+  - name: DriveBay-49
+    position: "49"
+    description: "3.5-inch hot-swappable SATA/SAS HDD bay 49 (16TB-32TB)"
+  - name: DriveBay-50
+    position: "50"
+    description: "3.5-inch hot-swappable SATA/SAS HDD bay 50 (16TB-32TB)"
+  - name: DriveBay-51
+    position: "51"
+    description: "3.5-inch hot-swappable SATA/SAS HDD bay 51 (16TB-32TB)"
+  - name: DriveBay-52
+    position: "52"
+    description: "3.5-inch hot-swappable SATA/SAS HDD bay 52 (16TB-32TB)"
+  - name: DriveBay-53
+    position: "53"
+    description: "3.5-inch hot-swappable SATA/SAS HDD bay 53 (16TB-32TB)"
+  - name: DriveBay-54
+    position: "54"
+    description: "3.5-inch hot-swappable SATA/SAS HDD bay 54 (16TB-32TB)"
+  - name: DriveBay-55
+    position: "55"
+    description: "3.5-inch hot-swappable SATA/SAS HDD bay 55 (16TB-32TB)"
+  - name: DriveBay-56
+    position: "56"
+    description: "3.5-inch hot-swappable SATA/SAS HDD bay 56 (16TB-32TB)"
+  - name: DriveBay-57
+    position: "57"
+    description: "3.5-inch hot-swappable SATA/SAS HDD bay 57 (16TB-32TB)"
+  - name: DriveBay-58
+    position: "58"
+    description: "3.5-inch hot-swappable SATA/SAS HDD bay 58 (16TB-32TB)"
+  - name: DriveBay-59
+    position: "59"
+    description: "3.5-inch hot-swappable SATA/SAS HDD bay 59 (16TB-32TB)"
+  - name: DriveBay-60
+    position: "60"
+    description: "3.5-inch hot-swappable SATA/SAS HDD bay 60 (16TB-32TB)"
+  - name: DriveBay-61
+    position: "61"
+    description: "3.5-inch hot-swappable SATA/SAS HDD bay 61 (16TB-32TB)"
+  - name: DriveBay-62
+    position: "62"
+    description: "3.5-inch hot-swappable SATA/SAS HDD bay 62 (16TB-32TB)"
+  - name: DriveBay-63
+    position: "63"
+    description: "3.5-inch hot-swappable SATA/SAS HDD bay 63 (16TB-32TB)"
+  - name: DriveBay-64
+    position: "64"
+    description: "3.5-inch hot-swappable SATA/SAS HDD bay 64 (16TB-32TB)"
+  - name: DriveBay-65
+    position: "65"
+    description: "3.5-inch hot-swappable SATA/SAS HDD bay 65 (16TB-32TB)"
+  - name: DriveBay-66
+    position: "66"
+    description: "3.5-inch hot-swappable SATA/SAS HDD bay 66 (16TB-32TB)"
+  - name: DriveBay-67
+    position: "67"
+    description: "3.5-inch hot-swappable SATA/SAS HDD bay 67 (16TB-32TB)"
+  - name: DriveBay-68
+    position: "68"
+    description: "3.5-inch hot-swappable SATA/SAS HDD bay 68 (16TB-32TB)"
+  - name: DriveBay-69
+    position: "69"
+    description: "3.5-inch hot-swappable SATA/SAS HDD bay 69 (16TB-32TB)"
+  - name: DriveBay-70
+    position: "70"
+    description: "3.5-inch hot-swappable SATA/SAS HDD bay 70 (16TB-32TB)"
+  - name: DriveBay-71
+    position: "71"
+    description: "3.5-inch hot-swappable SATA/SAS HDD bay 71 (16TB-32TB)"
+  - name: DriveBay-72
+    position: "72"
+    description: "3.5-inch hot-swappable SATA/SAS HDD bay 72 (16TB-32TB)"
+  - name: DriveBay-73
+    position: "73"
+    description: "3.5-inch hot-swappable SATA/SAS HDD bay 73 (16TB-32TB)"
+  - name: DriveBay-74
+    position: "74"
+    description: "3.5-inch hot-swappable SATA/SAS HDD bay 74 (16TB-32TB)"
+  - name: DriveBay-75
+    position: "75"
+    description: "3.5-inch hot-swappable SATA/SAS HDD bay 75 (16TB-32TB)"
+  - name: DriveBay-76
+    position: "76"
+    description: "3.5-inch hot-swappable SATA/SAS HDD bay 76 (16TB-32TB)"
+  - name: DriveBay-77
+    position: "77"
+    description: "3.5-inch hot-swappable SATA/SAS HDD bay 77 (16TB-32TB)"
+  - name: DriveBay-78
+    position: "78"
+    description: "3.5-inch hot-swappable SATA/SAS HDD bay 78 (16TB-32TB)"
+  - name: DriveBay-79
+    position: "79"
+    description: "3.5-inch hot-swappable SATA/SAS HDD bay 79 (16TB-32TB)"
+  - name: DriveBay-80
+    position: "80"
+    description: "3.5-inch hot-swappable SATA/SAS HDD bay 80 (16TB-32TB)"
+  - name: DriveBay-81
+    position: "81"
+    description: "3.5-inch hot-swappable SATA/SAS HDD bay 81 (16TB-32TB)"
+  - name: DriveBay-82
+    position: "82"
+    description: "3.5-inch hot-swappable SATA/SAS HDD bay 82 (16TB-32TB)"
+  - name: DriveBay-83
+    position: "83"
+    description: "3.5-inch hot-swappable SATA/SAS HDD bay 83 (16TB-32TB)"
+  - name: DriveBay-84
+    position: "84"
+    description: "3.5-inch hot-swappable SATA/SAS HDD bay 84 (16TB-32TB)"
+  - name: DriveBay-85
+    position: "85"
+    description: "3.5-inch hot-swappable SATA/SAS HDD bay 85 (16TB-32TB)"
+  - name: DriveBay-86
+    position: "86"
+    description: "3.5-inch hot-swappable SATA/SAS HDD bay 86 (16TB-32TB)"
+  - name: DriveBay-87
+    position: "87"
+    description: "3.5-inch hot-swappable SATA/SAS HDD bay 87 (16TB-32TB)"
+  - name: DriveBay-88
+    position: "88"
+    description: "3.5-inch hot-swappable SATA/SAS HDD bay 88 (16TB-32TB)"
+  - name: DriveBay-89
+    position: "89"
+    description: "3.5-inch hot-swappable SATA/SAS HDD bay 89 (16TB-32TB)"
+  - name: DriveBay-90
+    position: "90"
+    description: "3.5-inch hot-swappable SATA/SAS HDD bay 90 (16TB-32TB)"
+  - name: DriveBay-91
+    position: "91"
+    description: "3.5-inch hot-swappable SATA/SAS HDD bay 91 (16TB-32TB)"
+  - name: DriveBay-92
+    position: "92"
+    description: "3.5-inch hot-swappable SATA/SAS HDD bay 92 (16TB-32TB)"
+  - name: DriveBay-93
+    position: "93"
+    description: "3.5-inch hot-swappable SATA/SAS HDD bay 93 (16TB-32TB)"
+  - name: DriveBay-94
+    position: "94"
+    description: "3.5-inch hot-swappable SATA/SAS HDD bay 94 (16TB-32TB)"
+  - name: DriveBay-95
+    position: "95"
+    description: "3.5-inch hot-swappable SATA/SAS HDD bay 95 (16TB-32TB)"
+  - name: DriveBay-96
+    position: "96"
+    description: "3.5-inch hot-swappable SATA/SAS HDD bay 96 (16TB-32TB)"
+  - name: DriveBay-97
+    position: "97"
+    description: "3.5-inch hot-swappable SATA/SAS HDD bay 97 (16TB-32TB)"
+  - name: DriveBay-98
+    position: "98"
+    description: "3.5-inch hot-swappable SATA/SAS HDD bay 98 (16TB-32TB)"
+  - name: DriveBay-99
+    position: "99"
+    description: "3.5-inch hot-swappable SATA/SAS HDD bay 99 (16TB-32TB)"
+  - name: DriveBay-100
+    position: "100"
+    description: "3.5-inch hot-swappable SATA/SAS HDD bay 100 (16TB-32TB)"
+  - name: DriveBay-101
+    position: "101"
+    description: "3.5-inch hot-swappable SATA/SAS HDD bay 101 (16TB-32TB)"
+  - name: Fan-1
+    position: "1"
+    description: "Hot-swappable main enclosure cooling fan module 1 (N+1 redundancy)"
+  - name: Fan-2
+    position: "2"
+    description: "Hot-swappable main enclosure cooling fan module 2 (N+1 redundancy)"
+  - name: Fan-3
+    position: "3"
+    description: "Hot-swappable main enclosure cooling fan module 3 (N+1 redundancy)"
+  - name: Fan-4
+    position: "4"
+    description: "Hot-swappable main enclosure cooling fan module 4 (N+1 redundancy)"
+  - name: IOM-A
+    position: A
+    description: "Hot-swappable 12Gb/s SAS-3/SATA I/O Module A (6x Mini-SAS HD + 1GbE OOB)"
+  - name: IOM-B
+    position: "B"
+    description: "Hot-swappable redundant 12Gb/s SAS-3/SATA I/O Module B (6x Mini-SAS HD + 1GbE OOB)"
+  - name: PSU-Bay-1
+    position: "1"
+    description: "Hot-swappable redundant PSU bay 1 (1600W 80+ Platinum AC)"
+  - name: PSU-Bay-2
+    position: "2"
+    description: "Hot-swappable redundant PSU bay 2 (1600W 80+ Platinum AC)"
+console-ports:
+  - name: IOM-A-Serial
+    type: rj-45
+    description: "IOM-A diagnostic serial console port"
+  - name: IOM-B-Serial
+    type: rj-45
+    description: "IOM-B diagnostic serial console port"
+power-ports:
+  - name: PSU-1
+    type: iec-60320-c14
+    maximum_draw: 1600
+    allocated_draw: 1100
+    description: "Primary 1600W 80+ Platinum AC power supply input 1 (200-240 VAC)"
+  - name: PSU-2
+    type: iec-60320-c14
+    maximum_draw: 1600
+    allocated_draw: 1100
+    description: "Redundant 1600W 80+ Platinum AC power supply input 2 (200-240 VAC)"
+interfaces:
+  - name: MGMT-OOB-A
+    type: 1000base-t
+    mgmt_only: true
+    description: "IOM-A RJ45 1GbE SES/Redfish out-of-band management port"
+  - name: MGMT-OOB-B
+    type: 1000base-t
+    mgmt_only: true
+    description: "IOM-B RJ45 1GbE SES/Redfish out-of-band management port"
+  - name: IOM-A-SAS-1
+    type: other
+    description: "IOM-A 12Gb/s Mini-SAS HD (SFF-8644) Host/Expansion Port 1"
+  - name: IOM-A-SAS-2
+    type: other
+    description: "IOM-A 12Gb/s Mini-SAS HD (SFF-8644) Host/Expansion Port 2"
+  - name: IOM-A-SAS-3
+    type: other
+    description: "IOM-A 12Gb/s Mini-SAS HD (SFF-8644) Host/Expansion Port 3"
+  - name: IOM-A-SAS-4
+    type: other
+    description: "IOM-A 12Gb/s Mini-SAS HD (SFF-8644) Host/Expansion Port 4"
+  - name: IOM-A-SAS-5
+    type: other
+    description: "IOM-A 12Gb/s Mini-SAS HD (SFF-8644) Host/Expansion Port 5"
+  - name: IOM-A-SAS-6
+    type: other
+    description: "IOM-A 12Gb/s Mini-SAS HD (SFF-8644) Host/Expansion Port 6"
+  - name: IOM-B-SAS-1
+    type: other
+    description: "IOM-B 12Gb/s Mini-SAS HD (SFF-8644) Host/Expansion Port 1"
+  - name: IOM-B-SAS-2
+    type: other
+    description: "IOM-B 12Gb/s Mini-SAS HD (SFF-8644) Host/Expansion Port 2"
+  - name: IOM-B-SAS-3
+    type: other
+    description: "IOM-B 12Gb/s Mini-SAS HD (SFF-8644) Host/Expansion Port 3"
+  - name: IOM-B-SAS-4
+    type: other
+    description: "IOM-B 12Gb/s Mini-SAS HD (SFF-8644) Host/Expansion Port 4"
+  - name: IOM-B-SAS-5
+    type: other
+    description: "IOM-B 12Gb/s Mini-SAS HD (SFF-8644) Host/Expansion Port 5"
+  - name: IOM-B-SAS-6
+    type: other
+    description: "IOM-B 12Gb/s Mini-SAS HD (SFF-8644) Host/Expansion Port 6"

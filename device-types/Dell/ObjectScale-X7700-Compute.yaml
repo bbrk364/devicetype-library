@@ -1,0 +1,140 @@
+---
+manufacturer: Dell
+model: ObjectScale X7700 Compute (1U)
+part_number: X7700-Compute-1U
+slug: dell-objectscale-x7700-compute-1u
+airflow: front-to-rear
+subdevice_role: parent
+cooling_method: air
+description: 'ObjectScale X7700 1U AMD Compute Server (Disaggregated Gen4.4 Object Storage Compute Tier, 4x100GbE QSFP28 [2xFE + 2xBE], 4x12Gb/s Mini-SAS HD HBA Ports, 6xDrive Bays)'
+front_image: false
+rear_image: false
+u_height: 1
+is_full_depth: true
+weight: 19.5
+weight_unit: kg
+custom_fields:
+  dimensions: '1U / 1RU (~42.8 mm / 1.69 in H x ~482.0 mm / 18.98 in W w/ ears x ~772-809 mm / 30.4-31.85 in D; 19.5 kg / 43.0 lb est. w/ drives/PSUs; verify exact BOM)'
+  pcie_slots: '3x PCIe Gen5 x16 low-profile slots + 1x OCP 3.0 mezzanine bay; populated w/ 2x 100GbE QSFP28 Front-End + 2x 100GbE QSFP28 Back-End + 4x 12Gb/s Mini-SAS HD (SFF-8644) HBA ports + 2x 1GbE LOM + 1x 1GbE iDRAC'
+  airflow: 'front-to-rear'
+  cooling_method: 'Air Cooling (Hot-Swappable Dual-Rotor Chassis Fans, N+1 Redundancy)'
+  cpu: 'AMD EPYC server processor (1U AMD-based compute server; verify exact EPYC model & core count per Dell BOM)'
+  ram: 'DDR5 ECC RDIMM (256 GB - 512 GB typical; verify exact DIMM population per Dell BOM)'
+  storage: '2x rear 2.5-in hot-swappable NVMe/SAS boot/metadata SSD bays + 4x 2.5-in local drive bays + 12Gb/s SAS HBA to 4U 102-bay X7700 enclosure'
+  fan_tray: '6x internal hot-swappable dual-rotor cooling fan modules (Fan-1 through Fan-6, N+1 redundancy)'
+  global_power_consumption: 'Dual 1400 W Mixed-Mode AC PSUs (100-240 VAC, 1+1 redundancy; ~650 W typical operating budget; verify exact rating per BOM)'
+  datasheet_hardware_reference: https://www.dell.com/support/kbdoc/en-us/000311136/dell-objectscale-hardware-documentation-infohub
+comments: |
+  **Dell ObjectScale X7700 — 1U Compute Server Hardware Verification & Technical Guide Notes:**
+
+  - **Datasheet / Hardware Reference:**
+    - [Dell ObjectScale Hardware Documentation Info Hub (KB 000311136)](https://www.dell.com/support/kbdoc/en-us/000311136/dell-objectscale-hardware-documentation-infohub)
+    - [Dell ObjectScale Overview and Architecture (ObjectScale 4.4 / X7700)](https://www.dell.com/en-us/infohub/articles/dell-objectscale-overview-and-architecture-1)
+    - [Activate More Data. Spend Less. (Dell ObjectScale X7700)](https://www.dell.com/en-us/blog/activate-more-data-spend-less)
+  - **Architecture:** Disaggregated **1U AMD-based compute server** paired with a **4U 102-bay storage enclosure** (`X7700S` single-node or `X7700D` dual-node topology).
+  - **Networking & SAS Connectivity:** **100GbE** front-end networking (`FE-100GbE-1`, `FE-100GbE-2`) and **100GbE** back-end inter-node replication (`BE-100GbE-1`, `BE-100GbE-2`), dual-path **12Gb/s Mini-SAS HD (`SFF-8644`)** host connections to the 4U enclosure IOMs, **2 × 1GbE** onboard LOM, and dedicated **1GbE** out-of-band management (`iDRAC-OOB`).
+module-bays:
+  - name: LocalDriveBay-0
+    position: "0"
+    description: "2.5-inch hot-swappable local drive bay 0"
+  - name: LocalDriveBay-1
+    position: "1"
+    description: "2.5-inch hot-swappable local drive bay 1"
+  - name: LocalDriveBay-2
+    position: "2"
+    description: "2.5-inch hot-swappable local drive bay 2"
+  - name: LocalDriveBay-3
+    position: "3"
+    description: "2.5-inch hot-swappable local drive bay 3"
+  - name: BootBay-0
+    position: "0"
+    description: "Rear 2.5-inch hot-swappable NVMe/SAS OS boot & metadata SSD bay 0"
+  - name: BootBay-1
+    position: "1"
+    description: "Rear 2.5-inch hot-swappable NVMe/SAS OS boot & metadata SSD bay 1"
+  - name: Fan-1
+    position: "1"
+    description: "Hot-swappable dual-rotor cooling fan module 1 (N+1 redundancy)"
+  - name: Fan-2
+    position: "2"
+    description: "Hot-swappable dual-rotor cooling fan module 2 (N+1 redundancy)"
+  - name: Fan-3
+    position: "3"
+    description: "Hot-swappable dual-rotor cooling fan module 3 (N+1 redundancy)"
+  - name: Fan-4
+    position: "4"
+    description: "Hot-swappable dual-rotor cooling fan module 4 (N+1 redundancy)"
+  - name: Fan-5
+    position: "5"
+    description: "Hot-swappable dual-rotor cooling fan module 5 (N+1 redundancy)"
+  - name: Fan-6
+    position: "6"
+    description: "Hot-swappable dual-rotor cooling fan module 6 (N+1 redundancy)"
+  - name: PSU-Bay-1
+    position: "1"
+    description: "Hot-swappable redundant PSU bay 1 (1400W Mixed-Mode AC)"
+  - name: PSU-Bay-2
+    position: "2"
+    description: "Hot-swappable redundant PSU bay 2 (1400W Mixed-Mode AC)"
+  - name: OCP-Bay-1
+    position: "1"
+    description: "OCP 3.0 mezzanine network adapter bay"
+  - name: PCIe-Slot-1
+    position: "1"
+    description: "PCIe Gen5 x16 low-profile expansion slot 1"
+  - name: PCIe-Slot-2
+    position: "2"
+    description: "PCIe Gen5 x16 low-profile expansion slot 2"
+  - name: PCIe-Slot-3
+    position: "3"
+    description: "PCIe Gen5 x16 low-profile expansion slot 3"
+console-ports:
+  - name: iDRAC-Serial
+    type: rj-45
+    description: "Rear serial / iDRAC console management port"
+power-ports:
+  - name: PSU-1
+    type: iec-60320-c14
+    maximum_draw: 1400
+    allocated_draw: 650
+    description: "Primary 1400W Mixed-Mode AC power supply input 1 (100-240 VAC)"
+  - name: PSU-2
+    type: iec-60320-c14
+    maximum_draw: 1400
+    allocated_draw: 650
+    description: "Redundant 1400W Mixed-Mode AC power supply input 2 (100-240 VAC)"
+interfaces:
+  - name: iDRAC-OOB
+    type: 1000base-t
+    mgmt_only: true
+    description: "Dedicated RJ45 1GbE iDRAC out-of-band management port"
+  - name: LOM-1GbE-1
+    type: 1000base-t
+    description: "Onboard LOM Port 1 (1000Base-T RJ45)"
+  - name: LOM-1GbE-2
+    type: 1000base-t
+    description: "Onboard LOM Port 2 (1000Base-T RJ45)"
+  - name: FE-100GbE-1
+    type: 100gbase-x-qsfp28
+    description: "Front-End Client/S3 Network Port 1 (100GbE QSFP28)"
+  - name: FE-100GbE-2
+    type: 100gbase-x-qsfp28
+    description: "Front-End Client/S3 Network Port 2 (100GbE QSFP28)"
+  - name: BE-100GbE-1
+    type: 100gbase-x-qsfp28
+    description: "Back-End Inter-Node Replication/Storage Port 1 (100GbE QSFP28)"
+  - name: BE-100GbE-2
+    type: 100gbase-x-qsfp28
+    description: "Back-End Inter-Node Replication/Storage Port 2 (100GbE QSFP28)"
+  - name: SAS-HBA-A1
+    type: other
+    description: "12Gb/s Mini-SAS HD (SFF-8644) Port A1 to 4U Enclosure IOM-A"
+  - name: SAS-HBA-A2
+    type: other
+    description: "12Gb/s Mini-SAS HD (SFF-8644) Port A2 to 4U Enclosure IOM-A"
+  - name: SAS-HBA-B1
+    type: other
+    description: "12Gb/s Mini-SAS HD (SFF-8644) Port B1 to 4U Enclosure IOM-B"
+  - name: SAS-HBA-B2
+    type: other
+    description: "12Gb/s Mini-SAS HD (SFF-8644) Port B2 to 4U Enclosure IOM-B"

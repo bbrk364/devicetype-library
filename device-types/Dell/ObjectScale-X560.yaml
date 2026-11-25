@@ -1,0 +1,196 @@
+---
+manufacturer: Dell
+model: ObjectScale X560
+part_number: E93S
+slug: dell-objectscale-x560
+airflow: front-to-rear
+subdevice_role: parent
+cooling_method: air
+description: 'ObjectScale X560, Dell 2U Gen4 Object Storage Node (PowerEdge R760xd2, 24x3.5-in HDD Bays + 2x Rear 2.5-in Boot/Metadata Bays, 56GB DDR5, 4x25GbE SFP28 [2xFE + 2xBE], 2x1GbE LOM)'
+front_image: false
+rear_image: false
+u_height: 2
+is_full_depth: true
+weight: 40.18
+weight_unit: kg
+custom_fields:
+  dimensions: '2U / 2RU (86.8 mm / 3.42 in H x 481.6 mm / 18.96 in W w/ ears [448.0 mm / 17.64 in chassis] x 872.74 mm / 34.36 in D w/ bezel & PSU handle [837.0 mm / 32.95 in ear-to-PSU]; 40.18 kg / 88.6 lb max 24-drive ObjectScale node)'
+  pcie_slots: '5x PCIe Gen4/Gen5 slots (Slots 1,4,5 Half-Length Low-Profile x16; Slots 2,3 Half-Length Full-Height x16) + 1x OCP 3.0 mezzanine bay; populated w/ 2x 25GbE SFP28 Front-End + 2x 25GbE SFP28 Back-End + 2x 1GbE LOM + 1x 1GbE iDRAC9'
+  airflow: 'front-to-rear'
+  cooling_method: 'Air Cooling (6x Internal Hot-Swappable Cooling Fans, N+1 Redundancy)'
+  cpu: 'Dual 4th/5th Gen Intel Xeon Scalable processors (PowerEdge R760xd2 compute module; verify exact Xeon SKU per BOM)'
+  ram: '256 GB DDR5 ECC RDIMM (16x 288-pin DIMM slots, 4800-5600 MT/s)'
+  storage: '24x 3.5-in hot-swappable SAS/SATA HDD bays (6, 12, or 24 populated w/ 2TB-24TB drives, up to 576 TB raw) + 2x rear 2.5-in boot/metadata SSD bays + PERC controller'
+  fan_tray: '6x internal hot-swappable chassis cooling fans (Fan-1 through Fan-6, N+1 redundancy)'
+  global_power_consumption: 'Dual 1400 W Mixed-Mode AC PSUs (100-240 VAC, 1+1 redundancy; 1100W/1800W AC & -48 VDC R760xd2 options available; ~750 W typical operating budget)'
+  datasheet_hardware_reference: https://www.dell.com/support/kbdoc/en-vn/000311136/dell-objectscale-hardware-documentation-infohub
+comments: |
+  **Dell ObjectScale X560 (PowerEdge R760xd2 Platform, Regulatory Model E93S / E93S001) Hardware Verification & Technical Guide Notes:**
+
+  - **Datasheet / Hardware Reference:**
+    - [Dell ObjectScale Hardware Documentation Info Hub](https://www.dell.com/support/kbdoc/en-vn/000311136/dell-objectscale-hardware-documentation-infohub)
+    - [Dell ObjectScale X560 Regulatory & Environmental Datasheet (E93S / E93S001)](https://www.dell.com/support/product-details/en-ae/product/objectscale-x560/resources/regulatory)
+    - [Dell PowerEdge R760xd2 Installation and Service Manual](https://www.dell.com/support/manuals/en-us/poweredge-r760xd2/r760xd2_ism/)
+  - **Part Numbers & SKUs:** Regulatory Model **E93S** / **E93S001**; sample Dell order SKU `210-BQRC` (exact SKU varies by 6/12/24 drive count, 2TB–24TB HDD capacity, and factory rack vs. field installation).
+  - **Dimensions & Weight:** **2U** (`2RU`) rack chassis; **86.8 mm (3.42 in)** H × **481.6 mm (18.96 in)** W with rack ears (`448.0 mm / 17.64 in` storage module width) × **872.74 mm (34.36 in)** D including bezel and PSU handles (`837.0 mm / 32.95 in` ear to rear wall). Max weight **40.18 kg (88.6 lb)** for a 24-drive ObjectScale X560 node (`23.72 kg / 52.29 lb` empty chassis without drives/PSUs).
+  - **CPU, RAM, Expanded Drive Bays & Cooling Fans:** Dual **Intel Xeon Scalable** processors (4th/5th Gen), **256 GB DDR5** ECC memory (`16` DIMM slots), **24 × 3.5-inch hot-swappable SAS/SATA HDD bays** (`DriveBay-0` through `DriveBay-23`, supporting `6`, `12`, or `24` populated `2 TB`–`24 TB` HDDs), **2 × rear 2.5-inch hot-swappable NVMe/SAS boot & metadata SSD bays** (`RearBootBay-0`, `RearBootBay-1`), and **6 × internal hot-swappable high-performance cooling fans** (`Fan-1` through `Fan-6`, `N+1` redundancy).
+  - **Networking & Management:** **2 × 25GbE SFP28** Front-End client/S3 ports (`FE-25GbE-1`, `FE-25GbE-2`), **2 × 25GbE SFP28** Back-End replication/storage ports (`BE-25GbE-1`, `BE-25GbE-2`), **2 × 1GbE RJ45** onboard LOM ports (`LOM-1GbE-1`, `LOM-1GbE-2`), and **1 × 1GbE RJ45** dedicated **iDRAC9** out-of-band management port (`iDRAC-OOB`).
+  - **Power Supplies:** Dual (`1+1` redundant) hot-swappable **1400 W Mixed-Mode AC** (`100–240 VAC`, IEC C14 inlet) PSUs (`maximum_draw: 1400 W`, `allocated_draw: 750 W`).
+module-bays:
+  - name: DriveBay-0
+    position: "0"
+    description: "3.5-inch hot-swappable SAS/SATA HDD bay 0 (2TB-24TB)"
+  - name: DriveBay-1
+    position: "1"
+    description: "3.5-inch hot-swappable SAS/SATA HDD bay 1 (2TB-24TB)"
+  - name: DriveBay-2
+    position: "2"
+    description: "3.5-inch hot-swappable SAS/SATA HDD bay 2 (2TB-24TB)"
+  - name: DriveBay-3
+    position: "3"
+    description: "3.5-inch hot-swappable SAS/SATA HDD bay 3 (2TB-24TB)"
+  - name: DriveBay-4
+    position: "4"
+    description: "3.5-inch hot-swappable SAS/SATA HDD bay 4 (2TB-24TB)"
+  - name: DriveBay-5
+    position: "5"
+    description: "3.5-inch hot-swappable SAS/SATA HDD bay 5 (2TB-24TB)"
+  - name: DriveBay-6
+    position: "6"
+    description: "3.5-inch hot-swappable SAS/SATA HDD bay 6 (2TB-24TB)"
+  - name: DriveBay-7
+    position: "7"
+    description: "3.5-inch hot-swappable SAS/SATA HDD bay 7 (2TB-24TB)"
+  - name: DriveBay-8
+    position: "8"
+    description: "3.5-inch hot-swappable SAS/SATA HDD bay 8 (2TB-24TB)"
+  - name: DriveBay-9
+    position: "9"
+    description: "3.5-inch hot-swappable SAS/SATA HDD bay 9 (2TB-24TB)"
+  - name: DriveBay-10
+    position: "10"
+    description: "3.5-inch hot-swappable SAS/SATA HDD bay 10 (2TB-24TB)"
+  - name: DriveBay-11
+    position: "11"
+    description: "3.5-inch hot-swappable SAS/SATA HDD bay 11 (2TB-24TB)"
+  - name: DriveBay-12
+    position: "12"
+    description: "3.5-inch hot-swappable SAS/SATA HDD bay 12 (2TB-24TB)"
+  - name: DriveBay-13
+    position: "13"
+    description: "3.5-inch hot-swappable SAS/SATA HDD bay 13 (2TB-24TB)"
+  - name: DriveBay-14
+    position: "14"
+    description: "3.5-inch hot-swappable SAS/SATA HDD bay 14 (2TB-24TB)"
+  - name: DriveBay-15
+    position: "15"
+    description: "3.5-inch hot-swappable SAS/SATA HDD bay 15 (2TB-24TB)"
+  - name: DriveBay-16
+    position: "16"
+    description: "3.5-inch hot-swappable SAS/SATA HDD bay 16 (2TB-24TB)"
+  - name: DriveBay-17
+    position: "17"
+    description: "3.5-inch hot-swappable SAS/SATA HDD bay 17 (2TB-24TB)"
+  - name: DriveBay-18
+    position: "18"
+    description: "3.5-inch hot-swappable SAS/SATA HDD bay 18 (2TB-24TB)"
+  - name: DriveBay-19
+    position: "19"
+    description: "3.5-inch hot-swappable SAS/SATA HDD bay 19 (2TB-24TB)"
+  - name: DriveBay-20
+    position: "20"
+    description: "3.5-inch hot-swappable SAS/SATA HDD bay 20 (2TB-24TB)"
+  - name: DriveBay-21
+    position: "21"
+    description: "3.5-inch hot-swappable SAS/SATA HDD bay 21 (2TB-24TB)"
+  - name: DriveBay-22
+    position: "22"
+    description: "3.5-inch hot-swappable SAS/SATA HDD bay 22 (2TB-24TB)"
+  - name: DriveBay-23
+    position: "23"
+    description: "3.5-inch hot-swappable SAS/SATA HDD bay 23 (2TB-24TB)"
+  - name: RearBootBay-0
+    position: "0"
+    description: "Rear 2.5-inch hot-swappable NVMe/SAS OS boot & metadata SSD bay 0"
+  - name: RearBootBay-1
+    position: "1"
+    description: "Rear 2.5-inch hot-swappable NVMe/SAS OS boot & metadata SSD bay 1"
+  - name: Fan-1
+    position: "1"
+    description: "Hot-swappable internal high-performance cooling fan 1 (N+1 redundancy)"
+  - name: Fan-2
+    position: "2"
+    description: "Hot-swappable internal high-performance cooling fan 2 (N+1 redundancy)"
+  - name: Fan-3
+    position: "3"
+    description: "Hot-swappable internal high-performance cooling fan 3 (N+1 redundancy)"
+  - name: Fan-4
+    position: "4"
+    description: "Hot-swappable internal high-performance cooling fan 4 (N+1 redundancy)"
+  - name: Fan-5
+    position: "5"
+    description: "Hot-swappable internal high-performance cooling fan 5 (N+1 redundancy)"
+  - name: Fan-6
+    position: "6"
+    description: "Hot-swappable internal high-performance cooling fan 6 (N+1 redundancy)"
+  - name: PSU-Bay-1
+    position: "1"
+    description: "Hot-swappable 60mm redundant PSU bay 1 (1400W Mixed-Mode AC)"
+  - name: PSU-Bay-2
+    position: "2"
+    description: "Hot-swappable 60mm redundant PSU bay 2 (1400W Mixed-Mode AC)"
+  - name: OCP-Bay-1
+    position: "1"
+    description: "OCP 3.0 mezzanine network adapter bay"
+  - name: PCIe-Slot-1
+    position: "1"
+    description: "PCIe Gen4/Gen5 Slot 1 (Half-Length, Low-Profile, x16)"
+  - name: PCIe-Slot-2
+    position: "2"
+    description: "PCIe Gen4/Gen5 Slot 2 (Half-Length, Full-Height, x16)"
+  - name: PCIe-Slot-3
+    position: "3"
+    description: "PCIe Gen4/Gen5 Slot 3 (Half-Length, Full-Height, x16)"
+  - name: PCIe-Slot-4
+    position: "4"
+    description: "PCIe Gen4/Gen5 Slot 4 (Half-Length, Low-Profile, x16)"
+  - name: PCIe-Slot-5
+    position: "5"
+    description: "PCIe Gen4/Gen5 Slot 5 (Half-Length, Low-Profile, x16)"
+console-ports:
+  - name: iDRAC-Serial
+    type: rj-45
+    description: "Rear serial / iDRAC console management port"
+power-ports:
+  - name: PSU-1
+    type: iec-60320-c14
+    maximum_draw: 1400
+    allocated_draw: 750
+    description: "Primary 1400W Mixed-Mode AC power supply input 1 (100-240 VAC)"
+  - name: PSU-2
+    type: iec-60320-c14
+    maximum_draw: 1400
+    allocated_draw: 750
+    description: "Redundant 1400W Mixed-Mode AC power supply input 2 (100-240 VAC)"
+interfaces:
+  - name: iDRAC-OOB
+    type: 1000base-t
+    mgmt_only: true
+    description: "Dedicated RJ45 1GbE iDRAC9 out-of-band management port"
+  - name: LOM-1GbE-1
+    type: 1000base-t
+    description: "Onboard LOM Port 1 (1000Base-T RJ45)"
+  - name: LOM-1GbE-2
+    type: 1000base-t
+    description: "Onboard LOM Port 2 (1000Base-T RJ45)"
+  - name: FE-25GbE-1
+    type: 25gbase-x-sfp28
+    description: "Front-End Client/S3 Network Port 1 (25GbE SFP28)"
+  - name: FE-25GbE-2
+    type: 25gbase-x-sfp28
+    description: "Front-End Client/S3 Network Port 2 (25GbE SFP28)"
+  - name: BE-25GbE-1
+    type: 25gbase-x-sfp28
+    description: "Back-End Inter-Node Replication/Storage Port 1 (25GbE SFP28)"
+  - name: BE-25GbE-2
+    type: 25gbase-x-sfp28
