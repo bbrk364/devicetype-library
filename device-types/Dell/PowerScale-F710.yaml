@@ -1,45 +1,130 @@
 ---
 manufacturer: Dell
 model: PowerScale F710
+part_number: PowerScale F710
 slug: dell-powerscale-f710
-comments: |
-  [Dell PowerScale F710 Specification Sheet](https://www.delltechnologies.com/asset/en-us/products/storage/technical-support/h15963-ss-powerscale-all-flash-nodes.pdf)
-  [Dell PowerScale All-Flash F710 Overview](https://infohub.delltechnologies.com/en-us/l/powerscale-all-flash-f210-f710-f910/overview-5806/)
-description: All-Flash NAS Platform
-u_height: 1
-is_full_depth: true
+subdevice_role: parent
 airflow: front-to-rear
+description: 'PowerScale F710, Dell 1U All-NVMe Scale-Out NAS Node (2x Intel Xeon 6442Y 24 @2.6 GHz, 512GB DDR5 + 32GB SDPM, 10x2.5" NVMe bays / up to 1.2PB raw, 2x100/25GbE FE + 2x100GbE BE)'
 front_image: true
 rear_image: true
-weight: 22.5
-weight_unit: kg
+u_height: 1
+is_full_depth: true
+weight: 49.6
+weight_unit: lb
+custom_fields:
+  dimensions: '1U (42.8 mm / 1.68 in H x 482.0 mm / 18.97 in W x 822.88 mm / 32.39 in D w/ bezel; 22.5 kg / 49.6 lb)'
+  airflow_direction: 'front-to-rear (ASHRAE A3 compliant)'
+  cooling_method: 'Air Cooling (hot-swappable chassis cooling fans and airflow ducting)'
+  cpu: '2x Intel Xeon Gold 6442Y (Sapphire Rapids, dual-socket, 24 cores/CPU / 48 cores total @ 2.6 GHz per node)'
+  pcie: 'PCIe Gen5/Gen4 riser slots: Front-End dual-port 100GbE (QSFP+/QSFP28) or 25GbE (SFP+/SFP28) + Back-End dual-port 100GbE (QSFP+/QSFP28) + 1GbE LOM & iDRAC'
+  ram: '512 GB DDR5 ECC RDIMM (16x 32 GB Dual-Rank) + 1x 32 GB SDPM journal module'
+  storage: '10x 2.5" NVMe SSD bays per node (3.84/7.68 TB TLC or 15.36/30.72 TB QLC; Non-SED, SED-FIPS, SED-Non-FIPS; 38 TB to 1.2 PB raw per node; 3 to 252 nodes / 115 TB to 307 PB raw per cluster)'
+  power_supply: '2x hot-swap redundant 1400W AC PSUs (100-240 VAC, 50/60 Hz, 12 A - 8 A)'
+  global_power_consumption: 'Max per node (200-240 VAC): 769 W @ 25C (2,622 BTU/hr typical) and 887 W @ 35C (3,025 BTU/hr typical)'
+  datasheet_hardware_reference: https://aistorage.pny.eu/wp-content/uploads/2025/06/h15963-ss-powerscale-all-flash-nodes-spec-sheets-pny-webonly.pdf
+comments: |
+  **Dell PowerScale F710 Verified Hardware Specifications, Spec Sheet & Technical Guide Notes:**
+
+  - **Datasheet / Hardware Reference:**
+    - [Dell PowerScale All-Flash Nodes Specification Sheet](https://aistorage.pny.eu/wp-content/uploads/2025/06/h15963-ss-powerscale-all-flash-nodes-spec-sheets-pny-webonly.pdf)
+    - [Dell PowerScale F710 All-Flash NAS Platforms](https://www.dell.com/en-in/shop/ipovw/powerscale-f710)
+    - [Dell PowerScale All-Flash F210, F710 & F910 Technical Overview](https://www.dell.com/en-us/infohub/articles/powerscale-all-flash-f210-f710-f910)
+  - **Dimensions & Weight:** **1U** rack node (`PowerEdge R660`-based chassis); **42.8 mm (1.68 in)** height × **482.0 mm (18.97 in)** width × **822.88 mm (32.39 in)** depth with bezel; weight **22.5 kg (49.6 lb)**.
+  - **Airflow & Cooling Method:** **`front-to-rear`** airflow with **Air Cooling** using hot-swappable chassis cooling fans and airflow ducting (`ASHRAE A3` compliant operating environment).
+  - **CPU:** **Dual-socket Intel Xeon Scalable** (`Sapphire Rapids`, `2x Intel Xeon Gold 6442Y` @ `2.6 GHz`, **24 cores** per processor / **48 cores** total per node).
+  - **PCIe Slots & Networking:**
+    - **PCIe Gen5/Gen4** riser slot architecture supporting dedicated **Front-End** and **Back-End (Infrastructure)** network adapters:
+    - **Front-End Networking:** Dual-port **100 GbE** (`QSFP+/QSFP28`) or dual-port **25 GbE** (`SFP+/SFP28`, supporting `10G` or `25G`) per node.
+    - **Back-End / Infrastructure Networking:** Dual-port **100 GbE** NIC (`QSFP+/QSFP28`, supporting `40G` or `100G`) per node.
+    - **Management:** **1 GbE LOM** (LAN on Motherboard) + dedicated **iDRAC** out-of-band management port.
+  - **RAM & Journal:** **512 GB DDR5 ECC RDIMM** (`16 × 32 GB` Dual-Rank DDR5 RDIMMs) + **1x 32 GB SDPM** (Software Defined Persistent Memory) journal module.
+  - **Storage & Cluster Scale:** **10 × 2.5-inch NVMe SSD bays** per 1U node supporting `3.84 TB` TLC, `7.68 TB` TLC, `15.36 TB` QLC, and `30.72 TB` QLC NVMe SSDs (Non-SED, SED-FIPS, and SED-Non-FIPS). Raw node capacity scales from **38 TB to 1.2 PB** across **3 to 252 nodes** (**115 TB to 307 PB** raw per cluster; `OneFS 9.2.1+`).
+  - **Power Supply & Global Power Consumption:** Dual hot-swap redundant **1400 W** PSUs (`100–240 VAC`, `50/60 Hz`, `12 A – 8 A`). Max power consumption (`200–240 VAC` per node): **769 W** at `25°C` (`2,622 BTU/hr` typical) and **887 W** at `35°C` (`3,025 BTU/hr` typical).
 console-ports:
-  - name: Console
-    type: de-9
-module-bays:
-  - name: PSU-1
-    position: '1'
-  - name: PSU-2
-    position: '2'
+  - name: Front-iDRAC-Direct
+    type: usb-micro-ab
+    description: "Front 1x iDRAC Direct (Micro-AB USB) port"
+  - name: Front-USB-2.0
+    type: usb-a
+    description: "Front 1x USB 2.0 Type-A port"
+  - name: Rear-USB-2.0
+    type: usb-a
+    description: "Rear 1x USB 2.0 Type-A port"
+  - name: Rear-USB-3.0
+    type: usb-a
+    description: "Rear 1x USB 3.0 Type-A port"
+  - name: Rear-VGA
+    type: other
+    description: "Rear 1x VGA video console port"
+  - name: Rear-Serial
+    type: usb-micro-ab
+    description: "Rear serial console port"
+power-ports:
+  - name: PSU1
+    type: iec-60320-c14
+    maximum_draw: 1400
+    allocated_draw: 887
+    description: "Hot-plug redundant PSU 1 (1400W,100-240 VAC;887W max@35C)"
+  - name: PSU2
+    type: iec-60320-c14
+    maximum_draw: 1400
+    allocated_draw: 887
+    description: "Hot-plug redundant PSU 2 (1400W,100-240VAC; 887W max@35C)"
 interfaces:
-  - name: mgmt-1
+  - name: LOM1
+    type: 1000base-t
+    description: "Embedded 1GbE LOM port 1"
+  - name: LOM2
+    type: 1000base-t
+    description: "Embedded 1GbE LOM port 2"
+  - name: iDRAC
     type: 1000base-t
     mgmt_only: true
-  - name: mgmt-2
-    type: 1000base-t
-    mgmt_only: true
-  - name: idrac-1
-    type: 1000base-t
-    mgmt_only: true
-  - name: 100gige-front-end-1
-    type: 100gbase-x-qsfp28
-    description: Front End Interface (Front End Networking)
-  - name: 100gige-front-end-2
-    type: 100gbase-x-qsfp28
-    description: Front End Interface (Front End Networking)
-  - name: 100gige-back-end-1
-    type: 100gbase-x-qsfp28
-    description: Backend Interface (Infrastructure Networking)
-  - name: 100gige-back-end-2
-    type: 100gbase-x-qsfp28
-    description: Backend Interface (Infrastructure Networking)
+    description: "Dedicated rear 1GbE iDRAC out-of-band management port"
+module-bays:
+  - name: FE-NIC-Slot
+    position: '1'
+    label: Front-End PCIe NIC Slot (Dual-Port 100GbE or 25GbE)
+  - name: BE-NIC-Slot
+    position: '2'
+    label: Back-End Infrastructure PCIe NIC Slot (Dual-Port 100GbE)
+  - name: PCIe-Slot-3
+    position: '3'
+    label: Riser PCIe Gen5/Gen4 Expansion Slot 3
+  - name: PCIe-Slot-4
+    position: '4'
+    label: Riser PCIe Gen5/Gen4 Expansion Slot 4
+  - name: SDPM-Journal
+    position: '1'
+    label: 32GB SDPM Journal Module
+  - name: Drive-0
+    position: '0'
+    label: Front 2.5-inch NVMe Bay 0
+  - name: Drive-1
+    position: '1'
+    label: Front 2.5-inch NVMe Bay 1
+  - name: Drive-2
+    position: '2'
+    label: Front 2.5-inch NVMe Bay 2
+  - name: Drive-3
+    position: '3'
+    label: Front 2.5-inch NVMe Bay 3
+  - name: Drive-4
+    position: '4'
+    label: Front 2.5-inch NVMe Bay 4
+  - name: Drive-5
+    position: '5'
+    label: Front 2.5-inch NVMe Bay 5
+  - name: Drive-6
+    position: '6'
+    label: Front 2.5-inch NVMe Bay 6
+  - name: Drive-7
+    position: '7'
+    label: Front 2.5-inch NVMe Bay 7
+  - name: Drive-8
+    position: '8'
+    label: Front 2.5-inch NVMe Bay 8
+  - name: Drive-9
+    position: '9'
+    label: Front 2.5-inch NVMe Bay 9

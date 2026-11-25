@@ -1,0 +1,112 @@
+---
+manufacturer: Dell
+model: PowerScale F210
+part_number: PowerScale F210
+slug: dell-powerscale-f210
+subdevice_role: parent
+airflow: front-to-rear
+description: 'PowerScale F210, Dell 1U All-NVMe Scale-Out NAS Node (Intel Xeon Silver 4410Y 12C@2.0 GHz, 128GB DDR5 + 3 GB SDPM, 4x2.5" NVMe bays / up to 61TB raw, 2x100/25GbE FE + 2x100/25GbE BE)'
+front_image: false
+rear_image: false
+u_height: 1
+is_full_depth: true
+weight: 44.8
+weight_unit: lb
+custom_fields:
+  dimensions: '1U (42.8 mm / 1.68 in H x 482.0 mm / 18.97 in W x 822.88 mm / 32.39 in D w/ bezel; 20.3 kg / 44.8 lb)'
+  airflow_direction: 'front-to-rear'
+  cooling_method: 'Air Cooling (hot-swappable chassis cooling fans and airflow ducting)'
+  cpu: 'Single-socket Intel Xeon Silver 4410Y (Sapphire Rapids, 12 cores @ 2.0 GHz per node)'
+  pcie: 'PCIe Gen5/Gen4 riser slots: Front-End dual-port 100GbE (ConnectX-6 Dx Gen4 x16, QSFP+/QSFP28) or 25GbE (ConnectX-6 Lx Gen3/Gen4 x8, SFP+/SFP28) + Back-End dual-port 100GbE or 25GbE + 1GbE LOM & iDRAC'
+  ram: '128 GB DDR5 ECC RDIMM (8x 16 GB Dual-Rank) + 1x 32 GB SDPM journal module'
+  storage: '4x 2.5" NVMe SSD bays per node (960GB/1.92/3.84/7.68 TB TLC or 15.36 TB QLC; Non-SED, SED-FIPS, SED-Non-FIPS; 7.7 TB to 61 TB raw per node; 3 to 252 nodes / up to 15 PB raw per cluster)'
+  power_supply: '2x hot-swap redundant 800W AC PSUs (200-240 VAC per node)'
+  global_power_consumption: 'Max per node (200-240 VAC): 286 W @ 25C (975 BTU/hr typical) and 309 W @ 35C (1,054 BTU/hr typical)'
+  datasheet_hardware_reference: https://www.dell.com/en-us/shop/ipovw/powerscale-f210
+comments: |
+  **Dell PowerScale F210 Verified Hardware Specifications, Spec Sheet & Technical Guide Notes:**
+
+  - **Datasheet / Hardware Reference:**
+    - [Dell PowerScale F210 All-Flash NAS Platforms](https://www.dell.com/en-us/shop/ipovw/powerscale-f210)
+    - [Dell PowerScale All-Flash F210, F710 & F910 Technical Overview (Dell InfoHub)](https://www.dell.com/en-us/infohub/articles/powerscale-all-flash-f210-f710-f910)
+    - [Dell PowerScale F210 Support & Manuals](https://www.dell.com/support/product-details/en-us/product/powerscale-f210/resources/manuals)
+  - **Dimensions & Weight:** **1U** rack node (`PowerEdge R660`-based chassis); **42.8 mm (1.68 in)** height × **482.0 mm (18.97 in)** width × **822.88 mm (32.39 in)** depth with bezel; weight **20.3 kg (44.8 lb)**.
+  - **Airflow & Cooling Method:** **`front-to-rear`** airflow with **Air Cooling** using hot-swappable chassis cooling fans and airflow ducting.
+  - **CPU:** **Single-socket Intel Xeon Scalable** (`Sapphire Rapids`, **Intel Xeon Silver 4410Y** @ `2.0 GHz`, **12 cores** per node per Dell InfoHub/F210 platform specs; note that older product listings also cite `2.0 GHz / 10C` or `2x Intel Xeon` per SKU).
+  - **PCIe Slots & Networking:**
+    - **PCIe Gen5/Gen4** riser slot architecture supporting dedicated **Front-End** and **Back-End (Infrastructure)** network adapters:
+    - **Front-End Networking:** Dual-port **100 GbE** (`NVIDIA ConnectX-6 Dx` PCIe Gen4 `x16`, `QSFP+/QSFP28`) or dual-port **25 GbE** (`NVIDIA ConnectX-6 Lx` PCIe Gen3/Gen4 `x8`, `SFP+/SFP28` supporting `10G` or `25G`) per node.
+    - **Back-End / Infrastructure Networking:** Dual-port **100 GbE** (`ConnectX-6 Dx` PCIe Gen4 `x16`, `QSFP+/QSFP28`) or dual-port **25 GbE** (`ConnectX-6 Lx`, `SFP+/SFP28`) per node.
+    - **Management:** **1 GbE LOM** (LAN on Motherboard) + dedicated **iDRAC** out-of-band management port.
+  - **RAM & Journal:** **128 GB DDR5 ECC RDIMM** (`8 × 16 GB` Dual-Rank DDR5 RDIMMs) + **1x 32 GB SDPM** (Software Defined Persistent Memory) journal module.
+  - **Storage & Cluster Scale:** **4 × 2.5-inch NVMe SSD bays** per 1U node supporting `960 GB` (short-formatted `1.92 TB` for F200 compatibility), `1.92 TB` TLC, `3.84 TB` TLC, `7.68 TB` TLC, and `15.36 TB` QLC NVMe SSDs (Non-SED, SED-FIPS, and SED-Non-FIPS). Raw node capacity scales from **7.7 TB to 61 TB** across **3 to 252 nodes** (**23 TB to 15 PB** raw per cluster; `OneFS 9.7+` / `9.8+`).
+  - **Power Supply & Global Power Consumption:** Dual hot-swap redundant **800 W** PSUs (`200–240 VAC` per node). Max power consumption (`200–240 VAC` per node): **286 W** at `25°C` (`975 BTU/hr` typical) and **309 W** at `35°C` (`1,054 BTU/hr` typical).
+console-ports:
+  - name: Front-iDRAC-Direct
+    type: usb-micro-ab
+    description: "Front 1x iDRAC Direct (Micro-AB USB) port"
+  - name: Front-USB-2.0
+    type: usb-a
+    description: "Front 1x USB 2.0 Type-A port"
+  - name: Rear-USB-2.0
+    type: usb-a
+    description: "Rear 1x USB 2.0 Type-A port"
+  - name: Rear-USB-3.0
+    type: usb-a
+    description: "Rear 1x USB 3.0 Type-A port"
+  - name: Rear-VGA
+    type: other
+    description: "Rear 1x VGA video console port"
+  - name: Rear-Serial
+    type: usb-micro-ab
+    description: "Rear serial console port"
+power-ports:
+  - name: PSU1
+    type: iec-60320-c14
+    maximum_draw: 800
+    allocated_draw: 309
+    description: "Hot-plug redundant PSU 1 (800W, 200-240 VAC; 309W max @ 35C)"
+  - name: PSU2
+    type: iec-60320-c14
+    maximum_draw: 800
+    allocated_draw: 309
+    description: "Hot-plug redundant PSU 2 (800W, 200-240 VAC; 309W max @ 35C)"
+interfaces:
+  - name: LOM1
+    type: 1000base-t
+    description: "Embedded 1GbE LOM port 1"
+  - name: LOM2
+    type: 1000base-t
+    description: "Embedded 1GbE LOM port 2"
+  - name: iDRAC
+    type: 1000base-t
+    mgmt_only: true
+    description: "Dedicated rear 1GbE iDRAC out-of-band management port"
+module-bays:
+  - name: FE-NIC-Slot
+    position: '1'
+    label: Front-End PCIe NIC(ConnectX-6 Dx2x100GbE|ConnectX-6 Lx2x25GbE)
+  - name: BE-NIC-Slot
+    position: '2'
+    label: Back-End Infrastructure PCIe NIC Slot (Dual-Port 100GbE|25GbE)
+  - name: PCIe-Slot-3
+    position: '3'
+    label: Riser PCIe Gen5/Gen4 Expansion Slot 3
+  - name: PCIe-Slot-4
+    position: '4'
+    label: Riser PCIe Gen5/Gen4 Expansion Slot 4
+  - name: SDPM-Journal
+    position: '1'
+    label: 32GB SDPM Journal Module
+  - name: Drive-0
+    position: '0'
+    label: Front 2.5-inch NVMe Bay 0
+  - name: Drive-1
+    position: '1'
+    label: Front 2.5-inch NVMe Bay 1
+  - name: Drive-2
+    position: '2'
+    label: Front 2.5-inch NVMe Bay 2
+  - name: Drive-3
+    position: '3'
+    label: Front 2.5-inch NVMe Bay 3

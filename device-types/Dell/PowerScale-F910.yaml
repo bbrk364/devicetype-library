@@ -1,0 +1,178 @@
+---
+manufacturer: Dell
+model: PowerScale F910
+part_number: PowerScale F910
+slug: dell-powerscale-f910
+subdevice_role: parent
+airflow: front-to-rear
+description: 'PowerScale F910, Dell 2U All-NVMe Scale-Out NAS Node (2x Intel Xeon 6442Y 24C@2.6 GHz, 512GB DDR5 + 32 GB SDPM w/ Dual BBU, 24x2.5" NVMe bays/up to 737TB raw, 2x100/25GbE FE + 2x100GbE BE)'
+front_image: false
+rear_image: false
+u_height: 2
+is_full_depth: true
+weight: 72.2
+weight_unit: lb
+custom_fields:
+  dimensions: '2U (86.8 mm / 3.41 in H x 482.0 mm / 18.97 in W x 772.13 mm / 30.39 in D w/ bezel; 32.75 kg / 72.2 lb)'
+  airflow_direction: 'front-to-rear (Dell Smart Flow chassis w/ split left/right PSUs)'
+  cooling_method: 'Air Cooling (4x dual-fan hot-plug modules + Smart Flow chassis + split PSUs for balanced cooling)'
+  cpu: '2x Intel Xeon Gold 6442Y (Sapphire Rapids, dual-socket, 24 cores total @ 2.6 GHz per node)'
+  pcie: 'PCIe Gen5 architecture: Front-End dual-port 100GbE (ConnectX-6 Dx Gen4 x16) or 25GbE (ConnectX-6 Lx Gen4 x8) + Back-End dual-port 100GbE (ConnectX-6 Dx Gen4 x16) + 1GbE LOM & iDRAC'
+  ram: '512 GB DDR5 ECC RDIMM (16x 32 GB Dual-Rank) + 1x 32 GB SDPM (VOSS NVMe M.2 + Dual Battery Backup Units)'
+  storage: '24x 2.5" NVMe SSD bays per node (3.84/7.68 TB TLC or 15.36/30.72 TB QLC; Non-SED, SED-FIPS, SED-Non-FIPS; 92 TB to 737 TB raw / up to 2.9 PB effective per node; 3 to 252 nodes per cluster)'
+  power_supply: '2x hot-swap redundant 1400W AC PSUs (100-240 VAC, 50/60 Hz; split left/right rear chassis ends)'
+  global_power_consumption: 'Max per node (200-240 VAC): 877 W @ 25C (2,992 BTU/hr typical) and 913 W @ 35C (3,115 BTU/hr typical)'
+  datasheet_hardware_reference: https://www.dell.com/en-us/infohub/articles/powerscale-all-flash-f210-f710-f910
+comments: |
+  **Dell PowerScale F910 Verified Hardware Specifications, Spec Sheet & Technical Guide Notes:**
+
+  - **Datasheet / Hardware Reference:**
+    - [Dell PowerScale All-Flash F210, F710 & F910 Technical Overview (Dell InfoHub)](https://www.dell.com/en-us/infohub/articles/powerscale-all-flash-f210-f710-f910)
+    - [PowerScale Node Site Preparation and Planning Guide](https://www.scribd.com/document/889957107/PowerScale-Node-Site-Preparation-and-Planning-Guide)
+    - [PowerScale F910 All-Flash NAS Platform Specs](https://gpuloom.com/catalog/storage/dell/powerscale-f910-all-flash-nas-platform/)
+  - **Dimensions & Weight:** **2U** rack node (`PowerEdge R760`-based chassis); **86.8 mm (3.41 in)** height × **482.0 mm (18.97 in)** width × **772.13 mm (30.39 in)** depth with bezel; weight **32.75 kg (72.2 lb)**.
+  - **Airflow & Cooling Method:** **`front-to-rear`** airflow with **Air Cooling** using the Dell **Smart Flow** chassis design, **4x dual-fan hot-plug modules**, and split PSUs positioned on opposite ends of the rear chassis for balanced cooling optimization.
+  - **CPU:** **Dual-socket Intel Xeon Scalable** (`Sapphire Rapids`, `2x Intel Xeon Gold 6442Y` @ `2.6 GHz`, **24 cores** per node).
+  - **PCIe Slots & Networking:**
+    - **PCIe Gen5** bus architecture (`PowerEdge R760` riser layout) supporting dedicated **Front-End** and **Back-End (Infrastructure)** NICs:
+    - **Front-End Networking:** Dual-port **100 GbE** (`NVIDIA ConnectX-6 Dx` PCIe Gen4 `x16`, QSFP28) or dual-port **25 GbE** (`NVIDIA ConnectX-6 Lx` PCIe Gen4 `x8`, SFP28/SFP+).
+    - **Back-End / Infrastructure Networking:** Dual-port **100 GbE** (`ConnectX-6 Dx` PCIe Gen4 `x16`, QSFP28).
+    - **Management:** **1 GbE LOM** (LAN on Motherboard) + dedicated **iDRAC** out-of-band management port.
+  - **RAM & Journal:** **512 GB DDR5 ECC RDIMM** (`16 × 32 GB` Dual-Rank DDR5 RDIMMs) + **1x 32 GB SDPM** (Software Defined Persistent Memory) vault module with **dual Battery Backup Units (BBUs)** and Vault Optimized Storage Solution (**VOSS**) NVMe M.2 drive.
+  - **Storage & Cluster Scale:** **24 × 2.5-inch NVMe SSD bays** per 2U node supporting `3.84 TB` TLC, `7.68 TB` TLC, `15.36 TB` QLC, and `30.72 TB` QLC NVMe SSDs (Non-SED, SED-FIPS, and SED-Non-FIPS). Scales from **3 to 252 nodes** (`OneFS 9.8+`; `92 TB` to `737 TB` raw per node).
+  - **Power Supply & Global Power Consumption:** Dual hot-swap redundant **1400 W** PSUs (`100–240 VAC`, `50/60 Hz`; split left/right rear layout). Max power consumption (`200–240 VAC` per node): **877 W** at `25°C` (`2,992 BTU/hr`) and **913 W** at `35°C` (`3,115 BTU/hr`).
+console-ports:
+  - name: Front-iDRAC-Direct
+    type: usb-micro-ab
+    description: "Front 1x iDRAC Direct (Micro-AB USB) port"
+  - name: Front-USB-2.0
+    type: usb-a
+    description: "Front 1x USB 2.0 Type-A port"
+  - name: Front-VGA
+    type: other
+    description: "Front 1x VGA video console port"
+  - name: Rear-USB-2.0
+    type: usb-a
+    description: "Rear 1x USB 2.0 Type-A port"
+  - name: Rear-USB-3.0
+    type: usb-a
+    description: "Rear 1x USB 3.0 Type-A port"
+  - name: Rear-Serial
+    type: usb-micro-ab
+    description: "Rear serial console port"
+power-ports:
+  - name: PSU1-Left
+    type: iec-60320-c14
+    maximum_draw: 1400
+    allocated_draw: 913
+    description: "Hot-plug PSU 1 (Left rear,1400W,100-240VAC;913W max@35C)"
+  - name: PSU2-Right
+    type: iec-60320-c14
+    maximum_draw: 1400
+    allocated_draw: 913
+    description: "Hot-plug PSU 2 (Right rear,1400W,100-240VAC;913W max@35C)"
+interfaces:
+  - name: LOM1
+    type: 1000base-t
+    description: "Embedded 1GbE LOM port 1"
+  - name: LOM2
+    type: 1000base-t
+    description: "Embedded 1GbE LOM port 2"
+  - name: iDRAC
+    type: 1000base-t
+    mgmt_only: true
+    description: "Dedicated rear 1GbE iDRAC out-of-band management port"
+module-bays:
+  - name: FE-NIC-Slot
+    position: '1'
+    label: Front-End PCIe NIC (ConnectX-6 Dx2x100GbE|ConnectX-6 Lx2x25GbE)
+  - name: BE-NIC-Slot
+    position: '2'
+    label: Back-End Infrastructure PCIe NIC Slot (ConnectX-6 Dx2x100GbE)
+  - name: PCIe-Slot-3
+    position: '3'
+    label: Riser PCIe Gen5/Gen4 Expansion Slot 3
+  - name: PCIe-Slot-4
+    position: '4'
+    label: Riser PCIe Gen5/Gen4 Expansion Slot 4
+  - name: PCIe-Slot-5
+    position: '5'
+    label: Riser PCIe Gen5/Gen4 Expansion Slot 5
+  - name: PCIe-Slot-6
+    position: '6'
+    label: Riser PCIe Gen5/Gen4 Expansion Slot 6
+  - name: SDPM-VOSS
+    position: '1'
+    label: 32GB SDPM Journal Vault Module (VOSS NVMe M.2 + Dual BBUs)
+  - name: Drive-0
+    position: '0'
+    label: Front 2.5-inch NVMe Bay 0
+  - name: Drive-1
+    position: '1'
+    label: Front 2.5-inch NVMe Bay 1
+  - name: Drive-2
+    position: '2'
+    label: Front 2.5-inch NVMe Bay 2
+  - name: Drive-3
+    position: '3'
+    label: Front 2.5-inch NVMe Bay 3
+  - name: Drive-4
+    position: '4'
+    label: Front 2.5-inch NVMe Bay 4
+  - name: Drive-5
+    position: '5'
+    label: Front 2.5-inch NVMe Bay 5
+  - name: Drive-6
+    position: '6'
+    label: Front 2.5-inch NVMe Bay 6
+  - name: Drive-7
+    position: '7'
+    label: Front 2.5-inch NVMe Bay 7
+  - name: Drive-8
+    position: '8'
+    label: Front 2.5-inch NVMe Bay 8
+  - name: Drive-9
+    position: '9'
+    label: Front 2.5-inch NVMe Bay 9
+  - name: Drive-10
+    position: '10'
+    label: Front 2.5-inch NVMe Bay 10
+  - name: Drive-11
+    position: '11'
+    label: Front 2.5-inch NVMe Bay 11
+  - name: Drive-12
+    position: '12'
+    label: Front 2.5-inch NVMe Bay 12
+  - name: Drive-13
+    position: '13'
+    label: Front 2.5-inch NVMe Bay 13
+  - name: Drive-14
+    position: '14'
+    label: Front 2.5-inch NVMe Bay 14
+  - name: Drive-15
+    position: '15'
+    label: Front 2.5-inch NVMe Bay 15
+  - name: Drive-16
+    position: '16'
+    label: Front 2.5-inch NVMe Bay 16
+  - name: Drive-17
+    position: '17'
+    label: Front 2.5-inch NVMe Bay 17
+  - name: Drive-18
+    position: '18'
+    label: Front 2.5-inch NVMe Bay 18
+  - name: Drive-19
+    position: '19'
+    label: Front 2.5-inch NVMe Bay 19
+  - name: Drive-20
+    position: '20'
+    label: Front 2.5-inch NVMe Bay 20
+  - name: Drive-21
+    position: '21'
+    label: Front 2.5-inch NVMe Bay 21
+  - name: Drive-22
+    position: '22'
+    label: Front 2.5-inch NVMe Bay 22
+  - name: Drive-23
+    position: '23'
+    label: Front 2.5-inch NVMe Bay 23
