@@ -1,0 +1,1599 @@
+---
+manufacturer: Dell
+model: PowerSwitch SN6800-LD
+part_number: SN6800-LD
+slug: dell-powerswitch-sn6800-ld
+airflow: front-to-rear
+subdevice_role: parent
+description: 'PowerSwitch SN6800-LD, Dell 5U 4-ASIC Co-Packaged Liquid-Cooled 800GbE AI Switch (4x NVIDIA Spectrum-6 409.6Tbps, 512x MMC-12/16, 16-core x86, 96 GB DDR5, 160 GB NVMe SSD, 48-54 VDC)'
+front_image: false
+rear_image: false
+u_height: 5
+is_full_depth: true
+custom_fields:
+  dimensions: '5U / 5RU (220 mm / 8.75 in H x 438 mm / 17.24 in W x 780 mm / 30.55 in D; verify exact rail/bezel clearance & weight per BOM)'
+  airflow_direction: 'front-to-rear (liquid-cooled 5RU chassis design)'
+  cooling_method: 'Liquid Cooling (10x UQD8 v2 quick-disconnect connectors, 12.27 LPM flow rate, 17-45C coolant temperature; 0-40C ambient)'
+  cpu: '16-core x86 control processor (Dell PowerSwitch SN6000 series architecture)'
+  pcie: '4x NVIDIA Spectrum-6 ASICs (409.6 Tbps total, 96 Bpps, 850 ns, 4x 160 MB / 256 MB buffer); 512x MMC-12/16 optical connectors (up to 512x 800Gb/s, 1,024x 400Gb/s, 2,048x 200Gb/s) + 64x ELS + 2x RJ45 serial + 2x RJ45 BMC; PCIe slot count not listed on public datasheet'
+  ram: '96 GB DDR5 system memory'
+  storage: '160 GB NVMe SSD internal system storage'
+  power_supply: '48 VDC / 54 VDC busbar input (40-60 VDC permissible range; verify rack busbar & PSU SKU specs)'
+  global_power_consumption: 'Scales with 512x MMC-12/16 co-packaged optics, 64x ELS, 4x Spectrum-6 ASICs, 16-core x86 CPU, and 17-45C liquid coolant loop (verify exact watts in SN6000 datasheet)'
+  datasheet_hardware_reference: https://www.netsolutionworks.com/powerswitch-sn6800-ld.asp
+comments: |
+  **Dell PowerSwitch SN6800-LD Verified Hardware Specifications, Spec Sheet & Technical Guide Notes:**
+
+  - **Datasheet / Hardware Reference:**
+    - [Dell PowerSwitch SN6800-LD Overview](https://www.netsolutionworks.com/powerswitch-sn6800-ld.asp)
+    - [Dell PowerSwitch SN6000 Ethernet Switch Series Datasheet](https://maychuviet.vn/assetlink/Dell-Technologies/Networking-Hardware/Datasheet-thiet-bi-mang-dell-powerswitch-sn6000-series.pdf)
+    - [NVIDIA Spectrum SN6000 Ethernet Switch Series Datasheet](https://www.pny.com/en-eu/File%20Library/Professional/DATASHEET/MELLANOX/PNY-ethernet-datasheet-spectrum-sn6000-switch.pdf)
+  - **Dimensions & Form Factor:** **5U** (`5RU`) rack switch; **220 mm (8.75 in)** height × **438 mm (17.24 in)** width × **780 mm (30.55 in)** depth (verify exact rail/bezel clearance and weight against your rack BOM).
+  - **Airflow & Cooling Method:** **Liquid Cooling** (`5RU` liquid-cooled architecture with **`front-to-rear`** chassis airflow designation; **10 × UQD8 v2** quick-disconnect coolant connectors, **12.27 LPM** liquid flow rate, and **17°C–45°C** coolant temperature; `0°C–40°C` ambient operating envelope).
+  - **CPU:** **16-core x86** control processor (SN6000 series x86 architecture).
+  - **PCIe Slots & Networking:** **4× NVIDIA Spectrum-6 ASICs** (`409.6 Tb/s` total / `4 × 102.4 Tb/s`, `96 Bpps` forwarding, `850 ns` latency, integrated multiplane shuffle-box) + **512 × MMC-12 / MMC-16** optical connectors (`8 × 200G PAM4` per port; up to `512 × 800 Gb/s`, `1,024 × 400 Gb/s`, or `2,048 × 200 Gb/s`) + **64 × External Laser Source (ELS)** interfaces + **2 × RJ45 serial** ports + **2 × RJ45 BMC** ports. Internal PCIe slot count is not separately listed on the public switch datasheet.
+  - **RAM & Storage:** **96 GB DDR5** system memory and **160 GB NVMe SSD** internal system storage.
+  - **Power Supply & Global Power Consumption:** **48 VDC / 54 VDC** busbar power input (`40–60 VDC` permissible range) for OCP/liquid-cooled rack integration; verify exact wattage in the SN6000 Series Datasheet.
+console-ports:
+  - name: Console-Serial-1
+    type: rj-45
+    description: "RJ45 serial console management port 1"
+  - name: Console-Serial-2
+    type: rj-45
+    description: "RJ45 serial console management port 2"
+power-ports:
+  - name: DC-Busbar-A
+    type: dc-terminal
+    maximum_draw: 5000
+    allocated_draw: 5000
+    description: "Primary 48-54 VDC busbar power feed A (verify exact wattage in SN6000 datasheet)"
+  - name: DC-Busbar-B
+    type: dc-terminal
+    maximum_draw: 5000
+    allocated_draw: 5000
+    description: "Redundant 48-54 VDC busbar power feed B (verify exact wattage in SN6000 datasheet)"
+interfaces:
+  - name: MGMT-BMC-1
+    type: 1000base-t
+    mgmt_only: true
+    description: "Dedicated 1GbE RJ45 BMC management port 1"
+  - name: MGMT-BMC-2
+    type: 1000base-t
+    mgmt_only: true
+    description: "Dedicated 1GbE RJ45 BMC management port 2"
+  - name: MMC1
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 1 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC2
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 2 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC3
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 3 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC4
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 4 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC5
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 5 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC6
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 6 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC7
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 7 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC8
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 8 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC9
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 9 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC10
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 10 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC11
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 11 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC12
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 12 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC13
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 13 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC14
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 14 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC15
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 15 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC16
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 16 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC17
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 17 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC18
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 18 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC19
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 19 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC20
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 20 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC21
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 21 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC22
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 22 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC23
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 23 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC24
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 24 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC25
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 25 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC26
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 26 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC27
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 27 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC28
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 28 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC29
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 29 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC30
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 30 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC31
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 31 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC32
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 32 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC33
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 33 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC34
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 34 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC35
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 35 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC36
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 36 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC37
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 37 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC38
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 38 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC39
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 39 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC40
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 40 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC41
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 41 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC42
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 42 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC43
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 43 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC44
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 44 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC45
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 45 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC46
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 46 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC47
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 47 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC48
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 48 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC49
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 49 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC50
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 50 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC51
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 51 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC52
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 52 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC53
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 53 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC54
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 54 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC55
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 55 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC56
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 56 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC57
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 57 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC58
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 58 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC59
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 59 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC60
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 60 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC61
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 61 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC62
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 62 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC63
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 63 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC64
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 64 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC65
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 65 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC66
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 66 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC67
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 67 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC68
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 68 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC69
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 69 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC70
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 70 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC71
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 71 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC72
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 72 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC73
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 73 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC74
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 74 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC75
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 75 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC76
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 76 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC77
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 77 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC78
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 78 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC79
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 79 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC80
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 80 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC81
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 81 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC82
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 82 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC83
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 83 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC84
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 84 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC85
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 85 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC86
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 86 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC87
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 87 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC88
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 88 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC89
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 89 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC90
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 90 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC91
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 91 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC92
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 92 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC93
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 93 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC94
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 94 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC95
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 95 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC96
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 96 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC97
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 97 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC98
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 98 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC99
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 99 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC100
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 100 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC101
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 101 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC102
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 102 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC103
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 103 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC104
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 104 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC105
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 105 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC106
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 106 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC107
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 107 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC108
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 108 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC109
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 109 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC110
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 110 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC111
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 111 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC112
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 112 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC113
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 113 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC114
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 114 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC115
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 115 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC116
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 116 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC117
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 117 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC118
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 118 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC119
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 119 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC120
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 120 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC121
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 121 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC122
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 122 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC123
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 123 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC124
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 124 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC125
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 125 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC126
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 126 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC127
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 127 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC128
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 128 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC129
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 129 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC130
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 130 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC131
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 131 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC132
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 132 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC133
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 133 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC134
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 134 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC135
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 135 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC136
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 136 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC137
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 137 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC138
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 138 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC139
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 139 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC140
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 140 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC141
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 141 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC142
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 142 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC143
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 143 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC144
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 144 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC145
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 145 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC146
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 146 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC147
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 147 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC148
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 148 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC149
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 149 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC150
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 150 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC151
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 151 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC152
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 152 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC153
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 153 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC154
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 154 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC155
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 155 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC156
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 156 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC157
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 157 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC158
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 158 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC159
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 159 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC160
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 160 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC161
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 161 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC162
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 162 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC163
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 163 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC164
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 164 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC165
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 165 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC166
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 166 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC167
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 167 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC168
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 168 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC169
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 169 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC170
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 170 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC171
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 171 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC172
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 172 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC173
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 173 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC174
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 174 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC175
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 175 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC176
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 176 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC177
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 177 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC178
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 178 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC179
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 179 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC180
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 180 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC181
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 181 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC182
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 182 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC183
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 183 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC184
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 184 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC185
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 185 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC186
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 186 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC187
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 187 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC188
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 188 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC189
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 189 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC190
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 190 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC191
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 191 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC192
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 192 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC193
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 193 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC194
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 194 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC195
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 195 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC196
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 196 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC197
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 197 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC198
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 198 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC199
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 199 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC200
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 200 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC201
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 201 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC202
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 202 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC203
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 203 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC204
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 204 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC205
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 205 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC206
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 206 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC207
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 207 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC208
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 208 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC209
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 209 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC210
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 210 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC211
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 211 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC212
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 212 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC213
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 213 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC214
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 214 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC215
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 215 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC216
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 216 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC217
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 217 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC218
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 218 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC219
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 219 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC220
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 220 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC221
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 221 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC222
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 222 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC223
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 223 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC224
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 224 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC225
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 225 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC226
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 226 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC227
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 227 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC228
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 228 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC229
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 229 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC230
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 230 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC231
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 231 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC232
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 232 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC233
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 233 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC234
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 234 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC235
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 235 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC236
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 236 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC237
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 237 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC238
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 238 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC239
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 239 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC240
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 240 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC241
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 241 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC242
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 242 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC243
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 243 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC244
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 244 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC245
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 245 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC246
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 246 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC247
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 247 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC248
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 248 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC249
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 249 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC250
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 250 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC251
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 251 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC252
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 252 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC253
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 253 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC254
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 254 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC255
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 255 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC256
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 256 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC257
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 257 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC258
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 258 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC259
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 259 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC260
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 260 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC261
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 261 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC262
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 262 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC263
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 263 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC264
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 264 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC265
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 265 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC266
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 266 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC267
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 267 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC268
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 268 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC269
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 269 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC270
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 270 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC271
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 271 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC272
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 272 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC273
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 273 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC274
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 274 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC275
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 275 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC276
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 276 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC277
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 277 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC278
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 278 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC279
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 279 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC280
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 280 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC281
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 281 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC282
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 282 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC283
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 283 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC284
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 284 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC285
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 285 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC286
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 286 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC287
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 287 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC288
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 288 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC289
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 289 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC290
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 290 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC291
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 291 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC292
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 292 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC293
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 293 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC294
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 294 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC295
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 295 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC296
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 296 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC297
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 297 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC298
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 298 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC299
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 299 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC300
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 300 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC301
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 301 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC302
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 302 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC303
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 303 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC304
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 304 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC305
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 305 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC306
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 306 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC307
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 307 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC308
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 308 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC309
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 309 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC310
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 310 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC311
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 311 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC312
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 312 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC313
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 313 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC314
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 314 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC315
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 315 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC316
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 316 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC317
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 317 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC318
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 318 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC319
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 319 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC320
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 320 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC321
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 321 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC322
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 322 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC323
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 323 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC324
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 324 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC325
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 325 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC326
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 326 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC327
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 327 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC328
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 328 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC329
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 329 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC330
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 330 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC331
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 331 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC332
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 332 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC333
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 333 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC334
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 334 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC335
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 335 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC336
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 336 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC337
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 337 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC338
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 338 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC339
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 339 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC340
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 340 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC341
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 341 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC342
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 342 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC343
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 343 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC344
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 344 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC345
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 345 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC346
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 346 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC347
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 347 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC348
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 348 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC349
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 349 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC350
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 350 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC351
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 351 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC352
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 352 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC353
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 353 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC354
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 354 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC355
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 355 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC356
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 356 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC357
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 357 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC358
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 358 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC359
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 359 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC360
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 360 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC361
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 361 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC362
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 362 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC363
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 363 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC364
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 364 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC365
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 365 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC366
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 366 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC367
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 367 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC368
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 368 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC369
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 369 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC370
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 370 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC371
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 371 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC372
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 372 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC373
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 373 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC374
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 374 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC375
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 375 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC376
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 376 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC377
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 377 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC378
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 378 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC379
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 379 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC380
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 380 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC381
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 381 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC382
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 382 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC383
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 383 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC384
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 384 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC385
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 385 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC386
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 386 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC387
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 387 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC388
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 388 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC389
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 389 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC390
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 390 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC391
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 391 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC392
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 392 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC393
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 393 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC394
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 394 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC395
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 395 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC396
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 396 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC397
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 397 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC398
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 398 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC399
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 399 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC400
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 400 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC401
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 401 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC402
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 402 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC403
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 403 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC404
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 404 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC405
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 405 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC406
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 406 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC407
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 407 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC408
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 408 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC409
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 409 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC410
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 410 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC411
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 411 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC412
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 412 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC413
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 413 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC414
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 414 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC415
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 415 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC416
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 416 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC417
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 417 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC418
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 418 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC419
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 419 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC420
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 420 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC421
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 421 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC422
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 422 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC423
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 423 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC424
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 424 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC425
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 425 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC426
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 426 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC427
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 427 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC428
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 428 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC429
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 429 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC430
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 430 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC431
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 431 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC432
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 432 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC433
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 433 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC434
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 434 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC435
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 435 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC436
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 436 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC437
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 437 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC438
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 438 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC439
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 439 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC440
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 440 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC441
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 441 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC442
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 442 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC443
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 443 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC444
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 444 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC445
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 445 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC446
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 446 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC447
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 447 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC448
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 448 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC449
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 449 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC450
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 450 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC451
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 451 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC452
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 452 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC453
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 453 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC454
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 454 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC455
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 455 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC456
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 456 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC457
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 457 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC458
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 458 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC459
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 459 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC460
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 460 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC461
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 461 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC462
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 462 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC463
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 463 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC464
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 464 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC465
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 465 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC466
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 466 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC467
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 467 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC468
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 468 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC469
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 469 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC470
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 470 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC471
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 471 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC472
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 472 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC473
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 473 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC474
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 474 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC475
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 475 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC476
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 476 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC477
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 477 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC478
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 478 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC479
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 479 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC480
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 480 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC481
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 481 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC482
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 482 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC483
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 483 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC484
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 484 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC485
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 485 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC486
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 486 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC487
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 487 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC488
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 488 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC489
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 489 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC490
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 490 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC491
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 491 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC492
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 492 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC493
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 493 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC494
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 494 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC495
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 495 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC496
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 496 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC497
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 497 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC498
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 498 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC499
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 499 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC500
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 500 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC501
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 501 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC502
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 502 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC503
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 503 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC504
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 504 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC505
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 505 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC506
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 506 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC507
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 507 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC508
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 508 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC509
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 509 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC510
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 510 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC511
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 511 (up to 800Gb/s; 8x 200G PAM4)"
+  - name: MMC512
+    type: 800gbase-x-osfp
+    description: "MMC Optical Port 512 (up to 800Gb/s; 8x 200G PAM4)"

@@ -1,0 +1,447 @@
+---
+manufacturer: Dell
+model: PowerSwitch SN6810-LD
+part_number: SN6810-LD
+slug: dell-powerswitch-sn6810-ld
+airflow: front-to-rear
+subdevice_role: parent
+description: 'PowerSwitch SN6810-LD, Dell 2U Liquid-Cooled CPO 800GbE AI Switch (NVIDIA Spectrum-6 102.4Tbps, 128xMMC-12 + 16x ELS, 8-core AMD x86, 64GB DDR5, 160GB NVMe SSD, 48-54 VDC)'
+front_image: false
+rear_image: false
+u_height: 2
+is_full_depth: true
+weight: 32.5
+weight_unit: kg
+custom_fields:
+  dimensions: '2U / 2RU (87 mm / 3.43 in H x 438 mm / 17.24 in W x 776 mm / 30.55 in D; 32.5 kg / 71.65 lb)'
+  airflow_direction: 'front-to-rear (liquid-cooled 2RU CPO chassis design)'
+  cooling_method: 'Liquid Cooling (2x UQD8 v2 quick-disconnect connectors, 5.7 LPM flow rate, 17-45C coolant temperature; 0-40C ambient)'
+  cpu: '8-core AMD x86 control processor (Dell PowerSwitch SN6000 / NVIDIA Spectrum-6 control plane)'
+  pcie: 'NVIDIA Spectrum-6 ASIC (102.4 Tbps, 24 Bpps, 850 ns, 160 MB packet buffer); 128x MMC-12 CPO optical ports (up to 128x 800Gb/s, 256x 400Gb/s, 256x 200Gb/s, 256x 100Gb/s) + 16x ELS + 1x 1GbE mgmt + 1x RJ45 serial + 1x RJ45 BMC; PCIe slot count not listed on public datasheet'
+  ram: '64 GB DDR5 system memory'
+  storage: '160 GB NVMe SSD internal system storage'
+  power_supply: '48 VDC / 54 VDC busbar input (40-60 VDC permissible range for OCP/liquid-cooled rack integration)'
+  global_power_consumption: 'Typical 1.96 kW (1,960 W) / Maximum 2.2 kW (2,200 W) at 48-54 VDC'
+  datasheet_hardware_reference: https://www.netsolutionworks.com/powerswitch-sn6810-ld.asp
+comments: |
+  **Dell PowerSwitch SN6810-LD Verified Hardware Specifications, Spec Sheet & Technical Guide Notes:**
+
+  - **Datasheet / Hardware Reference:**
+    - [Dell PowerSwitch SN6810-LD Overview](https://www.netsolutionworks.com/powerswitch-sn6810-ld.asp)
+    - [Dell PowerSwitch SN6000 Ethernet Switch Series Datasheet](https://maychuviet.vn/assetlink/Dell-Technologies/Networking-Hardware/Datasheet-thiet-bi-mang-dell-powerswitch-sn6000-series.pdf)
+    - [NVIDIA Spectrum SN6000 Ethernet Switch Series Datasheet](https://www.pny.com/en-eu/File%20Library/Professional/DATASHEET/MELLANOX/PNY-ethernet-datasheet-spectrum-sn6000-switch.pdf)
+    - [SN6000 Hardware Guide (System Weight & Service)](https://networking-docs.nvidia.com/sn6000hw/system-disassembly-disposal-and-rma-instructions)
+  - **Dimensions & Weight:** **2U** (`2RU`) rack switch; **87 mm (3.43 in)** height × **438 mm (17.24 in)** width × **776 mm (30.55 in)** depth; **32.5 kg (71.65 lb)** system weight.
+  - **Airflow & Cooling Method:** **Liquid Cooling** (`2RU` liquid-cooled CPO design with **`front-to-rear`** chassis airflow designation; **2 × UQD8 v2** quick-disconnect coolant connectors, **5.7 LPM** liquid flow rate, and **17°C–45°C** coolant temperature; `0°C–40°C` ambient operating envelope).
+  - **CPU:** **8-core AMD x86** control processor.
+  - **PCIe Slots & Networking:** Single **NVIDIA Spectrum-6 ASIC** (`102.4 Tb/s` switching capacity, `24 Bpps` forwarding, `850 ns` latency, `160 MB` shared packet buffer) + **128 × MMC-12** co-packaged optical connectors (`8 × 200G PAM4` SerDes; up to `128 × 800 Gb/s`, `256 × 400 Gb/s`, `256 × 200 Gb/s`, or `256 × 100 Gb/s`) + **16 × External Laser Source (ELS)** interfaces + **1 × 100/1000 Mb/s management** port + **1 × RJ45 serial** port + **1 × RJ45 BMC** port. Internal PCIe slot count is not separately listed on the public switch datasheet.
+  - **RAM & Storage:** **64 GB DDR5** system memory and **160 GB NVMe SSD** internal system storage.
+  - **Power Supply & Global Power Consumption:** **48 VDC / 54 VDC** busbar power input (`40–60 VDC` permissible range); **1.96 kW (1,960 W) typical** / **2.2 kW (2,200 W) maximum**.
+console-ports:
+  - name: Console-Serial
+    type: rj-45
+    description: "RJ45 serial console management port"
+power-ports:
+  - name: DC-Busbar-A
+    type: dc-terminal
+    maximum_draw: 2200
+    allocated_draw: 1960
+    description: "Primary 48-54 VDC busbar power feed A (1.96kW typical/2.2kW max)"
+  - name: DC-Busbar-B
+    type: dc-terminal
+    maximum_draw: 2200
+    allocated_draw: 1960
+    description: "Redundant 48-54 VDC busbar power feed B (1.96kW typical/2.2kW max)"
+interfaces:
+  - name: MGMT-OOB
+    type: 1000base-t
+    mgmt_only: true
+    description: "Dedicated 100/1000 Mb/s out-of-band management port"
+  - name: MGMT-BMC
+    type: 1000base-t
+    mgmt_only: true
+    description: "Dedicated 1GbE RJ45 BMC management port"
+  - name: MMC1
+    type: 800gbase-x-osfp
+    description: "MMC-12 CPO Optical Port 1 (up to 800Gb/s)"
+  - name: MMC2
+    type: 800gbase-x-osfp
+    description: "MMC-12 CPO Optical Port 2 (up to 800Gb/s)"
+  - name: MMC3
+    type: 800gbase-x-osfp
+    description: "MMC-12 CPO Optical Port 3 (up to 800Gb/s)"
+  - name: MMC4
+    type: 800gbase-x-osfp
+    description: "MMC-12 CPO Optical Port 4 (up to 800Gb/s)"
+  - name: MMC5
+    type: 800gbase-x-osfp
+    description: "MMC-12 CPO Optical Port 5 (up to 800Gb/s)"
+  - name: MMC6
+    type: 800gbase-x-osfp
+    description: "MMC-12 CPO Optical Port 6 (up to 800Gb/s)"
+  - name: MMC7
+    type: 800gbase-x-osfp
+    description: "MMC-12 CPO Optical Port 7 (up to 800Gb/s)"
+  - name: MMC8
+    type: 800gbase-x-osfp
+    description: "MMC-12 CPO Optical Port 8 (up to 800Gb/s)"
+  - name: MMC9
+    type: 800gbase-x-osfp
+    description: "MMC-12 CPO Optical Port 9 (up to 800Gb/s)"
+  - name: MMC10
+    type: 800gbase-x-osfp
+    description: "MMC-12 CPO Optical Port 10 (up to 800Gb/s)"
+  - name: MMC11
+    type: 800gbase-x-osfp
+    description: "MMC-12 CPO Optical Port 11 (up to 800Gb/s)"
+  - name: MMC12
+    type: 800gbase-x-osfp
+    description: "MMC-12 CPO Optical Port 12 (up to 800Gb/s)"
+  - name: MMC13
+    type: 800gbase-x-osfp
+    description: "MMC-12 CPO Optical Port 13 (up to 800Gb/s)"
+  - name: MMC14
+    type: 800gbase-x-osfp
+    description: "MMC-12 CPO Optical Port 14 (up to 800Gb/s)"
+  - name: MMC15
+    type: 800gbase-x-osfp
+    description: "MMC-12 CPO Optical Port 15 (up to 800Gb/s)"
+  - name: MMC16
+    type: 800gbase-x-osfp
+    description: "MMC-12 CPO Optical Port 16 (up to 800Gb/s)"
+  - name: MMC17
+    type: 800gbase-x-osfp
+    description: "MMC-12 CPO Optical Port 17 (up to 800Gb/s)"
+  - name: MMC18
+    type: 800gbase-x-osfp
+    description: "MMC-12 CPO Optical Port 18 (up to 800Gb/s)"
+  - name: MMC19
+    type: 800gbase-x-osfp
+    description: "MMC-12 CPO Optical Port 19 (up to 800Gb/s)"
+  - name: MMC20
+    type: 800gbase-x-osfp
+    description: "MMC-12 CPO Optical Port 20 (up to 800Gb/s)"
+  - name: MMC21
+    type: 800gbase-x-osfp
+    description: "MMC-12 CPO Optical Port 21 (up to 800Gb/s)"
+  - name: MMC22
+    type: 800gbase-x-osfp
+    description: "MMC-12 CPO Optical Port 22 (up to 800Gb/s)"
+  - name: MMC23
+    type: 800gbase-x-osfp
+    description: "MMC-12 CPO Optical Port 23 (up to 800Gb/s)"
+  - name: MMC24
+    type: 800gbase-x-osfp
+    description: "MMC-12 CPO Optical Port 24 (up to 800Gb/s)"
+  - name: MMC25
+    type: 800gbase-x-osfp
+    description: "MMC-12 CPO Optical Port 25 (up to 800Gb/s)"
+  - name: MMC26
+    type: 800gbase-x-osfp
+    description: "MMC-12 CPO Optical Port 26 (up to 800Gb/s)"
+  - name: MMC27
+    type: 800gbase-x-osfp
+    description: "MMC-12 CPO Optical Port 27 (up to 800Gb/s)"
+  - name: MMC28
+    type: 800gbase-x-osfp
+    description: "MMC-12 CPO Optical Port 28 (up to 800Gb/s)"
+  - name: MMC29
+    type: 800gbase-x-osfp
+    description: "MMC-12 CPO Optical Port 29 (up to 800Gb/s)"
+  - name: MMC30
+    type: 800gbase-x-osfp
+    description: "MMC-12 CPO Optical Port 30 (up to 800Gb/s)"
+  - name: MMC31
+    type: 800gbase-x-osfp
+    description: "MMC-12 CPO Optical Port 31 (up to 800Gb/s)"
+  - name: MMC32
+    type: 800gbase-x-osfp
+    description: "MMC-12 CPO Optical Port 32 (up to 800Gb/s)"
+  - name: MMC33
+    type: 800gbase-x-osfp
+    description: "MMC-12 CPO Optical Port 33 (up to 800Gb/s)"
+  - name: MMC34
+    type: 800gbase-x-osfp
+    description: "MMC-12 CPO Optical Port 34 (up to 800Gb/s)"
+  - name: MMC35
+    type: 800gbase-x-osfp
+    description: "MMC-12 CPO Optical Port 35 (up to 800Gb/s)"
+  - name: MMC36
+    type: 800gbase-x-osfp
+    description: "MMC-12 CPO Optical Port 36 (up to 800Gb/s)"
+  - name: MMC37
+    type: 800gbase-x-osfp
+    description: "MMC-12 CPO Optical Port 37 (up to 800Gb/s)"
+  - name: MMC38
+    type: 800gbase-x-osfp
+    description: "MMC-12 CPO Optical Port 38 (up to 800Gb/s)"
+  - name: MMC39
+    type: 800gbase-x-osfp
+    description: "MMC-12 CPO Optical Port 39 (up to 800Gb/s)"
+  - name: MMC40
+    type: 800gbase-x-osfp
+    description: "MMC-12 CPO Optical Port 40 (up to 800Gb/s)"
+  - name: MMC41
+    type: 800gbase-x-osfp
+    description: "MMC-12 CPO Optical Port 41 (up to 800Gb/s)"
+  - name: MMC42
+    type: 800gbase-x-osfp
+    description: "MMC-12 CPO Optical Port 42 (up to 800Gb/s)"
+  - name: MMC43
+    type: 800gbase-x-osfp
+    description: "MMC-12 CPO Optical Port 43 (up to 800Gb/s)"
+  - name: MMC44
+    type: 800gbase-x-osfp
+    description: "MMC-12 CPO Optical Port 44 (up to 800Gb/s)"
+  - name: MMC45
+    type: 800gbase-x-osfp
+    description: "MMC-12 CPO Optical Port 45 (up to 800Gb/s)"
+  - name: MMC46
+    type: 800gbase-x-osfp
+    description: "MMC-12 CPO Optical Port 46 (up to 800Gb/s)"
+  - name: MMC47
+    type: 800gbase-x-osfp
+    description: "MMC-12 CPO Optical Port 47 (up to 800Gb/s)"
+  - name: MMC48
+    type: 800gbase-x-osfp
+    description: "MMC-12 CPO Optical Port 48 (up to 800Gb/s)"
+  - name: MMC49
+    type: 800gbase-x-osfp
+    description: "MMC-12 CPO Optical Port 49 (up to 800Gb/s)"
+  - name: MMC50
+    type: 800gbase-x-osfp
+    description: "MMC-12 CPO Optical Port 50 (up to 800Gb/s)"
+  - name: MMC51
+    type: 800gbase-x-osfp
+    description: "MMC-12 CPO Optical Port 51 (up to 800Gb/s)"
+  - name: MMC52
+    type: 800gbase-x-osfp
+    description: "MMC-12 CPO Optical Port 52 (up to 800Gb/s)"
+  - name: MMC53
+    type: 800gbase-x-osfp
+    description: "MMC-12 CPO Optical Port 53 (up to 800Gb/s)"
+  - name: MMC54
+    type: 800gbase-x-osfp
+    description: "MMC-12 CPO Optical Port 54 (up to 800Gb/s)"
+  - name: MMC55
+    type: 800gbase-x-osfp
+    description: "MMC-12 CPO Optical Port 55 (up to 800Gb/s)"
+  - name: MMC56
+    type: 800gbase-x-osfp
+    description: "MMC-12 CPO Optical Port 56 (up to 800Gb/s)"
+  - name: MMC57
+    type: 800gbase-x-osfp
+    description: "MMC-12 CPO Optical Port 57 (up to 800Gb/s)"
+  - name: MMC58
+    type: 800gbase-x-osfp
+    description: "MMC-12 CPO Optical Port 58 (up to 800Gb/s)"
+  - name: MMC59
+    type: 800gbase-x-osfp
+    description: "MMC-12 CPO Optical Port 59 (up to 800Gb/s)"
+  - name: MMC60
+    type: 800gbase-x-osfp
+    description: "MMC-12 CPO Optical Port 60 (up to 800Gb/s)"
+  - name: MMC61
+    type: 800gbase-x-osfp
+    description: "MMC-12 CPO Optical Port 61 (up to 800Gb/s)"
+  - name: MMC62
+    type: 800gbase-x-osfp
+    description: "MMC-12 CPO Optical Port 62 (up to 800Gb/s)"
+  - name: MMC63
+    type: 800gbase-x-osfp
+    description: "MMC-12 CPO Optical Port 63 (up to 800Gb/s)"
+  - name: MMC64
+    type: 800gbase-x-osfp
+    description: "MMC-12 CPO Optical Port 64 (up to 800Gb/s)"
+  - name: MMC65
+    type: 800gbase-x-osfp
+    description: "MMC-12 CPO Optical Port 65 (up to 800Gb/s)"
+  - name: MMC66
+    type: 800gbase-x-osfp
+    description: "MMC-12 CPO Optical Port 66 (up to 800Gb/s)"
+  - name: MMC67
+    type: 800gbase-x-osfp
+    description: "MMC-12 CPO Optical Port 67 (up to 800Gb/s)"
+  - name: MMC68
+    type: 800gbase-x-osfp
+    description: "MMC-12 CPO Optical Port 68 (up to 800Gb/s)"
+  - name: MMC69
+    type: 800gbase-x-osfp
+    description: "MMC-12 CPO Optical Port 69 (up to 800Gb/s)"
+  - name: MMC70
+    type: 800gbase-x-osfp
+    description: "MMC-12 CPO Optical Port 70 (up to 800Gb/s)"
+  - name: MMC71
+    type: 800gbase-x-osfp
+    description: "MMC-12 CPO Optical Port 71 (up to 800Gb/s)"
+  - name: MMC72
+    type: 800gbase-x-osfp
+    description: "MMC-12 CPO Optical Port 72 (up to 800Gb/s)"
+  - name: MMC73
+    type: 800gbase-x-osfp
+    description: "MMC-12 CPO Optical Port 73 (up to 800Gb/s)"
+  - name: MMC74
+    type: 800gbase-x-osfp
+    description: "MMC-12 CPO Optical Port 74 (up to 800Gb/s)"
+  - name: MMC75
+    type: 800gbase-x-osfp
+    description: "MMC-12 CPO Optical Port 75 (up to 800Gb/s)"
+  - name: MMC76
+    type: 800gbase-x-osfp
+    description: "MMC-12 CPO Optical Port 76 (up to 800Gb/s)"
+  - name: MMC77
+    type: 800gbase-x-osfp
+    description: "MMC-12 CPO Optical Port 77 (up to 800Gb/s)"
+  - name: MMC78
+    type: 800gbase-x-osfp
+    description: "MMC-12 CPO Optical Port 78 (up to 800Gb/s)"
+  - name: MMC79
+    type: 800gbase-x-osfp
+    description: "MMC-12 CPO Optical Port 79 (up to 800Gb/s)"
+  - name: MMC80
+    type: 800gbase-x-osfp
+    description: "MMC-12 CPO Optical Port 80 (up to 800Gb/s)"
+  - name: MMC81
+    type: 800gbase-x-osfp
+    description: "MMC-12 CPO Optical Port 81 (up to 800Gb/s)"
+  - name: MMC82
+    type: 800gbase-x-osfp
+    description: "MMC-12 CPO Optical Port 82 (up to 800Gb/s)"
+  - name: MMC83
+    type: 800gbase-x-osfp
+    description: "MMC-12 CPO Optical Port 83 (up to 800Gb/s)"
+  - name: MMC84
+    type: 800gbase-x-osfp
+    description: "MMC-12 CPO Optical Port 84 (up to 800Gb/s)"
+  - name: MMC85
+    type: 800gbase-x-osfp
+    description: "MMC-12 CPO Optical Port 85 (up to 800Gb/s)"
+  - name: MMC86
+    type: 800gbase-x-osfp
+    description: "MMC-12 CPO Optical Port 86 (up to 800Gb/s)"
+  - name: MMC87
+    type: 800gbase-x-osfp
+    description: "MMC-12 CPO Optical Port 87 (up to 800Gb/s)"
+  - name: MMC88
+    type: 800gbase-x-osfp
+    description: "MMC-12 CPO Optical Port 88 (up to 800Gb/s)"
+  - name: MMC89
+    type: 800gbase-x-osfp
+    description: "MMC-12 CPO Optical Port 89 (up to 800Gb/s)"
+  - name: MMC90
+    type: 800gbase-x-osfp
+    description: "MMC-12 CPO Optical Port 90 (up to 800Gb/s)"
+  - name: MMC91
+    type: 800gbase-x-osfp
+    description: "MMC-12 CPO Optical Port 91 (up to 800Gb/s)"
+  - name: MMC92
+    type: 800gbase-x-osfp
+    description: "MMC-12 CPO Optical Port 92 (up to 800Gb/s)"
+  - name: MMC93
+    type: 800gbase-x-osfp
+    description: "MMC-12 CPO Optical Port 93 (up to 800Gb/s)"
+  - name: MMC94
+    type: 800gbase-x-osfp
+    description: "MMC-12 CPO Optical Port 94 (up to 800Gb/s)"
+  - name: MMC95
+    type: 800gbase-x-osfp
+    description: "MMC-12 CPO Optical Port 95 (up to 800Gb/s)"
+  - name: MMC96
+    type: 800gbase-x-osfp
+    description: "MMC-12 CPO Optical Port 96 (up to 800Gb/s)"
+  - name: MMC97
+    type: 800gbase-x-osfp
+    description: "MMC-12 CPO Optical Port 97 (up to 800Gb/s)"
+  - name: MMC98
+    type: 800gbase-x-osfp
+    description: "MMC-12 CPO Optical Port 98 (up to 800Gb/s)"
+  - name: MMC99
+    type: 800gbase-x-osfp
+    description: "MMC-12 CPO Optical Port 99 (up to 800Gb/s)"
+  - name: MMC100
+    type: 800gbase-x-osfp
+    description: "MMC-12 CPO Optical Port 100 (up to 800Gb/s)"
+  - name: MMC101
+    type: 800gbase-x-osfp
+    description: "MMC-12 CPO Optical Port 101 (up to 800Gb/s)"
+  - name: MMC102
+    type: 800gbase-x-osfp
+    description: "MMC-12 CPO Optical Port 102 (up to 800Gb/s)"
+  - name: MMC103
+    type: 800gbase-x-osfp
+    description: "MMC-12 CPO Optical Port 103 (up to 800Gb/s)"
+  - name: MMC104
+    type: 800gbase-x-osfp
+    description: "MMC-12 CPO Optical Port 104 (up to 800Gb/s)"
+  - name: MMC105
+    type: 800gbase-x-osfp
+    description: "MMC-12 CPO Optical Port 105 (up to 800Gb/s)"
+  - name: MMC106
+    type: 800gbase-x-osfp
+    description: "MMC-12 CPO Optical Port 106 (up to 800Gb/s)"
+  - name: MMC107
+    type: 800gbase-x-osfp
+    description: "MMC-12 CPO Optical Port 107 (up to 800Gb/s)"
+  - name: MMC108
+    type: 800gbase-x-osfp
+    description: "MMC-12 CPO Optical Port 108 (up to 800Gb/s)"
+  - name: MMC109
+    type: 800gbase-x-osfp
+    description: "MMC-12 CPO Optical Port 109 (up to 800Gb/s)"
+  - name: MMC110
+    type: 800gbase-x-osfp
+    description: "MMC-12 CPO Optical Port 110 (up to 800Gb/s)"
+  - name: MMC111
+    type: 800gbase-x-osfp
+    description: "MMC-12 CPO Optical Port 111 (up to 800Gb/s)"
+  - name: MMC112
+    type: 800gbase-x-osfp
+    description: "MMC-12 CPO Optical Port 112 (up to 800Gb/s)"
+  - name: MMC113
+    type: 800gbase-x-osfp
+    description: "MMC-12 CPO Optical Port 113 (up to 800Gb/s)"
+  - name: MMC114
+    type: 800gbase-x-osfp
+    description: "MMC-12 CPO Optical Port 114 (up to 800Gb/s)"
+  - name: MMC115
+    type: 800gbase-x-osfp
+    description: "MMC-12 CPO Optical Port 115 (up to 800Gb/s)"
+  - name: MMC116
+    type: 800gbase-x-osfp
+    description: "MMC-12 CPO Optical Port 116 (up to 800Gb/s)"
+  - name: MMC117
+    type: 800gbase-x-osfp
+    description: "MMC-12 CPO Optical Port 117 (up to 800Gb/s)"
+  - name: MMC118
+    type: 800gbase-x-osfp
+    description: "MMC-12 CPO Optical Port 118 (up to 800Gb/s)"
+  - name: MMC119
+    type: 800gbase-x-osfp
+    description: "MMC-12 CPO Optical Port 119 (up to 800Gb/s)"
+  - name: MMC120
+    type: 800gbase-x-osfp
+    description: "MMC-12 CPO Optical Port 120 (up to 800Gb/s)"
+  - name: MMC121
+    type: 800gbase-x-osfp
+    description: "MMC-12 CPO Optical Port 121 (up to 800Gb/s)"
+  - name: MMC122
+    type: 800gbase-x-osfp
+    description: "MMC-12 CPO Optical Port 122 (up to 800Gb/s)"
+  - name: MMC123
+    type: 800gbase-x-osfp
+    description: "MMC-12 CPO Optical Port 123 (up to 800Gb/s)"
+  - name: MMC124
+    type: 800gbase-x-osfp
+    description: "MMC-12 CPO Optical Port 124 (up to 800Gb/s)"
+  - name: MMC125
+    type: 800gbase-x-osfp
+    description: "MMC-12 CPO Optical Port 125 (up to 800Gb/s)"
+  - name: MMC126
+    type: 800gbase-x-osfp
+    description: "MMC-12 CPO Optical Port 126 (up to 800Gb/s)"
+  - name: MMC127
+    type: 800gbase-x-osfp
+    description: "MMC-12 CPO Optical Port 127 (up to 800Gb/s)"
+  - name: MMC128
+    type: 800gbase-x-osfp
+    description: "MMC-12 CPO Optical Port 128 (up to 800Gb/s)"

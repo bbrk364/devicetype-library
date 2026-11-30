@@ -1,0 +1,276 @@
+---
+manufacturer: Dell
+model: PowerSwitch SN5400
+part_number: SN5400
+slug: dell-powerswitch-sn5400
+airflow: front-to-rear
+cooling_method: air
+subdevice_role: parent
+description: 'PowerSwitch SN5400, Dell 2U Air-Cooled 400GbE Switch (NVIDIA Spectrum-4 25.6 Tbps, 64x QSFP56-DD + 2x SFP28, 6-core Intel Xeon E-2276ME, PCIe Gen3 x4, 32 GB DDR4, 160 GB SSD, 4 fan trays)'
+front_image: false
+rear_image: false
+u_height: 2
+is_full_depth: true
+weight: 23.5
+weight_unit: kg
+custom_fields:
+  dimensions: '2U / 2RU (88 mm / 3.46 in H x 438 mm / 17.2 in W x 720 mm / 28.3 in D; 745 mm / 29.3 in with fan levers; 23.5 kg / 51.81 lb)'
+  pcie_slots: 'PCIe Gen3 x4 host interface; NVIDIA Spectrum-4 ASIC (25.6 Tbps, 33.3 Bpps) + 64x QSFP56-DD + 2x SFP28 + 1x RJ45 mgmt + 1x RJ45 serial + 1x USB 3.0 Type-A'
+  airflow: 'front-to-rear'
+  cooling_method: 'Air Cooling'
+  cpu: 'Hexa-core (6-core) Intel Xeon Coffee Lake E-2276ME x86 with Secure Boot'
+  ram: '32 GB DDR4 system memory'
+  storage: '160 GB SSD internal system storage + 1x USB 3.0 Type-A storage port'
+  fan_tray: '4 hot-swappable fan trays / modules (3+1 fan module redundancy; P2C/C2P airflow by SKU)'
+  global_power_consumption: '670 W typical with passive cables (ATIS); 200-264 VAC (rated 220-240 VAC, 16 A, 50-60 Hz), 2x AC PSUs'
+  datasheet_hardware_reference: https://networking-docs.nvidia.com/sn5000hw/specifications
+comments: |
+  **Dell PowerSwitch SN5400 Verified Hardware Specifications, Spec Sheet & Technical Guide Notes:**
+
+  - **Datasheet / Hardware Reference:**
+    - [NVIDIA Spectrum-4 SN5000 2U Switch Specifications](https://networking-docs.nvidia.com/sn5000hw/specifications)
+    - [NVIDIA Spectrum-4 SN5000 2U Switch Systems Hardware User Manual](https://networking-docs.nvidia.com/sn5000hw/__attachments/a_cdb7437eda048b7c3a63e7bbc7a6f6ce42511689c7856a76c0089c536c80f452/NVIDIA%20Spectrum-4%20SN5000%202U%20Switch%20Systems%20Hardware%20User%20Manual.pdf)
+    - [Dell PowerSwitch SN5400 Product Page](https://www.dell.com/en-us/shop/ipovw/powerswitch-sn5400)
+  - **Dimensions & Weight:** **2U** (`2RU`) 19-inch rack switch; **88 mm (3.46 in)** H × **438 mm (17.2 in)** W × **720 mm (28.3 in)** D (**745 mm / 29.3 in** with fan levers); **23.5 kg (51.81 lb)** weight.
+  - **Airflow, Cooling Method & Fan Trays:** **`front-to-rear`** (`P2C` / `C2P` depending on SKU) chassis airflow; **Air Cooling** (**4 hot-swappable fan trays / modules**, `3+1` redundancy; `0°C–40°C` operating, `-40°C–70°C` non-operating, `10%–85%` operating RH, `3,050 m` max altitude).
+  - **CPU:** **Hexa-core (6-core) Intel Xeon Coffee Lake E-2276ME** x86 control processor with Secure Boot.
+  - **PCIe Slots & Networking:** **PCIe Gen3 x4** bus; single **NVIDIA Spectrum-4** NPU (`25.6 Tbps`, `33.3 Bpps`) + **64 × QSFP56-DD** 400GbE ports + **2 × SFP28** 25GbE ports + 1 × RJ45 management + 1 × RJ45 serial console + 1 × USB 3.0 Type-A. Internal expansion PCIe slot count is not separately listed on the public switch datasheet.
+  - **RAM & Storage:** **32 GB DDR4** system memory; **160 GB SSD** internal system storage + **1 × USB 3.0 Type-A** storage port.
+  - **Power Supply & Global Power Consumption:** Dual (`2 ×`) redundant power supplies (`200–264 VAC`, rated `220–240 VAC`, `16 A`, `50–60 Hz`); **670 W** typical with passive cables (ATIS).
+module-bays:
+  - name: FanTray-1
+    position: "1"
+    description: "Hot-swappable fan tray bay 1 (3+1 fan redundancy)"
+  - name: FanTray-2
+    position: "2"
+    description: "Hot-swappable fan tray bay 2 (3+1 fan redundancy)"
+  - name: FanTray-3
+    position: "3"
+    description: "Hot-swappable fan tray bay 3 (3+1 fan redundancy)"
+  - name: FanTray-4
+    position: "4"
+    description: "Hot-swappable fan tray bay 4 (3+1 fan redundancy)"
+  - name: PSU-Bay-1
+    position: "1"
+    description: "Hot-swappable power supply bay 1 (200-264 VAC)"
+  - name: PSU-Bay-2
+    position: "2"
+    description: "Hot-swappable power supply bay 2 (200-264 VAC)"
+console-ports:
+  - name: Console-Serial
+    type: rj-45
+    description: "RJ45 serial console management port"
+power-ports:
+  - name: PSU-1
+    type: iec-60320-c14
+    maximum_draw: 1500
+    allocated_draw: 670
+    description: "Power supply 1 (200-264 VAC, 16 A, 50-60 Hz; 670W passive ATIS typical)"
+  - name: PSU-2
+    type: iec-60320-c14
+    maximum_draw: 1500
+    allocated_draw: 670
+    description: "Redundant power supply 2 (200-264 VAC, 16 A, 50-60 Hz; 670W passive ATIS typical)"
+interfaces:
+  - name: MGMT-OOB
+    type: 1000base-t
+    mgmt_only: true
+    description: "Dedicated RJ45 10/100/1000Base-T out-of-band management port"
+  - name: Ethernet1
+    type: 400gbase-x-qsfpdd
+    description: "QSFP56-DD Port 1 (10/25/40/50/100/200/400GbE)"
+  - name: Ethernet2
+    type: 400gbase-x-qsfpdd
+    description: "QSFP56-DD Port 2 (10/25/40/50/100/200/400GbE)"
+  - name: Ethernet3
+    type: 400gbase-x-qsfpdd
+    description: "QSFP56-DD Port 3 (10/25/40/50/100/200/400GbE)"
+  - name: Ethernet4
+    type: 400gbase-x-qsfpdd
+    description: "QSFP56-DD Port 4 (10/25/40/50/100/200/400GbE)"
+  - name: Ethernet5
+    type: 400gbase-x-qsfpdd
+    description: "QSFP56-DD Port 5 (10/25/40/50/100/200/400GbE)"
+  - name: Ethernet6
+    type: 400gbase-x-qsfpdd
+    description: "QSFP56-DD Port 6 (10/25/40/50/100/200/400GbE)"
+  - name: Ethernet7
+    type: 400gbase-x-qsfpdd
+    description: "QSFP56-DD Port 7 (10/25/40/50/100/200/400GbE)"
+  - name: Ethernet8
+    type: 400gbase-x-qsfpdd
+    description: "QSFP56-DD Port 8 (10/25/40/50/100/200/400GbE)"
+  - name: Ethernet9
+    type: 400gbase-x-qsfpdd
+    description: "QSFP56-DD Port 9 (10/25/40/50/100/200/400GbE)"
+  - name: Ethernet10
+    type: 400gbase-x-qsfpdd
+    description: "QSFP56-DD Port 10 (10/25/40/50/100/200/400GbE)"
+  - name: Ethernet11
+    type: 400gbase-x-qsfpdd
+    description: "QSFP56-DD Port 11 (10/25/40/50/100/200/400GbE)"
+  - name: Ethernet12
+    type: 400gbase-x-qsfpdd
+    description: "QSFP56-DD Port 12 (10/25/40/50/100/200/400GbE)"
+  - name: Ethernet13
+    type: 400gbase-x-qsfpdd
+    description: "QSFP56-DD Port 13 (10/25/40/50/100/200/400GbE)"
+  - name: Ethernet14
+    type: 400gbase-x-qsfpdd
+    description: "QSFP56-DD Port 14 (10/25/40/50/100/200/400GbE)"
+  - name: Ethernet15
+    type: 400gbase-x-qsfpdd
+    description: "QSFP56-DD Port 15 (10/25/40/50/100/200/400GbE)"
+  - name: Ethernet16
+    type: 400gbase-x-qsfpdd
+    description: "QSFP56-DD Port 16 (10/25/40/50/100/200/400GbE)"
+  - name: Ethernet17
+    type: 400gbase-x-qsfpdd
+    description: "QSFP56-DD Port 17 (10/25/40/50/100/200/400GbE)"
+  - name: Ethernet18
+    type: 400gbase-x-qsfpdd
+    description: "QSFP56-DD Port 18 (10/25/40/50/100/200/400GbE)"
+  - name: Ethernet19
+    type: 400gbase-x-qsfpdd
+    description: "QSFP56-DD Port 19 (10/25/40/50/100/200/400GbE)"
+  - name: Ethernet20
+    type: 400gbase-x-qsfpdd
+    description: "QSFP56-DD Port 20 (10/25/40/50/100/200/400GbE)"
+  - name: Ethernet21
+    type: 400gbase-x-qsfpdd
+    description: "QSFP56-DD Port 21 (10/25/40/50/100/200/400GbE)"
+  - name: Ethernet22
+    type: 400gbase-x-qsfpdd
+    description: "QSFP56-DD Port 22 (10/25/40/50/100/200/400GbE)"
+  - name: Ethernet23
+    type: 400gbase-x-qsfpdd
+    description: "QSFP56-DD Port 23 (10/25/40/50/100/200/400GbE)"
+  - name: Ethernet24
+    type: 400gbase-x-qsfpdd
+    description: "QSFP56-DD Port 24 (10/25/40/50/100/200/400GbE)"
+  - name: Ethernet25
+    type: 400gbase-x-qsfpdd
+    description: "QSFP56-DD Port 25 (10/25/40/50/100/200/400GbE)"
+  - name: Ethernet26
+    type: 400gbase-x-qsfpdd
+    description: "QSFP56-DD Port 26 (10/25/40/50/100/200/400GbE)"
+  - name: Ethernet27
+    type: 400gbase-x-qsfpdd
+    description: "QSFP56-DD Port 27 (10/25/40/50/100/200/400GbE)"
+  - name: Ethernet28
+    type: 400gbase-x-qsfpdd
+    description: "QSFP56-DD Port 28 (10/25/40/50/100/200/400GbE)"
+  - name: Ethernet29
+    type: 400gbase-x-qsfpdd
+    description: "QSFP56-DD Port 29 (10/25/40/50/100/200/400GbE)"
+  - name: Ethernet30
+    type: 400gbase-x-qsfpdd
+    description: "QSFP56-DD Port 30 (10/25/40/50/100/200/400GbE)"
+  - name: Ethernet31
+    type: 400gbase-x-qsfpdd
+    description: "QSFP56-DD Port 31 (10/25/40/50/100/200/400GbE)"
+  - name: Ethernet32
+    type: 400gbase-x-qsfpdd
+    description: "QSFP56-DD Port 32 (10/25/40/50/100/200/400GbE)"
+  - name: Ethernet33
+    type: 400gbase-x-qsfpdd
+    description: "QSFP56-DD Port 33 (10/25/40/50/100/200/400GbE)"
+  - name: Ethernet34
+    type: 400gbase-x-qsfpdd
+    description: "QSFP56-DD Port 34 (10/25/40/50/100/200/400GbE)"
+  - name: Ethernet35
+    type: 400gbase-x-qsfpdd
+    description: "QSFP56-DD Port 35 (10/25/40/50/100/200/400GbE)"
+  - name: Ethernet36
+    type: 400gbase-x-qsfpdd
+    description: "QSFP56-DD Port 36 (10/25/40/50/100/200/400GbE)"
+  - name: Ethernet37
+    type: 400gbase-x-qsfpdd
+    description: "QSFP56-DD Port 37 (10/25/40/50/100/200/400GbE)"
+  - name: Ethernet38
+    type: 400gbase-x-qsfpdd
+    description: "QSFP56-DD Port 38 (10/25/40/50/100/200/400GbE)"
+  - name: Ethernet39
+    type: 400gbase-x-qsfpdd
+    description: "QSFP56-DD Port 39 (10/25/40/50/100/200/400GbE)"
+  - name: Ethernet40
+    type: 400gbase-x-qsfpdd
+    description: "QSFP56-DD Port 40 (10/25/40/50/100/200/400GbE)"
+  - name: Ethernet41
+    type: 400gbase-x-qsfpdd
+    description: "QSFP56-DD Port 41 (10/25/40/50/100/200/400GbE)"
+  - name: Ethernet42
+    type: 400gbase-x-qsfpdd
+    description: "QSFP56-DD Port 42 (10/25/40/50/100/200/400GbE)"
+  - name: Ethernet43
+    type: 400gbase-x-qsfpdd
+    description: "QSFP56-DD Port 43 (10/25/40/50/100/200/400GbE)"
+  - name: Ethernet44
+    type: 400gbase-x-qsfpdd
+    description: "QSFP56-DD Port 44 (10/25/40/50/100/200/400GbE)"
+  - name: Ethernet45
+    type: 400gbase-x-qsfpdd
+    description: "QSFP56-DD Port 45 (10/25/40/50/100/200/400GbE)"
+  - name: Ethernet46
+    type: 400gbase-x-qsfpdd
+    description: "QSFP56-DD Port 46 (10/25/40/50/100/200/400GbE)"
+  - name: Ethernet47
+    type: 400gbase-x-qsfpdd
+    description: "QSFP56-DD Port 47 (10/25/40/50/100/200/400GbE)"
+  - name: Ethernet48
+    type: 400gbase-x-qsfpdd
+    description: "QSFP56-DD Port 48 (10/25/40/50/100/200/400GbE)"
+  - name: Ethernet49
+    type: 400gbase-x-qsfpdd
+    description: "QSFP56-DD Port 49 (10/25/40/50/100/200/400GbE)"
+  - name: Ethernet50
+    type: 400gbase-x-qsfpdd
+    description: "QSFP56-DD Port 50 (10/25/40/50/100/200/400GbE)"
+  - name: Ethernet51
+    type: 400gbase-x-qsfpdd
+    description: "QSFP56-DD Port 51 (10/25/40/50/100/200/400GbE)"
+  - name: Ethernet52
+    type: 400gbase-x-qsfpdd
+    description: "QSFP56-DD Port 52 (10/25/40/50/100/200/400GbE)"
+  - name: Ethernet53
+    type: 400gbase-x-qsfpdd
+    description: "QSFP56-DD Port 53 (10/25/40/50/100/200/400GbE)"
+  - name: Ethernet54
+    type: 400gbase-x-qsfpdd
+    description: "QSFP56-DD Port 54 (10/25/40/50/100/200/400GbE)"
+  - name: Ethernet55
+    type: 400gbase-x-qsfpdd
+    description: "QSFP56-DD Port 55 (10/25/40/50/100/200/400GbE)"
+  - name: Ethernet56
+    type: 400gbase-x-qsfpdd
+    description: "QSFP56-DD Port 56 (10/25/40/50/100/200/400GbE)"
+  - name: Ethernet57
+    type: 400gbase-x-qsfpdd
+    description: "QSFP56-DD Port 57 (10/25/40/50/100/200/400GbE)"
+  - name: Ethernet58
+    type: 400gbase-x-qsfpdd
+    description: "QSFP56-DD Port 58 (10/25/40/50/100/200/400GbE)"
+  - name: Ethernet59
+    type: 400gbase-x-qsfpdd
+    description: "QSFP56-DD Port 59 (10/25/40/50/100/200/400GbE)"
+  - name: Ethernet60
+    type: 400gbase-x-qsfpdd
+    description: "QSFP56-DD Port 60 (10/25/40/50/100/200/400GbE)"
+  - name: Ethernet61
+    type: 400gbase-x-qsfpdd
+    description: "QSFP56-DD Port 61 (10/25/40/50/100/200/400GbE)"
+  - name: Ethernet62
+    type: 400gbase-x-qsfpdd
+    description: "QSFP56-DD Port 62 (10/25/40/50/100/200/400GbE)"
+  - name: Ethernet63
+    type: 400gbase-x-qsfpdd
+    description: "QSFP56-DD Port 63 (10/25/40/50/100/200/400GbE)"
+  - name: Ethernet64
+    type: 400gbase-x-qsfpdd
+    description: "QSFP56-DD Port 64 (10/25/40/50/100/200/400GbE)"
+  - name: Ethernet65
+    type: 25gbase-x-sfp28
+    description: "SFP28 Port 1 (1/10/25GbE)"
+  - name: Ethernet66
+    type: 25gbase-x-sfp28
+    description: "SFP28 Port 2 (1/10/25GbE)"

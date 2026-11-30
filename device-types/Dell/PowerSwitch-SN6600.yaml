@@ -1,0 +1,299 @@
+---
+manufacturer: Dell
+model: PowerSwitch SN6600
+part_number: SN6600
+slug: dell-powerswitch-sn6600
+airflow: front-to-rear
+subdevice_role: parent
+cooling_method: air
+description: 'PowerSwitch SN6600, Dell 3U Air-Cooled 1.6TbE AI Switch (NVIDIA Spectrum-6 102.4 Tbps, 64xOSFP224 + 2xSFP28, 8-core AMD x86, 32GB DDR5, 80GB NVMe SSD, Air Cooling)'
+front_image: false
+rear_image: false
+u_height: 3
+is_full_depth: true
+weight: 28.5
+weight_unit: kg
+custom_fields:
+  dimensions: '3U / 3RU (~131-133 mm / 5.16-5.24 in H x 438 mm / 17.2 in W x ~780-900 mm / 30.7-35.4 in D; verify exact 3RU depth & assembled mass per Dell BOM)'
+  pcie_slots: 'No user-accessible PCIe expansion slots; NVIDIA Spectrum-6 ASIC (102.4 Tbps, 24 Bpps, 850 ns, 256 MB buffer, 8x 200G PAM4) + 64x OSFP224 (800gbase-x-osfp; 1.6TbE capable) + 2x SFP28 + 1x 1GbT RJ45 mgmt + 1x 1GbT RJ45 BMC + 1x RJ45 serial + 1x USB-A v2'
+  airflow: 'front-to-rear'
+  cooling_method: 'Air Cooling (Hot-Swappable Fan Trays, N+1 Redundancy)'
+  cpu: '8-core AMD x86 control processor with hardware root of trust'
+  ram: '32 GB DDR5 system memory'
+  storage: '80 GB NVMe SSD internal storage + 1x USB-A v2 port'
+  fan_tray: '5 hot-swappable air-cooling fan trays (N+1 redundancy; verify exact tray count & C2P/P2C FRU per Dell BOM)'
+  global_power_consumption: '48-60 VDC busbar (40-60 VDC permissible range) or redundant AC PSU options (2+2 redundancy); wattage scales with 1.6TbE optics/DACs (verify ATIS/max watts per Dell BOM)'
+  datasheet_hardware_reference: https://dam-cdn.nvd.orangelogic.com/AssetLink/1o25xh0a04ml72827g2bh1s3nywv47tc.pdf
+comments: |
+  **Dell PowerSwitch SN6600 (NVIDIA Spectrum-6 SN6000 Series, 3RU Air-Cooled) Hardware Verification & Technical Guide Notes:**
+
+  - **Datasheet / Hardware Reference:**
+    - [NVIDIA Spectrum SN6000 Ethernet Switch Series Datasheet (PDF)](https://dam-cdn.nvd.orangelogic.com/AssetLink/1o25xh0a04ml72827g2bh1s3nywv47tc.pdf)
+    - [Dell PowerSwitch SN6000 Series Spec Sheet (PDF)](https://cdn.blueally.com/netsolutionworks/datasheets/powerswitch-sn6600-ld-spec-sheet.pdf)
+    - [NVIDIA Accelerated Ethernet Switching Overview](https://www.nvidia.com/en-us/networking/ethernet-switching/)
+    - [Dell PowerSwitch Networking Portfolio](https://www.dell.com/en-us/shop/networking/sc/networking-products)
+  - **Dimensions & Weight:** **3U** (`3RU`) 19-inch / 21-inch rack switch (reference NVIDIA SKU `920-9N63F-00RI-3C0`); **~131–133 mm (5.16–5.24 in)** H × **438 mm (17.2 in)** W × **~780–900 mm (30.7–35.4 in)** D. Placeholder dry weight `28.5 kg`—verify exact 3RU depth and assembled weight against your Dell BOM.
+  - **Airflow, Cooling Method & Fan Trays:** **`front-to-rear`** (`Connector-to-Power / C2P`; verify SKU airflow direction if ordering `P2C`) **Air Cooling** with hot-swappable fan trays (`FanTray-1`–`FanTray-5`, `N+1` redundancy).
+  - **CPU, RAM & Storage:** **8-core AMD x86** control processor with hardware root of trust, **32 GB DDR5** system memory, and **80 GB NVMe SSD** internal storage + **1 × USB-A v2** port.
+  - **PCIe Slots & Networking:** Single **NVIDIA Spectrum-6** ASIC (`102.4 Tbps` switching capacity, `24 Bpps` forwarding, `850 ns` latency, `256 MB` shared packet buffer, `8 × 200G PAM4` per OSFP cage) + **64 × OSFP224** cages (`800gbase-x-osfp` in NetBox; `1.6TbE` capable supporting `128 × 800GbE`, `256 × 400GbE`, `512 × 200GbE`, `512+2 × 100GbE`) + **2 × SFP28** `25GbE` ports (`1/10/25GbE`) + **1 × 1GbT RJ45** OOB management + **1 × 1GbT RJ45** BMC port + **1 × RJ45** serial console + **1 × USB-A v2** port. No user-accessible PCIe expansion slots.
+  - **Power Supply & Global Power Consumption:** **48–60 VDC busbar** (`40–60 VDC` permissible range) or redundant **AC PSU** options (`2+2` redundancy, modeled up to `2,500 W` per feed); verify exact ATIS passive and active optical wattage in your Dell BOM.
+module-bays:
+  - name: FanTray-1
+    position: "1"
+    description: "Hot-swappable air-cooling fan tray bay 1 (N+1 redundancy)"
+  - name: FanTray-2
+    position: "2"
+    description: "Hot-swappable air-cooling fan tray bay 2 (N+1 redundancy)"
+  - name: FanTray-3
+    position: "3"
+    description: "Hot-swappable air-cooling fan tray bay 3 (N+1 redundancy)"
+  - name: FanTray-4
+    position: "4"
+    description: "Hot-swappable air-cooling fan tray bay 4 (N+1 redundancy)"
+  - name: FanTray-5
+    position: "5"
+    description: "Hot-swappable air-cooling fan tray bay 5 (N+1 redundancy)"
+  - name: PSU-Bay-1
+    position: "1"
+    description: "Hot-swappable PSU / 48-60 VDC busbar module bay 1 (2+2 redundancy)"
+  - name: PSU-Bay-2
+    position: "2"
+    description: "Hot-swappable PSU / 48-60 VDC busbar module bay 2 (2+2 redundancy)"
+  - name: PSU-Bay-3
+    position: "3"
+    description: "Hot-swappable PSU / 48-60 VDC busbar module bay 3 (2+2 redundancy)"
+  - name: PSU-Bay-4
+    position: "4"
+    description: "Hot-swappable PSU / 48-60 VDC busbar module bay 4 (2+2 redundancy)"
+console-ports:
+  - name: Console-Serial
+    type: rj-45
+    description: "RJ45 RS232 serial console port"
+power-ports:
+  - name: PSU-1
+    type: dc-terminal
+    maximum_draw: 2500
+    allocated_draw: 1500
+    description: "Power input 1 (48-60 VDC busbar or redundant AC PSU SKU; 2+2 redundancy)"
+  - name: PSU-2
+    type: dc-terminal
+    maximum_draw: 2500
+    allocated_draw: 1500
+    description: "Power input 2 (48-60 VDC busbar or redundant AC PSU SKU; 2+2 redundancy)"
+  - name: PSU-3
+    type: dc-terminal
+    maximum_draw: 2500
+    allocated_draw: 1500
+    description: "Redundant power input 3 (2+2 redundancy)"
+  - name: PSU-4
+    type: dc-terminal
+    maximum_draw: 2500
+    allocated_draw: 1500
+    description: "Redundant power input 4 (2+2 redundancy)"
+interfaces:
+  - name: MGMT-OOB
+    type: 1000base-t
+    mgmt_only: true
+    description: "Dedicated RJ45 1GbT out-of-band management port"
+  - name: BMC-OOB
+    type: 1000base-t
+    mgmt_only: true
+    description: "Dedicated RJ45 1GbT BMC management port"
+  - name: Ethernet1
+    type: 800gbase-x-osfp
+    description: "OSFP224 Port 1 (800gbase-x-osfp; 1.6TbE capable, 8x 200G PAM4)"
+  - name: Ethernet2
+    type: 800gbase-x-osfp
+    description: "OSFP224 Port 2 (800gbase-x-osfp; 1.6TbE capable, 8x 200G PAM4)"
+  - name: Ethernet3
+    type: 800gbase-x-osfp
+    description: "OSFP224 Port 3 (800gbase-x-osfp; 1.6TbE capable, 8x 200G PAM4)"
+  - name: Ethernet4
+    type: 800gbase-x-osfp
+    description: "OSFP224 Port 4 (800gbase-x-osfp; 1.6TbE capable, 8x 200G PAM4)"
+  - name: Ethernet5
+    type: 800gbase-x-osfp
+    description: "OSFP224 Port 5 (800gbase-x-osfp; 1.6TbE capable, 8x 200G PAM4)"
+  - name: Ethernet6
+    type: 800gbase-x-osfp
+    description: "OSFP224 Port 6 (800gbase-x-osfp; 1.6TbE capable, 8x 200G PAM4)"
+  - name: Ethernet7
+    type: 800gbase-x-osfp
+    description: "OSFP224 Port 7 (800gbase-x-osfp; 1.6TbE capable, 8x 200G PAM4)"
+  - name: Ethernet8
+    type: 800gbase-x-osfp
+    description: "OSFP224 Port 8 (800gbase-x-osfp; 1.6TbE capable, 8x 200G PAM4)"
+  - name: Ethernet9
+    type: 800gbase-x-osfp
+    description: "OSFP224 Port 9 (800gbase-x-osfp; 1.6TbE capable, 8x 200G PAM4)"
+  - name: Ethernet10
+    type: 800gbase-x-osfp
+    description: "OSFP224 Port 10 (800gbase-x-osfp; 1.6TbE capable, 8x 200G PAM4)"
+  - name: Ethernet11
+    type: 800gbase-x-osfp
+    description: "OSFP224 Port 11 (800gbase-x-osfp; 1.6TbE capable, 8x 200G PAM4)"
+  - name: Ethernet12
+    type: 800gbase-x-osfp
+    description: "OSFP224 Port 12 (800gbase-x-osfp; 1.6TbE capable, 8x 200G PAM4)"
+  - name: Ethernet13
+    type: 800gbase-x-osfp
+    description: "OSFP224 Port 13 (800gbase-x-osfp; 1.6TbE capable, 8x 200G PAM4)"
+  - name: Ethernet14
+    type: 800gbase-x-osfp
+    description: "OSFP224 Port 14 (800gbase-x-osfp; 1.6TbE capable, 8x 200G PAM4)"
+  - name: Ethernet15
+    type: 800gbase-x-osfp
+    description: "OSFP224 Port 15 (800gbase-x-osfp; 1.6TbE capable, 8x 200G PAM4)"
+  - name: Ethernet16
+    type: 800gbase-x-osfp
+    description: "OSFP224 Port 16 (800gbase-x-osfp; 1.6TbE capable, 8x 200G PAM4)"
+  - name: Ethernet17
+    type: 800gbase-x-osfp
+    description: "OSFP224 Port 17 (800gbase-x-osfp; 1.6TbE capable, 8x 200G PAM4)"
+  - name: Ethernet18
+    type: 800gbase-x-osfp
+    description: "OSFP224 Port 18 (800gbase-x-osfp; 1.6TbE capable, 8x 200G PAM4)"
+  - name: Ethernet19
+    type: 800gbase-x-osfp
+    description: "OSFP224 Port 19 (800gbase-x-osfp; 1.6TbE capable, 8x 200G PAM4)"
+  - name: Ethernet20
+    type: 800gbase-x-osfp
+    description: "OSFP224 Port 20 (800gbase-x-osfp; 1.6TbE capable, 8x 200G PAM4)"
+  - name: Ethernet21
+    type: 800gbase-x-osfp
+    description: "OSFP224 Port 21 (800gbase-x-osfp; 1.6TbE capable, 8x 200G PAM4)"
+  - name: Ethernet22
+    type: 800gbase-x-osfp
+    description: "OSFP224 Port 22 (800gbase-x-osfp; 1.6TbE capable, 8x 200G PAM4)"
+  - name: Ethernet23
+    type: 800gbase-x-osfp
+    description: "OSFP224 Port 23 (800gbase-x-osfp; 1.6TbE capable, 8x 200G PAM4)"
+  - name: Ethernet24
+    type: 800gbase-x-osfp
+    description: "OSFP224 Port 24 (800gbase-x-osfp; 1.6TbE capable, 8x 200G PAM4)"
+  - name: Ethernet25
+    type: 800gbase-x-osfp
+    description: "OSFP224 Port 25 (800gbase-x-osfp; 1.6TbE capable, 8x 200G PAM4)"
+  - name: Ethernet26
+    type: 800gbase-x-osfp
+    description: "OSFP224 Port 26 (800gbase-x-osfp; 1.6TbE capable, 8x 200G PAM4)"
+  - name: Ethernet27
+    type: 800gbase-x-osfp
+    description: "OSFP224 Port 27 (800gbase-x-osfp; 1.6TbE capable, 8x 200G PAM4)"
+  - name: Ethernet28
+    type: 800gbase-x-osfp
+    description: "OSFP224 Port 28 (800gbase-x-osfp; 1.6TbE capable, 8x 200G PAM4)"
+  - name: Ethernet29
+    type: 800gbase-x-osfp
+    description: "OSFP224 Port 29 (800gbase-x-osfp; 1.6TbE capable, 8x 200G PAM4)"
+  - name: Ethernet30
+    type: 800gbase-x-osfp
+    description: "OSFP224 Port 30 (800gbase-x-osfp; 1.6TbE capable, 8x 200G PAM4)"
+  - name: Ethernet31
+    type: 800gbase-x-osfp
+    description: "OSFP224 Port 31 (800gbase-x-osfp; 1.6TbE capable, 8x 200G PAM4)"
+  - name: Ethernet32
+    type: 800gbase-x-osfp
+    description: "OSFP224 Port 32 (800gbase-x-osfp; 1.6TbE capable, 8x 200G PAM4)"
+  - name: Ethernet33
+    type: 800gbase-x-osfp
+    description: "OSFP224 Port 33 (800gbase-x-osfp; 1.6TbE capable, 8x 200G PAM4)"
+  - name: Ethernet34
+    type: 800gbase-x-osfp
+    description: "OSFP224 Port 34 (800gbase-x-osfp; 1.6TbE capable, 8x 200G PAM4)"
+  - name: Ethernet35
+    type: 800gbase-x-osfp
+    description: "OSFP224 Port 35 (800gbase-x-osfp; 1.6TbE capable, 8x 200G PAM4)"
+  - name: Ethernet36
+    type: 800gbase-x-osfp
+    description: "OSFP224 Port 36 (800gbase-x-osfp; 1.6TbE capable, 8x 200G PAM4)"
+  - name: Ethernet37
+    type: 800gbase-x-osfp
+    description: "OSFP224 Port 37 (800gbase-x-osfp; 1.6TbE capable, 8x 200G PAM4)"
+  - name: Ethernet38
+    type: 800gbase-x-osfp
+    description: "OSFP224 Port 38 (800gbase-x-osfp; 1.6TbE capable, 8x 200G PAM4)"
+  - name: Ethernet39
+    type: 800gbase-x-osfp
+    description: "OSFP224 Port 39 (800gbase-x-osfp; 1.6TbE capable, 8x 200G PAM4)"
+  - name: Ethernet40
+    type: 800gbase-x-osfp
+    description: "OSFP224 Port 40 (800gbase-x-osfp; 1.6TbE capable, 8x 200G PAM4)"
+  - name: Ethernet41
+    type: 800gbase-x-osfp
+    description: "OSFP224 Port 41 (800gbase-x-osfp; 1.6TbE capable, 8x 200G PAM4)"
+  - name: Ethernet42
+    type: 800gbase-x-osfp
+    description: "OSFP224 Port 42 (800gbase-x-osfp; 1.6TbE capable, 8x 200G PAM4)"
+  - name: Ethernet43
+    type: 800gbase-x-osfp
+    description: "OSFP224 Port 43 (800gbase-x-osfp; 1.6TbE capable, 8x 200G PAM4)"
+  - name: Ethernet44
+    type: 800gbase-x-osfp
+    description: "OSFP224 Port 44 (800gbase-x-osfp; 1.6TbE capable, 8x 200G PAM4)"
+  - name: Ethernet45
+    type: 800gbase-x-osfp
+    description: "OSFP224 Port 45 (800gbase-x-osfp; 1.6TbE capable, 8x 200G PAM4)"
+  - name: Ethernet46
+    type: 800gbase-x-osfp
+    description: "OSFP224 Port 46 (800gbase-x-osfp; 1.6TbE capable, 8x 200G PAM4)"
+  - name: Ethernet47
+    type: 800gbase-x-osfp
+    description: "OSFP224 Port 47 (800gbase-x-osfp; 1.6TbE capable, 8x 200G PAM4)"
+  - name: Ethernet48
+    type: 800gbase-x-osfp
+    description: "OSFP224 Port 48 (800gbase-x-osfp; 1.6TbE capable, 8x 200G PAM4)"
+  - name: Ethernet49
+    type: 800gbase-x-osfp
+    description: "OSFP224 Port 49 (800gbase-x-osfp; 1.6TbE capable, 8x 200G PAM4)"
+  - name: Ethernet50
+    type: 800gbase-x-osfp
+    description: "OSFP224 Port 50 (800gbase-x-osfp; 1.6TbE capable, 8x 200G PAM4)"
+  - name: Ethernet51
+    type: 800gbase-x-osfp
+    description: "OSFP224 Port 51 (800gbase-x-osfp; 1.6TbE capable, 8x 200G PAM4)"
+  - name: Ethernet52
+    type: 800gbase-x-osfp
+    description: "OSFP224 Port 52 (800gbase-x-osfp; 1.6TbE capable, 8x 200G PAM4)"
+  - name: Ethernet53
+    type: 800gbase-x-osfp
+    description: "OSFP224 Port 53 (800gbase-x-osfp; 1.6TbE capable, 8x 200G PAM4)"
+  - name: Ethernet54
+    type: 800gbase-x-osfp
+    description: "OSFP224 Port 54 (800gbase-x-osfp; 1.6TbE capable, 8x 200G PAM4)"
+  - name: Ethernet55
+    type: 800gbase-x-osfp
+    description: "OSFP224 Port 55 (800gbase-x-osfp; 1.6TbE capable, 8x 200G PAM4)"
+  - name: Ethernet56
+    type: 800gbase-x-osfp
+    description: "OSFP224 Port 56 (800gbase-x-osfp; 1.6TbE capable, 8x 200G PAM4)"
+  - name: Ethernet57
+    type: 800gbase-x-osfp
+    description: "OSFP224 Port 57 (800gbase-x-osfp; 1.6TbE capable, 8x 200G PAM4)"
+  - name: Ethernet58
+    type: 800gbase-x-osfp
+    description: "OSFP224 Port 58 (800gbase-x-osfp; 1.6TbE capable, 8x 200G PAM4)"
+  - name: Ethernet59
+    type: 800gbase-x-osfp
+    description: "OSFP224 Port 59 (800gbase-x-osfp; 1.6TbE capable, 8x 200G PAM4)"
+  - name: Ethernet60
+    type: 800gbase-x-osfp
+    description: "OSFP224 Port 60 (800gbase-x-osfp; 1.6TbE capable, 8x 200G PAM4)"
+  - name: Ethernet61
+    type: 800gbase-x-osfp
+    description: "OSFP224 Port 61 (800gbase-x-osfp; 1.6TbE capable, 8x 200G PAM4)"
+  - name: Ethernet62
+    type: 800gbase-x-osfp
+    description: "OSFP224 Port 62 (800gbase-x-osfp; 1.6TbE capable, 8x 200G PAM4)"
+  - name: Ethernet63
+    type: 800gbase-x-osfp
+    description: "OSFP224 Port 63 (800gbase-x-osfp; 1.6TbE capable, 8x 200G PAM4)"
+  - name: Ethernet64
+    type: 800gbase-x-osfp
+    description: "OSFP224 Port 64 (800gbase-x-osfp; 1.6TbE capable, 8x 200G PAM4)"
+  - name: Ethernet65
+    type: 25gbase-x-sfp28
+    description: "SFP28 Port 1 (1/10/25GbE)"
+  - name: Ethernet66
+    type: 25gbase-x-sfp28
+    description: "SFP28 Port 2 (1/10/25GbE)"

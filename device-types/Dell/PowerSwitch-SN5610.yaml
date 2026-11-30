@@ -1,0 +1,297 @@
+---
+manufacturer: Dell
+model: PowerSwitch SN5610
+part_number: SN5610
+slug: dell-powerswitch-sn5610
+airflow: rear-to-front
+cooling_method: air
+subdevice_role: parent
+description: 'PowerSwitch SN5610, Dell 2U Air-Cooled 800GbE AI Switch (NVIDIA Spectrum-4 51.2 Tbps, 64x OSFP + 2x SFP28, 8-core AMD EPYC 3251, PCIe Gen3 x4, 32 GB DDR4, 80 GB NVMe SSD, 5 fan trays, 4 PSUs)'
+front_image: false
+rear_image: false
+u_height: 2
+is_full_depth: true
+weight: 26.9
+weight_unit: kg
+custom_fields:
+  dimensions: '2U / 2RU (88 mm / 3.46 in H x 438 mm / 17.2 in W x 775 mm / 30.5 in D; 796 mm / 31.3 in with fan levers; 26.9 kg / 59.3 lb)'
+  pcie_slots: 'PCIe Gen3 x4 host interface; NVIDIA Spectrum-4 ASIC (51.2 Tbps, 33.3 Bpps, <850 ns, 160 MB buffer) + 64x OSFP + 2x SFP28 + 1GbE RJ45 mgmt + RS232 RJ45 + USB Type-A'
+  airflow: 'rear-to-front'
+  cooling_method: 'Air Cooling'
+  cpu: '8-core AMD EPYC 3251 x86 control processor with secured boot'
+  ram: '32 GB DDR4 system memory'
+  storage: '80 GB NVMe SSD internal system storage'
+  fan_tray: '5 hot-swappable fan trays / modules (4+1 fan module redundancy; C2P airflow FRU 930-9SFAN-00RM-00F)'
+  global_power_consumption: '900 W typical with passive cables (ATIS) / 2.08 kW (2,080 W) typical with 64 optical modules; 4x 2kW AC PSUs (200-240 VAC, 50-60 Hz, 2+2 redundancy)'
+  datasheet_hardware_reference: https://www.dell.com/en-us/shop/ipovw/powerswitch-sn5610
+comments: |
+  **Dell PowerSwitch SN5610 Verified Hardware Specifications, Spec Sheet & Technical Guide Notes:**
+
+  - **Datasheet / Hardware Reference:**
+    - [Dell PowerSwitch SN5610 Product Page](https://www.dell.com/en-us/shop/ipovw/powerswitch-sn5610)
+    - [NVIDIA Spectrum-4 SN5000 2U Switch Specifications](https://networking-docs.nvidia.com/sn5000hw/specifications)
+    - [NVIDIA SN5000 FRU Replacements](https://networking-docs.nvidia.com/sn5000hw/fru-replacements)
+    - [NVIDIA SN5000 Accessory and Replacement Parts](https://networking-docs.nvidia.com/sn5000hw/accessory-and-replacement-parts)
+    - [Dell AI Fabrics with NVIDIA Spectrum & SONiC](https://www.dell.com/en-us/infohub/articles/ai-fabrics-nvidia-spectrum-with-dell-sonic-proof-of-concept)
+  - **Dimensions & Weight:** **2U** (`2RU`) 19-inch rack switch; **88 mm (3.46 in)** H × **438 mm (17.2 in)** W × **775 mm (30.5 in)** D (**796 mm / 31.3 in** with fan levers; some series sheets list `86.2 mm / 3.39 in H × 788 mm / 31 in D`); **26.9 kg (59.3 lb)** weight.
+  - **Airflow, Cooling Method & Fan Trays:** **`rear-to-front`** (`Connector-to-Power / C2P`) chassis airflow; **Air Cooling** (**5 hot-swappable fan trays / modules**, `4+1` fan module redundancy, C2P FRU `930-9SFAN-00RM-00F`; `0°C–35°C` / `0°C–40°C` operating, `-40°C–70°C` non-operating, `10%–85%` operating RH, `0–3,050 m` altitude).
+  - **CPU:** **Octa-core (8-core) AMD EPYC 3251** x86 control processor with secured boot.
+  - **PCIe Slots & Networking:** **PCIe Gen3 x4** bus; single **NVIDIA Spectrum-4** ASIC (`51.2 Tbps`, `33.3 Bpps`, `<850 ns` latency, `160 MB` shared packet buffer) + **64 × OSFP** 800GbE ports + **2 × SFP28** 25GbE ports + 1 × RJ45 OOB management + 1 × RJ45 serial console + 1 × USB Type-A. Internal expansion PCIe slot count is not separately listed on the public switch datasheet.
+  - **RAM & Storage:** **32 GB DDR4** system memory and **80 GB NVMe SSD** internal system storage.
+  - **Power Supply & Global Power Consumption:** Four (`4 ×`) hot-swappable `2 kW` AC power supplies (`200–240 VAC`, `50–60 Hz`, IEC60320 C14/C15; `2+2` redundancy, operates with at least 2 PSUs connected, FRU `930-9SPSU-00RA-00C`); **900 W typical** with passive cables (ATIS) / **2.08 kW (2,080 W) typical** with 64 optical modules.
+module-bays:
+  - name: FanTray-1
+    position: "1"
+    description: "Hot-swappable C2P fan tray bay 1 (4+1 fan redundancy; FRU 930-9SFAN-00RM-00F)"
+  - name: FanTray-2
+    position: "2"
+    description: "Hot-swappable C2P fan tray bay 2 (4+1 fan redundancy; FRU 930-9SFAN-00RM-00F)"
+  - name: FanTray-3
+    position: "3"
+    description: "Hot-swappable C2P fan tray bay 3 (4+1 fan redundancy; FRU 930-9SFAN-00RM-00F)"
+  - name: FanTray-4
+    position: "4"
+    description: "Hot-swappable C2P fan tray bay 4 (4+1 fan redundancy; FRU 930-9SFAN-00RM-00F)"
+  - name: FanTray-5
+    position: "5"
+    description: "Hot-swappable C2P fan tray bay 5 (4+1 fan redundancy; FRU 930-9SFAN-00RM-00F)"
+  - name: PSU-Bay-1
+    position: "1"
+    description: "Hot-swappable 2kW AC PSU bay 1 (2+2 redundancy; FRU 930-9SPSU-00RA-00C)"
+  - name: PSU-Bay-2
+    position: "2"
+    description: "Hot-swappable 2kW AC PSU bay 2 (2+2 redundancy; FRU 930-9SPSU-00RA-00C)"
+  - name: PSU-Bay-3
+    position: "3"
+    description: "Hot-swappable 2kW AC PSU bay 3 (2+2 redundancy; FRU 930-9SPSU-00RA-00C)"
+  - name: PSU-Bay-4
+    position: "4"
+    description: "Hot-swappable 2kW AC PSU bay 4 (2+2 redundancy; FRU 930-9SPSU-00RA-00C)"
+console-ports:
+  - name: Console-Serial
+    type: rj-45
+    description: "RJ45 serial console management port"
+power-ports:
+  - name: PSU-1
+    type: iec-60320-c14
+    maximum_draw: 2000
+    allocated_draw: 900
+    description: "AC power supply 1 (200-240 VAC, 50-60 Hz; 2kW max, 2+2 redundancy)"
+  - name: PSU-2
+    type: iec-60320-c14
+    maximum_draw: 2000
+    allocated_draw: 900
+    description: "AC power supply 2 (200-240 VAC, 50-60 Hz; 2kW max, 2+2 redundancy)"
+  - name: PSU-3
+    type: iec-60320-c14
+    maximum_draw: 2000
+    allocated_draw: 900
+    description: "Redundant AC power supply 3 (200-240 VAC, 50-60 Hz; 2kW max, 2+2 redundancy)"
+  - name: PSU-4
+    type: iec-60320-c14
+    maximum_draw: 2000
+    allocated_draw: 900
+    description: "Redundant AC power supply 4 (200-240 VAC, 50-60 Hz; 2kW max, 2+2 redundancy)"
+interfaces:
+  - name: MGMT-OOB
+    type: 1000base-t
+    mgmt_only: true
+    description: "Dedicated RJ45 out-of-band management port"
+  - name: Ethernet1
+    type: 800gbase-x-osfp
+    description: "OSFP Port 1 (up to 800GbE; 8x 100G PAM4)"
+  - name: Ethernet2
+    type: 800gbase-x-osfp
+    description: "OSFP Port 2 (up to 800GbE; 8x 100G PAM4)"
+  - name: Ethernet3
+    type: 800gbase-x-osfp
+    description: "OSFP Port 3 (up to 800GbE; 8x 100G PAM4)"
+  - name: Ethernet4
+    type: 800gbase-x-osfp
+    description: "OSFP Port 4 (up to 800GbE; 8x 100G PAM4)"
+  - name: Ethernet5
+    type: 800gbase-x-osfp
+    description: "OSFP Port 5 (up to 800GbE; 8x 100G PAM4)"
+  - name: Ethernet6
+    type: 800gbase-x-osfp
+    description: "OSFP Port 6 (up to 800GbE; 8x 100G PAM4)"
+  - name: Ethernet7
+    type: 800gbase-x-osfp
+    description: "OSFP Port 7 (up to 800GbE; 8x 100G PAM4)"
+  - name: Ethernet8
+    type: 800gbase-x-osfp
+    description: "OSFP Port 8 (up to 800GbE; 8x 100G PAM4)"
+  - name: Ethernet9
+    type: 800gbase-x-osfp
+    description: "OSFP Port 9 (up to 800GbE; 8x 100G PAM4)"
+  - name: Ethernet10
+    type: 800gbase-x-osfp
+    description: "OSFP Port 10 (up to 800GbE; 8x 100G PAM4)"
+  - name: Ethernet11
+    type: 800gbase-x-osfp
+    description: "OSFP Port 11 (up to 800GbE; 8x 100G PAM4)"
+  - name: Ethernet12
+    type: 800gbase-x-osfp
+    description: "OSFP Port 12 (up to 800GbE; 8x 100G PAM4)"
+  - name: Ethernet13
+    type: 800gbase-x-osfp
+    description: "OSFP Port 13 (up to 800GbE; 8x 100G PAM4)"
+  - name: Ethernet14
+    type: 800gbase-x-osfp
+    description: "OSFP Port 14 (up to 800GbE; 8x 100G PAM4)"
+  - name: Ethernet15
+    type: 800gbase-x-osfp
+    description: "OSFP Port 15 (up to 800GbE; 8x 100G PAM4)"
+  - name: Ethernet16
+    type: 800gbase-x-osfp
+    description: "OSFP Port 16 (up to 800GbE; 8x 100G PAM4)"
+  - name: Ethernet17
+    type: 800gbase-x-osfp
+    description: "OSFP Port 17 (up to 800GbE; 8x 100G PAM4)"
+  - name: Ethernet18
+    type: 800gbase-x-osfp
+    description: "OSFP Port 18 (up to 800GbE; 8x 100G PAM4)"
+  - name: Ethernet19
+    type: 800gbase-x-osfp
+    description: "OSFP Port 19 (up to 800GbE; 8x 100G PAM4)"
+  - name: Ethernet20
+    type: 800gbase-x-osfp
+    description: "OSFP Port 20 (up to 800GbE; 8x 100G PAM4)"
+  - name: Ethernet21
+    type: 800gbase-x-osfp
+    description: "OSFP Port 21 (up to 800GbE; 8x 100G PAM4)"
+  - name: Ethernet22
+    type: 800gbase-x-osfp
+    description: "OSFP Port 22 (up to 800GbE; 8x 100G PAM4)"
+  - name: Ethernet23
+    type: 800gbase-x-osfp
+    description: "OSFP Port 23 (up to 800GbE; 8x 100G PAM4)"
+  - name: Ethernet24
+    type: 800gbase-x-osfp
+    description: "OSFP Port 24 (up to 800GbE; 8x 100G PAM4)"
+  - name: Ethernet25
+    type: 800gbase-x-osfp
+    description: "OSFP Port 25 (up to 800GbE; 8x 100G PAM4)"
+  - name: Ethernet26
+    type: 800gbase-x-osfp
+    description: "OSFP Port 26 (up to 800GbE; 8x 100G PAM4)"
+  - name: Ethernet27
+    type: 800gbase-x-osfp
+    description: "OSFP Port 27 (up to 800GbE; 8x 100G PAM4)"
+  - name: Ethernet28
+    type: 800gbase-x-osfp
+    description: "OSFP Port 28 (up to 800GbE; 8x 100G PAM4)"
+  - name: Ethernet29
+    type: 800gbase-x-osfp
+    description: "OSFP Port 29 (up to 800GbE; 8x 100G PAM4)"
+  - name: Ethernet30
+    type: 800gbase-x-osfp
+    description: "OSFP Port 30 (up to 800GbE; 8x 100G PAM4)"
+  - name: Ethernet31
+    type: 800gbase-x-osfp
+    description: "OSFP Port 31 (up to 800GbE; 8x 100G PAM4)"
+  - name: Ethernet32
+    type: 800gbase-x-osfp
+    description: "OSFP Port 32 (up to 800GbE; 8x 100G PAM4)"
+  - name: Ethernet33
+    type: 800gbase-x-osfp
+    description: "OSFP Port 33 (up to 800GbE; 8x 100G PAM4)"
+  - name: Ethernet34
+    type: 800gbase-x-osfp
+    description: "OSFP Port 34 (up to 800GbE; 8x 100G PAM4)"
+  - name: Ethernet35
+    type: 800gbase-x-osfp
+    description: "OSFP Port 35 (up to 800GbE; 8x 100G PAM4)"
+  - name: Ethernet36
+    type: 800gbase-x-osfp
+    description: "OSFP Port 36 (up to 800GbE; 8x 100G PAM4)"
+  - name: Ethernet37
+    type: 800gbase-x-osfp
+    description: "OSFP Port 37 (up to 800GbE; 8x 100G PAM4)"
+  - name: Ethernet38
+    type: 800gbase-x-osfp
+    description: "OSFP Port 38 (up to 800GbE; 8x 100G PAM4)"
+  - name: Ethernet39
+    type: 800gbase-x-osfp
+    description: "OSFP Port 39 (up to 800GbE; 8x 100G PAM4)"
+  - name: Ethernet40
+    type: 800gbase-x-osfp
+    description: "OSFP Port 40 (up to 800GbE; 8x 100G PAM4)"
+  - name: Ethernet41
+    type: 800gbase-x-osfp
+    description: "OSFP Port 41 (up to 800GbE; 8x 100G PAM4)"
+  - name: Ethernet42
+    type: 800gbase-x-osfp
+    description: "OSFP Port 42 (up to 800GbE; 8x 100G PAM4)"
+  - name: Ethernet43
+    type: 800gbase-x-osfp
+    description: "OSFP Port 43 (up to 800GbE; 8x 100G PAM4)"
+  - name: Ethernet44
+    type: 800gbase-x-osfp
+    description: "OSFP Port 44 (up to 800GbE; 8x 100G PAM4)"
+  - name: Ethernet45
+    type: 800gbase-x-osfp
+    description: "OSFP Port 45 (up to 800GbE; 8x 100G PAM4)"
+  - name: Ethernet46
+    type: 800gbase-x-osfp
+    description: "OSFP Port 46 (up to 800GbE; 8x 100G PAM4)"
+  - name: Ethernet47
+    type: 800gbase-x-osfp
+    description: "OSFP Port 47 (up to 800GbE; 8x 100G PAM4)"
+  - name: Ethernet48
+    type: 800gbase-x-osfp
+    description: "OSFP Port 48 (up to 800GbE; 8x 100G PAM4)"
+  - name: Ethernet49
+    type: 800gbase-x-osfp
+    description: "OSFP Port 49 (up to 800GbE; 8x 100G PAM4)"
+  - name: Ethernet50
+    type: 800gbase-x-osfp
+    description: "OSFP Port 50 (up to 800GbE; 8x 100G PAM4)"
+  - name: Ethernet51
+    type: 800gbase-x-osfp
+    description: "OSFP Port 51 (up to 800GbE; 8x 100G PAM4)"
+  - name: Ethernet52
+    type: 800gbase-x-osfp
+    description: "OSFP Port 52 (up to 800GbE; 8x 100G PAM4)"
+  - name: Ethernet53
+    type: 800gbase-x-osfp
+    description: "OSFP Port 53 (up to 800GbE; 8x 100G PAM4)"
+  - name: Ethernet54
+    type: 800gbase-x-osfp
+    description: "OSFP Port 54 (up to 800GbE; 8x 100G PAM4)"
+  - name: Ethernet55
+    type: 800gbase-x-osfp
+    description: "OSFP Port 55 (up to 800GbE; 8x 100G PAM4)"
+  - name: Ethernet56
+    type: 800gbase-x-osfp
+    description: "OSFP Port 56 (up to 800GbE; 8x 100G PAM4)"
+  - name: Ethernet57
+    type: 800gbase-x-osfp
+    description: "OSFP Port 57 (up to 800GbE; 8x 100G PAM4)"
+  - name: Ethernet58
+    type: 800gbase-x-osfp
+    description: "OSFP Port 58 (up to 800GbE; 8x 100G PAM4)"
+  - name: Ethernet59
+    type: 800gbase-x-osfp
+    description: "OSFP Port 59 (up to 800GbE; 8x 100G PAM4)"
+  - name: Ethernet60
+    type: 800gbase-x-osfp
+    description: "OSFP Port 60 (up to 800GbE; 8x 100G PAM4)"
+  - name: Ethernet61
+    type: 800gbase-x-osfp
+    description: "OSFP Port 61 (up to 800GbE; 8x 100G PAM4)"
+  - name: Ethernet62
+    type: 800gbase-x-osfp
+    description: "OSFP Port 62 (up to 800GbE; 8x 100G PAM4)"
+  - name: Ethernet63
+    type: 800gbase-x-osfp
+    description: "OSFP Port 63 (up to 800GbE; 8x 100G PAM4)"
+  - name: Ethernet64
+    type: 800gbase-x-osfp
+    description: "OSFP Port 64 (up to 800GbE; 8x 100G PAM4)"
+  - name: Ethernet65
+    type: 25gbase-x-sfp28
+    description: "SFP28 Port 1 (1/10/25GbE)"
+  - name: Ethernet66
+    type: 25gbase-x-sfp28
+    description: "SFP28 Port 2 (1/10/25GbE)"
