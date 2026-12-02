@@ -1,0 +1,159 @@
+---
+manufacturer: Nvidia
+model: DGX B200
+part_number: DGX-B200
+slug: nvidia-dgx-b200
+u_height: 10
+is_full_depth: true
+subdevice_role: parent
+cooling_method: air
+front_image: false
+rear_image: false
+airflow: front-to-rear
+weight: 142.4
+weight_unit: kg
+description: 'NVIDIA DGX B200 10U Air-Cooled AI Server (8x B200 SXM GPUs, 1440 GB HBM3e, 2x Xeon Platinum 8570, 2 TB RAM up to 4 TB, 8x ConnectX-7 400G, 2x BlueField-3 DPU, 6x 3.3kW 5+1 PSUs, ~14.3 kW max)'
+custom_fields:
+  dimensions: '10U (17.5 in / 444 mm H x 19.0 in / 482.2-482.3 mm W x 35.3 in / 897.1 mm D max; 313.9 lb / 142.4 kg max weight; verify exact rail kit & rack depth clearance in DGX B200 User Guide)'
+  cpu: '2x Intel Xeon Platinum 8570 (112 cores total, 2.1/4 GHz)'
+  ram: '2 TB system memory (32 DIMMs, configurable up to 4 TB per SKU/BOM)'
+  storage: '2x 1.92 TB NVMe M.2 (OS RAID 1) + 8x 3.84 TB NVMe U.2 (data cache RAID 0, ~30.7 TB raw)'
+  drive_bay: '10 internal NVMe bays (2x M.2 OS + 8x U.2 data cache; verify exact hot-swap bay count in DGX B200 User Guide)'
+  pcie_slots: '2x field-serviceable network module trays (8x single-port ConnectX-7 up to 400 Gb/s + 2x dual-port BlueField-3 DPUs; verify extra PCIe riser availability per BOM)'
+  fan_tray: 'Hot-swappable chassis cooling fans (1,550 CFM front-to-back; verify exact fan module bay count in DGX B200 User Guide)'
+  airflow: 'front-to-rear'
+  cooling_method: 'Air-cooled (front-to-back, 1,550 CFM, 48,794 BTU/hr max heat output, 10-35C operating temperature)'
+  global_power_consumption: '~14.3 kW (14,300 W) maximum system power via 6x 3.3 kW PSUs in 5+1 redundancy (200-240V/16A/50-60Hz)'
+  datasheet_hardware_reference: 'https://docs.nvidia.com/dgx/dgxb200-user-guide/dgxb200-user-guide.pdf'
+comments: |
+  **NVIDIA DGX B200 Hardware Verification Notes:**
+
+  - **Verified Specs:** 10U rackmount (`444 mm H x 482.2-482.3 mm W x 897.1 mm D`), `313.9 lb (142.4 kg)` max weight, `8x` B200 SXM GPUs (`1,440 GB` HBM3e, `14.4 TB/s` NVLink 5 via `2x` NVSwitch), `2x` Intel Xeon Platinum 8570 (`112` cores), `2 TB` RAM (up to `4 TB`), `2x 1.92 TB` NVMe M.2 RAID 1 + `8x 3.84 TB` NVMe U.2 RAID 0, `8x` ConnectX-7 (up to `400 Gb/s` IB/Ethernet), `2x` dual-port BlueField-3 DPUs, `6x 3.3 kW` (`5+1`) PSUs (`200-240V/16A/50-60Hz`), `~14.3 kW` max power, `1,550 CFM` front-to-back airflow (`10-35C` operating temp).
+  - **Manual / BOM Verification:** Confirm exact fan bay count, dedicated OOB/BMC management port count, and rail kit details against the *NVIDIA DGX B200 User Guide* and your order BOM.
+  - **References:** [NVIDIA DGX B200 User Guide](https://docs.nvidia.com/dgx/dgxb200-user-guide/dgxb200-user-guide.pdf) 
+                    [NVIDIA DGX B200 Specs](https://gpusmith.com/hardware/systems/nvidia-dgx-b200)
+module-bays:
+  - name: NVMe-U2-1
+    position: "1"
+    description: "3.84 TB NVMe U.2 data cache bay 1 (RAID 0 pool)"
+  - name: NVMe-U2-2
+    position: "2"
+    description: "3.84 TB NVMe U.2 data cache bay 2 (RAID 0 pool)"
+  - name: NVMe-U2-3
+    position: "3"
+    description: "3.84 TB NVMe U.2 data cache bay 3 (RAID 0 pool)"
+  - name: NVMe-U2-4
+    position: "4"
+    description: "3.84 TB NVMe U.2 data cache bay 4 (RAID 0 pool)"
+  - name: NVMe-U2-5
+    position: "5"
+    description: "3.84 TB NVMe U.2 data cache bay 5 (RAID 0 pool)"
+  - name: NVMe-U2-6
+    position: "6"
+    description: "3.84 TB NVMe U.2 data cache bay 6 (RAID 0 pool)"
+  - name: NVMe-U2-7
+    position: "7"
+    description: "3.84 TB NVMe U.2 data cache bay 7 (RAID 0 pool)"
+  - name: NVMe-U2-8
+    position: "8"
+    description: "3.84 TB NVMe U.2 data cache bay 8 (RAID 0 pool)"
+  - name: Net-Tray-1
+    position: "1"
+    description: "Field-serviceable network module tray 1 (ConnectX-7 / BlueField-3)"
+  - name: Net-Tray-2
+    position: "2"
+    description: "Field-serviceable network module tray 2 (ConnectX-7 / BlueField-3)"
+  - name: PSU-1
+    position: "1"
+    description: "3.3 kW power supply bay 1 (5+1 redundant, 200-240 VAC)"
+  - name: PSU-2
+    position: "2"
+    description: "3.3 kW power supply bay 2 (5+1 redundant, 200-240 VAC)"
+  - name: PSU-3
+    position: "3"
+    description: "3.3 kW power supply bay 3 (5+1 redundant, 200-240 VAC)"
+  - name: PSU-4
+    position: "4"
+    description: "3.3 kW power supply bay 4 (5+1 redundant, 200-240 VAC)"
+  - name: PSU-5
+    position: "5"
+    description: "3.3 kW power supply bay 5 (5+1 redundant, 200-240 VAC)"
+  - name: PSU-6
+    position: "6"
+    description: "3.3 kW power supply bay 6 (5+1 redundant, 200-240 VAC)"
+console-ports:
+  - name: Console-Serial
+    type: rj-45
+    description: "Serial console management port (verify connector type in DGX B200 User Guide)"
+power-ports:
+  - name: PSU-1-In
+    type: iec-60320-c20
+    maximum_draw: 3300
+    allocated_draw: 2384
+    description: "3.3 kW PSU 1 AC input (200-240V/16A; ~14.3 kW max across 6 bays / ~2.38 kW per PSU at 14.3 kW)"
+  - name: PSU-2-In
+    type: iec-60320-c20
+    maximum_draw: 3300
+    allocated_draw: 2384
+    description: "3.3 kW PSU 2 AC input (200-240V/16A; ~14.3 kW max across 6 bays)"
+  - name: PSU-3-In
+    type: iec-60320-c20
+    maximum_draw: 3300
+    allocated_draw: 2384
+    description: "3.3 kW PSU 3 AC input (200-240V/16A; ~14.3 kW max across 6 bays)"
+  - name: PSU-4-In
+    type: iec-60320-c20
+    maximum_draw: 3300
+    allocated_draw: 2384
+    description: "3.3 kW PSU 4 AC input (200-240V/16A; ~14.3 kW max across 6 bays)"
+  - name: PSU-5-In
+    type: iec-60320-c20
+    maximum_draw: 3300
+    allocated_draw: 2384
+    description: "3.3 kW PSU 5 AC input (200-240V/16A; ~14.3 kW max across 6 bays)"
+  - name: PSU-6-In
+    type: iec-60320-c20
+    maximum_draw: 3300
+    allocated_draw: 2384
+    description: "3.3 kW PSU 6 AC input (200-240V/16A; ~14.3 kW max across 6 bays)"
+interfaces:
+  - name: MGMT-OOB-1
+    type: 1000base-t
+    mgmt_only: true
+    description: "Out-of-band / BMC management port (verify exact OOB/BMC port count in DGX B200 User Guide)"
+  - name: CX7-Port1
+    type: 400gbase-x-osfp
+    description: "NVIDIA ConnectX-7 compute fabric port 1 (up to 400 Gb/s InfiniBand or Ethernet)"
+  - name: CX7-Port2
+    type: 400gbase-x-osfp
+    description: "NVIDIA ConnectX-7 compute fabric port 2 (up to 400 Gb/s InfiniBand or Ethernet)"
+  - name: CX7-Port3
+    type: 400gbase-x-osfp
+    description: "NVIDIA ConnectX-7 compute fabric port 3 (up to 400 Gb/s InfiniBand or Ethernet)"
+  - name: CX7-Port4
+    type: 400gbase-x-osfp
+    description: "NVIDIA ConnectX-7 compute fabric port 4 (up to 400 Gb/s InfiniBand or Ethernet)"
+  - name: CX7-Port5
+    type: 400gbase-x-osfp
+    description: "NVIDIA ConnectX-7 compute fabric port 5 (up to 400 Gb/s InfiniBand or Ethernet)"
+  - name: CX7-Port6
+    type: 400gbase-x-osfp
+    description: "NVIDIA ConnectX-7 compute fabric port 6 (up to 400 Gb/s InfiniBand or Ethernet)"
+  - name: CX7-Port7
+    type: 400gbase-x-osfp
+    description: "NVIDIA ConnectX-7 compute fabric port 7 (up to 400 Gb/s InfiniBand or Ethernet)"
+  - name: CX7-Port8
+    type: 400gbase-x-osfp
+    description: "NVIDIA ConnectX-7 compute fabric port 8 (up to 400 Gb/s InfiniBand or Ethernet)"
+  - name: BF3-DPU1-P1
+    type: 200gbase-x-qsfp56
+    description: "NVIDIA BlueField-3 DPU 1 port 1 (in-band management/storage/networking)"
+  - name: BF3-DPU1-P2
+    type: 200gbase-x-qsfp56
+    description: "NVIDIA BlueField-3 DPU 1 port 2 (in-band management/storage/networking)"
+  - name: BF3-DPU2-P1
+    type: 200gbase-x-qsfp56
+    description: "NVIDIA BlueField-3 DPU 2 port 1 (in-band management/storage/networking)"
+  - name: BF3-DPU2-P2
+    type: 200gbase-x-qsfp56
+    description: "NVIDIA BlueField-3 DPU 2 port 2 (in-band management/storage/networking)"
