@@ -1,0 +1,236 @@
+---
+manufacturer: Cisco
+model: Nexus N9K-C92348GC-FX3
+part_number: N9K-C92348GC-FX3
+slug: cisco-n9k-c92348gc-fx3
+u_height: 1
+is_full_depth: true
+airflow: front-to-rear
+subdevice_role: parent
+cooling_method: air
+weight: 6.57
+weight_unit: kg
+front_image: false
+rear_image: false
+description: 'Cisco Nexus N9K-C92348GC-FX3 1RU Switch (696 Gbps, 48x 1G RJ45, 4x 10/25G SFP28, 2x 40/100G QSFP28, 3x fan bays, 2x 1+1 PSU bays)'
+custom_fields:
+  dimensions: '1RU (1.72 in / 4.4 cm H x 17.3 in / 43.9 cm W x 18.0 in / 45.72 cm D chassis; 19.7 in / 49.9 cm w/ 350W AC/PHV PSUs; 21.0 in / 53.34 cm w/ 440W/715W DC PSUs; 14.5 lb / 6.57 kg chassis + 0.26 lb / 0.12 kg per fan; kits NXK-ACC-KIT-1RU / N3K-C3064-ACC-KIT)'
+  cpu: 'Control processor (verify exact CPU model/core count per Cisco N9200 Data Sheet & BOM)'
+  ram: 'System memory (verify exact DRAM capacity per Cisco N9200 Data Sheet & BOM)'
+  storage: 'Internal boot/non-volatile storage (verify exact flash/SSD capacity per Cisco N9200 Data Sheet & BOM)'
+  drive_bay: 'None (0 external storage drive bays; 1RU fixed-port switch)'
+  pcie_slots: 'None (No user-accessible PCIe expansion slots documented on switch chassis)'
+  fan_tray: '3x hot-swappable fan modules (NXA-SFAN-30CFM-PI port-side intake / NXA-SFAN-30CFM-PE port-side exhaust, 0.26 lb / 0.12 kg each)'
+  airflow: 'front-to-rear'
+  cooling_method: 'Forced Air Cooling (3x fan modules + 2x PSUs matched airflow; 0-40C operating ambient)'
+  global_power_consumption: '226 W typical (2x 1+1 PSU bays: NXA-PAC-350W-PI2/PE2, NXA-PHV-350W-PI/PE, NXA-PDC-440W-PI/PE, NXA-PDC-715W-PI; verify exact BOM draw)'
+  datasheet_hardware_reference: 'https://www.cisco.com/c/en/us/products/collateral/switches/nexus-9000-series-switches/datasheet-c78-735989.html'
+comments: |
+  **Cisco Nexus N9K-C92348GC-FX3 Hardware Verification Notes:**
+
+  - **Verified Specs:** 1RU switch (`696 Gbps` total bandwidth), `48x` 10M/100M/1G BASE-T RJ45 ports, `4x` 10/25G SFP28 ports, `2x` 40/100G QSFP28 ports, RJ45 + SFP management ports, `3x` fan bays (`NXA-SFAN-30CFM-PI` intake / `NXA-SFAN-30CFM-PE` exhaust), and `2x` (`1+1`) PSU bays (`350W AC`, `350W PHV`, `440W DC`, `715W DC`).
+  - **Non-Applicable / BOM-Dependent Items:** `0` external storage drive bays (`drive_bay: None`) and no user-accessible PCIe slots (`pcie_slots: None`). Confirm exact CPU, RAM, storage, and breakout lane support against your Cisco N9200 Data Sheet and BOM.
+  - **References:** [Cisco N9200 Platform Switches Data Sheet](https://www.cisco.com/c/en/us/products/collateral/switches/nexus-9000-series-switches/datasheet-c78-735989.html) 
+                    [Cisco Nexus 92348GC-FX3 Hardware Installation Guide](https://www.cisco.com/c/en/us/td/docs/switches/datacenter/nexus9000/hw/92348gc-fx3/nxos/cisco-nexus-92348gc-fx3-nx-os-mode-switch-hardware-installation-guide.pdf)
+module-bays:
+  - name: Fan1
+    position: "1"
+    description: "Hot-swappable fan module bay 1 (NXA-SFAN-30CFM-PI intake / NXA-SFAN-30CFM-PE exhaust)"
+  - name: Fan2
+    position: "2"
+    description: "Hot-swappable fan module bay 2 (NXA-SFAN-30CFM-PI intake / NXA-SFAN-30CFM-PE exhaust)"
+  - name: Fan3
+    position: "3"
+    description: "Hot-swappable fan module bay 3 (NXA-SFAN-30CFM-PI intake / NXA-SFAN-30CFM-PE exhaust)"
+  - name: PSU1
+    position: "1"
+    description: "Hot-swappable power supply bay 1 (350W AC/PHV, 440W DC, or 715W DC)"
+  - name: PSU2
+    position: "2"
+    description: "Hot-swappable power supply bay 2 (1+1 redundancy; 350W AC/PHV, 440W DC, or 715W DC)"
+console-ports:
+  - name: console0
+    type: rj-45
+    description: "RJ45 serial console port"
+power-ports:
+  - name: PSU1-In
+    type: iec-60320-c14
+    maximum_draw: 715
+    allocated_draw: 226
+    description: "Power supply bay 1 input (up to 715W DC / 350W AC; 226W typical switch draw)"
+  - name: PSU2-In
+    type: iec-60320-c14
+    maximum_draw: 715
+    allocated_draw: 226
+    description: "Power supply bay 2 redundant input (up to 715W DC / 350W AC; 226W typical switch draw)"
+interfaces:
+  - name: mgmt0
+    type: 1000base-t
+    mgmt_only: true
+    description: "Dedicated RJ45 1G out-of-band management port"
+  - name: mgmt1-sfp
+    type: 1000base-x-sfp
+    mgmt_only: true
+    description: "Dedicated SFP 1G management port"
+  - name: Ethernet1/1
+    type: 1000base-t
+    description: "10M/100M/1G BASE-T RJ45 port 1"
+  - name: Ethernet1/2
+    type: 1000base-t
+    description: "10M/100M/1G BASE-T RJ45 port 2"
+  - name: Ethernet1/3
+    type: 1000base-t
+    description: "10M/100M/1G BASE-T RJ45 port 3"
+  - name: Ethernet1/4
+    type: 1000base-t
+    description: "10M/100M/1G BASE-T RJ45 port 4"
+  - name: Ethernet1/5
+    type: 1000base-t
+    description: "10M/100M/1G BASE-T RJ45 port 5"
+  - name: Ethernet1/6
+    type: 1000base-t
+    description: "10M/100M/1G BASE-T RJ45 port 6"
+  - name: Ethernet1/7
+    type: 1000base-t
+    description: "10M/100M/1G BASE-T RJ45 port 7"
+  - name: Ethernet1/8
+    type: 1000base-t
+    description: "10M/100M/1G BASE-T RJ45 port 8"
+  - name: Ethernet1/9
+    type: 1000base-t
+    description: "10M/100M/1G BASE-T RJ45 port 9"
+  - name: Ethernet1/10
+    type: 1000base-t
+    description: "10M/100M/1G BASE-T RJ45 port 10"
+  - name: Ethernet1/11
+    type: 1000base-t
+    description: "10M/100M/1G BASE-T RJ45 port 11"
+  - name: Ethernet1/12
+    type: 1000base-t
+    description: "10M/100M/1G BASE-T RJ45 port 12"
+  - name: Ethernet1/13
+    type: 1000base-t
+    description: "10M/100M/1G BASE-T RJ45 port 13"
+  - name: Ethernet1/14
+    type: 1000base-t
+    description: "10M/100M/1G BASE-T RJ45 port 14"
+  - name: Ethernet1/15
+    type: 1000base-t
+    description: "10M/100M/1G BASE-T RJ45 port 15"
+  - name: Ethernet1/16
+    type: 1000base-t
+    description: "10M/100M/1G BASE-T RJ45 port 16"
+  - name: Ethernet1/17
+    type: 1000base-t
+    description: "10M/100M/1G BASE-T RJ45 port 17"
+  - name: Ethernet1/18
+    type: 1000base-t
+    description: "10M/100M/1G BASE-T RJ45 port 18"
+  - name: Ethernet1/19
+    type: 1000base-t
+    description: "10M/100M/1G BASE-T RJ45 port 19"
+  - name: Ethernet1/20
+    type: 1000base-t
+    description: "10M/100M/1G BASE-T RJ45 port 20"
+  - name: Ethernet1/21
+    type: 1000base-t
+    description: "10M/100M/1G BASE-T RJ45 port 21"
+  - name: Ethernet1/22
+    type: 1000base-t
+    description: "10M/100M/1G BASE-T RJ45 port 22"
+  - name: Ethernet1/23
+    type: 1000base-t
+    description: "10M/100M/1G BASE-T RJ45 port 23"
+  - name: Ethernet1/24
+    type: 1000base-t
+    description: "10M/100M/1G BASE-T RJ45 port 24"
+  - name: Ethernet1/25
+    type: 1000base-t
+    description: "10M/100M/1G BASE-T RJ45 port 25"
+  - name: Ethernet1/26
+    type: 1000base-t
+    description: "10M/100M/1G BASE-T RJ45 port 26"
+  - name: Ethernet1/27
+    type: 1000base-t
+    description: "10M/100M/1G BASE-T RJ45 port 27"
+  - name: Ethernet1/28
+    type: 1000base-t
+    description: "10M/100M/1G BASE-T RJ45 port 28"
+  - name: Ethernet1/29
+    type: 1000base-t
+    description: "10M/100M/1G BASE-T RJ45 port 29"
+  - name: Ethernet1/30
+    type: 1000base-t
+    description: "10M/100M/1G BASE-T RJ45 port 30"
+  - name: Ethernet1/31
+    type: 1000base-t
+    description: "10M/100M/1G BASE-T RJ45 port 31"
+  - name: Ethernet1/32
+    type: 1000base-t
+    description: "10M/100M/1G BASE-T RJ45 port 32"
+  - name: Ethernet1/33
+    type: 1000base-t
+    description: "10M/100M/1G BASE-T RJ45 port 33"
+  - name: Ethernet1/34
+    type: 1000base-t
+    description: "10M/100M/1G BASE-T RJ45 port 34"
+  - name: Ethernet1/35
+    type: 1000base-t
+    description: "10M/100M/1G BASE-T RJ45 port 35"
+  - name: Ethernet1/36
+    type: 1000base-t
+    description: "10M/100M/1G BASE-T RJ45 port 36"
+  - name: Ethernet1/37
+    type: 1000base-t
+    description: "10M/100M/1G BASE-T RJ45 port 37"
+  - name: Ethernet1/38
+    type: 1000base-t
+    description: "10M/100M/1G BASE-T RJ45 port 38"
+  - name: Ethernet1/39
+    type: 1000base-t
+    description: "10M/100M/1G BASE-T RJ45 port 39"
+  - name: Ethernet1/40
+    type: 1000base-t
+    description: "10M/100M/1G BASE-T RJ45 port 40"
+  - name: Ethernet1/41
+    type: 1000base-t
+    description: "10M/100M/1G BASE-T RJ45 port 41"
+  - name: Ethernet1/42
+    type: 1000base-t
+    description: "10M/100M/1G BASE-T RJ45 port 42"
+  - name: Ethernet1/43
+    type: 1000base-t
+    description: "10M/100M/1G BASE-T RJ45 port 43"
+  - name: Ethernet1/44
+    type: 1000base-t
+    description: "10M/100M/1G BASE-T RJ45 port 44"
+  - name: Ethernet1/45
+    type: 1000base-t
+    description: "10M/100M/1G BASE-T RJ45 port 45"
+  - name: Ethernet1/46
+    type: 1000base-t
+    description: "10M/100M/1G BASE-T RJ45 port 46"
+  - name: Ethernet1/47
+    type: 1000base-t
+    description: "10M/100M/1G BASE-T RJ45 port 47"
+  - name: Ethernet1/48
+    type: 1000base-t
+    description: "10M/100M/1G BASE-T RJ45 port 48"
+  - name: Ethernet1/49
+    type: 25gbase-x-sfp28
+    description: "10/25G SFP28 uplink port 49"
+  - name: Ethernet1/50
+    type: 25gbase-x-sfp28
+    description: "10/25G SFP28 uplink port 50"
+  - name: Ethernet1/51
+    type: 25gbase-x-sfp28
+    description: "10/25G SFP28 uplink port 51"
+  - name: Ethernet1/52
+    type: 25gbase-x-sfp28
+    description: "10/25G SFP28 uplink port 52"
+  - name: Ethernet1/53
+    type: 100gbase-x-qsfp28
+    description: "40/100G QSFP28 uplink port 53"
+  - name: Ethernet1/54
+    type: 100gbase-x-qsfp28
+    description: "40/100G QSFP28 uplink port 54"
