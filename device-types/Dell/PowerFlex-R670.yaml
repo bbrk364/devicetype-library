@@ -1,0 +1,206 @@
+---
+manufacturer: Dell
+model: PowerFlex R670
+slug: dell-powerflex-r670
+part_number: PowerFlex-R670
+description: "1U dual-socket Dell PowerFlex R670 node (PowerEdge R670 chassis) with dual Intel Xeon 6 CPUs, 32xDDR5 ECC RDIMM, PCIe Gen5/OCP 3.0 expansion, & up to 20 front + 2 rear EDSFF E3.S NVMe/2.5-in bays."
+u_height: 1
+is_full_depth: true
+weight: 20.42
+weight_unit: kg
+airflow: front-to-rear
+subdevice_role: parent
+cooling_method: air
+front_image: false
+rear_image: false
+
+custom_fields:
+  description: "1U dual-socket Dell PowerFlex R670 node on PowerEdge R670 chassis with Intel Xeon 6 CPUs, 32 DDR5 DIMM slots, and EDSFF E3.S / 2.5-in storage bays"
+  dimensions: "42.8 mm (1.69 in) H x 482 mm (18.98 in) W | Rear I/O depth: 816.92 mm (32.20 in) w/ bezel, 815.14 mm (32.09 in) w/o bezel | Front I/O depth: 829.44 mm (32.66 in) w/o bezel"
+  cpu: "2x Intel Xeon 6 processors (FCLGA4710; up to 144 E-cores or 86 P-cores per CPU, up to 350W TDP)"
+  pcie: "PCIe Gen5 expansion slots, OCP NIC 3.0 slots, and BOSS-N1 DC-MHS boot module (2x M.2 NVMe)"
+  pcie_slot: "PCIe Gen5 riser slots (Slots 1/2/4 rear or Slots 31/32 front depending on riser config) + OCP NIC 3.0 slots"
+  ram: "32x DDR5 ECC RDIMM slots up to 6400 MT/s (up to 8 TB max RDIMM on P-core CPUs / 2 TB on E-core CPUs)"
+  storage: "Front: up to 20x EDSFF E3.S Gen5 NVMe (or 8/10/14/16 E3.S, or 8/10 2.5-in SFF) | Rear: up to 2x EDSFF E3.S / 2.5-in | Boot: BOSS-N1 DC-MHS"
+  lifecycle: "Active current-generation Intel Xeon 6 server platform (verified via 2025-2026 Dell PowerEdge R670 spec sheet & technical guide)"
+  global_power_consumption: "Configured via up to 2 hot-swap 60mm PSUs (800W / 1100W / 1400W -48VDC / 1500W / 1800W HLAC) and iDRAC power cap; workload-dependent"
+  cooling_method: "Air cooling (up to 4x dual-fan hot-swappable fan modules) or Direct Liquid Cooling (DLC w/ rack manifold & CDU)"
+  fan_tray: "Up to 4 sets (dual fan module) hot-swappable fan modules"
+  management_port: "Dedicated iDRAC management Ethernet port (front and/or rear depending on I/O configuration)"
+  console_interfaces: "DB9 Serial console port (front I/O configuration) + iDRAC management"
+  datasheet_hardware_reference: "Spec Sheet PDF: https://www.gotomojo.com/wp-content/uploads/2025/05/poweredge-r670-spec-sheet.pdf | Technical Guide PDF: https://www.gotomojo.com/wp-content/uploads/2025/05/poweredge-r670-technical-guide-sm.pdf | Installation & Service Manual: https://www.dell.com/support/manuals/en-us/poweredge-r670/r670_ism_pub/technical-specifications?guid=guid-4dab03e4-40da-4268-a059-a74ab1cc558a&lang=en-us"
+  spec_sheet_pdf: "https://www.gotomojo.com/wp-content/uploads/2025/05/poweredge-r670-spec-sheet.pdf"
+  technical_guide_pdf: "https://www.gotomojo.com/wp-content/uploads/2025/05/poweredge-r670-technical-guide-sm.pdf"
+  installation_service_manual: "https://www.dell.com/support/manuals/en-us/poweredge-r670/r670_ism_pub/technical-specifications?guid=guid-4dab03e4-40da-4268-a059-a74ab1cc558a&lang=en-us"
+
+comments: |
+  ### Dell PowerFlex R670 Hardware Reference
+  - **Description:** 1U dual-socket Dell PowerFlex R670 server on PowerEdge R670 chassis with Intel Xeon 6 processors, 32 DDR5 DIMM slots, and EDSFF E3.S / 2.5-in bays
+  - **Spec Sheet PDF:** https://www.gotomojo.com/wp-content/uploads/2025/05/poweredge-r670-spec-sheet.pdf
+  - **Technical Guide PDF:** https://www.gotomojo.com/wp-content/uploads/2025/05/poweredge-r670-technical-guide-sm.pdf
+  - **Installation & Service Manual:** https://www.dell.com/support/manuals/en-us/poweredge-r670/r670_ism_pub/technical-specifications?guid=guid-4dab03e4-40da-4268-a059-a74ab1cc558a&lang=en-us
+  - **Lifecycle:** Active current-generation Intel Xeon 6 server platform (2025-2026)
+  - **Dimensions & Weight:** 1U | 42.8 mm (1.69 in) H x 482 mm (18.98 in) W | 816.92 mm (32.20 in) D w/ bezel (rear I/O), 815.14 mm (32.09 in) w/o bezel (rear I/O), 829.44 mm (32.66 in) w/o bezel (front I/O) | Weight: 20.42 kg (45.02 lbs)
+  - **CPU & RAM:** 2x Intel Xeon 6 (up to 144 E-cores or 86 P-cores per CPU, up to 350W TDP) | 32x DDR5 ECC RDIMM slots up to 6400 MT/s (up to 8 TB max RDIMM)
+  - **PCIe & Storage:** PCIe Gen5 slots + OCP NIC 3.0 + BOSS-N1 DC-MHS | Up to 20x front EDSFF E3.S Gen5 NVMe + up to 2x rear EDSFF E3.S / 2.5-in bays
+  - **Power & Cooling:** Up to 2 hot-swap 60mm PSUs (800W, 1100W, 1400W -48VDC, 1500W, 1800W HLAC) | Air cooling (up to 4x dual-fan hot-swappable fan modules) or Direct Liquid Cooling (DLC)
+
+power-ports:
+  - name: PSU 1
+    type: iec-60320-c14
+    description: Hot-swap 60mm Power Supply 1 (800W / 1100W / 1400W -48VDC / 1500W / 1800W HLAC)
+  - name: PSU 2
+    type: iec-60320-c14
+    description: Hot-swap 60mm Power Supply 2 (800W / 1100W / 1400W -48VDC / 1500W / 1800W HLAC)
+
+console-ports:
+  - name: serial-front
+    type: de-9
+    description: Front DB9 Serial Console Port (available with front I/O configuration)
+
+module-bays:
+  - name: PSU-Bay 1
+    position: "PSU 1"
+    description: Hot-swap 60mm Power Supply Bay 1
+  - name: PSU-Bay 2
+    position: "PSU 2"
+    description: Hot-swap 60mm Power Supply Bay 2
+  - name: Fan-Module 1
+    position: "FAN 1"
+    description: Hot-swappable Dual Fan Module Bay 1
+  - name: Fan-Module 2
+    position: "FAN 2"
+    description: Hot-swappable Dual Fan Module Bay 2
+  - name: Fan-Module 3
+    position: "FAN 3"
+    description: Hot-swappable Dual Fan Module Bay 3
+  - name: Fan-Module 4
+    position: "FAN 4"
+    description: Hot-swappable Dual Fan Module Bay 4
+  - name: PCIe-Slot 1
+    position: "Slot 1"
+    description: PCIe Gen5 x16 expansion bay (or Front Slot 31 in front-I/O chassis)
+  - name: PCIe-Slot 2
+    position: "Slot 2"
+    description: PCIe Gen5 x16 expansion bay (or Front Slot 32 in front-I/O chassis)
+  - name: PCIe-Slot 4
+    position: "Slot 4"
+    description: PCIe Gen5 x16 rear riser expansion bay
+  - name: OCP-NIC-Slot 1
+    position: "OCP 1"
+    description: OCP NIC 3.0 expansion bay 1 (front or rear I/O)
+  - name: OCP-NIC-Slot 2
+    position: "OCP 2"
+    description: OCP NIC 3.0 expansion bay 2 (front or rear I/O)
+  - name: BOSS-N1
+    position: "BOSS"
+    description: Boot Optimized Storage Subsystem (BOSS-N1 DC-MHS, 2x M.2 NVMe)
+  - name: Drive-Bay-Front 1
+    position: "Front 1"
+    description: Front storage bay 1 (EDSFF E3.S / 2.5-in)
+  - name: Drive-Bay-Front 2
+    position: "Front 2"
+    description: Front storage bay 2 (EDSFF E3.S / 2.5-in)
+  - name: Drive-Bay-Front 3
+    position: "Front 3"
+    description: Front storage bay 3 (EDSFF E3.S / 2.5-in)
+  - name: Drive-Bay-Front 4
+    position: "Front 4"
+    description: Front storage bay 4 (EDSFF E3.S / 2.5-in)
+  - name: Drive-Bay-Front 5
+    position: "Front 5"
+    description: Front storage bay 5 (EDSFF E3.S / 2.5-in)
+  - name: Drive-Bay-Front 6
+    position: "Front 6"
+    description: Front storage bay 6 (EDSFF E3.S / 2.5-in)
+  - name: Drive-Bay-Front 7
+    position: "Front 7"
+    description: Front storage bay 7 (EDSFF E3.S / 2.5-in)
+  - name: Drive-Bay-Front 8
+    position: "Front 8"
+    description: Front storage bay 8 (EDSFF E3.S / 2.5-in)
+  - name: Drive-Bay-Front 9
+    position: "Front 9"
+    description: Front storage bay 9 (EDSFF E3.S / 2.5-in)
+  - name: Drive-Bay-Front 10
+    position: "Front 10"
+    description: Front storage bay 10 (EDSFF E3.S / 2.5-in)
+  - name: Drive-Bay-Front 11
+    position: "Front 11"
+    description: Front storage bay 11 (EDSFF E3.S / 2.5-in)
+  - name: Drive-Bay-Front 12
+    position: "Front 12"
+    description: Front storage bay 12 (EDSFF E3.S / 2.5-in)
+  - name: Drive-Bay-Front 13
+    position: "Front 13"
+    description: Front storage bay 13 (EDSFF E3.S / 2.5-in)
+  - name: Drive-Bay-Front 14
+    position: "Front 14"
+    description: Front storage bay 14 (EDSFF E3.S / 2.5-in)
+  - name: Drive-Bay-Front 15
+    position: "Front 15"
+    description: Front storage bay 15 (EDSFF E3.S / 2.5-in)
+  - name: Drive-Bay-Front 16
+    position: "Front 16"
+    description: Front storage bay 16 (EDSFF E3.S / 2.5-in)
+  - name: Drive-Bay-Front 17
+    position: "Front 17"
+    description: Front storage bay 17 (EDSFF E3.S / 2.5-in)
+  - name: Drive-Bay-Front 18
+    position: "Front 18"
+    description: Front storage bay 18 (EDSFF E3.S / 2.5-in)
+  - name: Drive-Bay-Front 19
+    position: "Front 19"
+    description: Front storage bay 19 (EDSFF E3.S / 2.5-in)
+  - name: Drive-Bay-Front 20
+    position: "Front 20"
+    description: Front storage bay 20 (EDSFF E3.S / 2.5-in)
+  - name: Drive-Bay-Rear 1
+    position: "Rear 1"
+    description: Rear storage bay 1 (EDSFF E3.S / 2.5-in)
+  - name: Drive-Bay-Rear 2
+    position: "Rear 2"
+    description: Rear storage bay 2 (EDSFF E3.S / 2.5-in)
+
+interfaces:
+  - name: idrac-rear
+    type: 1000base-t
+    mgmt_only: true
+    description: Rear dedicated iDRAC Ethernet management port
+  - name: idrac-front
+    type: 1000base-t
+    mgmt_only: true
+    description: Front dedicated iDRAC Ethernet management port (front I/O configuration)
+  - name: usb-front-1
+    type: other
+    description: Front USB 2.0 Type-C port
+  - name: usb-front-2
+    type: other
+    description: Front USB 2.0 Type-A port (optional)
+  - name: mini-dp-front
+    type: other
+    description: Front Mini-DisplayPort (optional)
+  - name: usb-rear-1
+    type: other
+    description: Rear USB 3.1 Type-A port 1
+  - name: usb-rear-2
+    type: other
+    description: Rear USB 3.1 Type-A port 2
+  - name: usb-internal-1
+    type: other
+    description: Internal USB 3.1 Type-A port
+  - name: vga-rear
+    type: other
+    description: Rear VGA display port
+  - name: ocp1-p1
+    type: 100gbase-x-qsfp28
+    description: OCP NIC 3.0 Slot 1 Port 1 (supports 1/10/25/100/400GbE adapters)
+  - name: ocp1-p2
+    type: 100gbase-x-qsfp28
+    description: OCP NIC 3.0 Slot 1 Port 2 (supports 1/10/25/100/400GbE adapters)
+  - name: ocp2-p1
+    type: 100gbase-x-qsfp28
+    description: OCP NIC 3.0 Slot 2 Port 1 (supports 1/10/25/100/400GbE adapters)
+  - name: ocp2-p2
+    type: 100gbase-x-qsfp28
+    description: OCP NIC 3.0 Slot 2 Port 2 (supports 1/10/25/100/400GbE adapters)
