@@ -1,0 +1,237 @@
+manufacturer: Supermicro
+model: SYS-422GB-NRT
+slug: supermicro-sys-422gb-nrt
+part_number: SYS-422GB-NRT
+u_height: 4
+is_full_depth: true
+airflow: front-to-rear
+weight: 29.7
+weight_unit: kg
+subdevice_role: parent
+description: Supermicro GPU SuperServer SYS-422GB-NRT 4U dual-root PCIe server supporting dual Intel Xeon 6 CPUs, 8x GPUs, and 13x PCIe 5.0 slots.
+comments: |
+  ### Hardware & Architecture Reference
+  - **Part Number & Chassis:** SYS-422GB-NRT (4U Rackmount Chassis CSE-418G3TS-R6K40P, Motherboard Super X14DBG-SP)
+  - **Dimensions (W x H x D):** 17.2 x 7.0 x 29.0 in (437 x 178 x 737 mm) / 4 RU | Packaged: 27.0 x 26.57 x 41.0 in (685 x 675 x 1041 mm)
+  - **Weight:** 65.5 lbs (29.7 kg) Net Weight / 100 lbs (45.3 kg) Gross Packaged Weight
+  - **CPU:** Dual Socket E2 (LGA-4710) Intel Xeon 6700/6500-series processors with P-cores (up to 86C/172T or 128C/256T depending on SKU; up to 350W TDP air-cooled)
+  - **RAM:** 32x DDR5 DIMM slots; up to 4 TB 6400 MT/s ECC DDR5 RDIMM or 8800 MT/s DDR5 MRDIMM (1DPC), or up to 8 TB 6000 MT/s ECC DDR5 RDIMM (2DPC)
+  - **Storage & Drive Bays:** 8x front hot-swap E3.S 1T (or E3.L / 2.5-inch configurable) PCIe 5.0 x4 NVMe drive bays + 2x internal M.2 PCIe 5.0 x4 NVMe slots (M-key)
+  - **PCIe Slots:** 13x PCIe 5.0 x16 Full-Height Full-Length (FHFL) dual-root switch slots (supports up to 8x double-width, 10x single-width, or 2x quad/triple-width GPUs; 
+  -    optional NVIDIA NVLink Bridge) + 1x optional PCIe 5.0 x16 AIOM (OCP 3.0) slot
+  - **Airflow & cooling_method:** Active front-to-rear forced-air cooling via 10x 8cm heavy-duty PWM system fans with tachometer monitoring and 4x internal air shrouds
+  - **Power Supply:** 4x 3200W Redundant (3+1) Titanium Level (96%) hot-swappable power supplies (1400W @ 100-127V AC, 2900W @ 200-207V AC, 3200W @ 208-240V AC / 240V DC)
+  - **Global Power Consumption:** Up to 9,600 W redundant active capacity across 3+1 PSUs (12,800 W combined PSU capacity; varies by CPU TDP and 8x GPU load)
+
+  ### Official Documentation & PDF References
+  - **Datasheet / Hardware Reference:** https://www.supermicro.com/en/products/system/datasheet/sys-422gb-nrt
+  - **Spec Sheet / Product Page:** https://www.supermicro.com/en/products/system/gpu/4u/sys-422gb-nrt
+  - **Technical Guide / User's Manual PDF (MNL-2928):** https://www.supermicro.com/manuals/superserver/4U/MNL-2928.pdf
+  - **Motherboard Hardware Reference (X14DBG-SP):** https://www.supermicro.com/en/products/motherboard/x14dbg-sp
+
+custom_fields:
+  datasheet_hardware_reference: "https://www.supermicro.com/en/products/system/datasheet/sys-422gb-nrt"
+  spec_sheet_pdf: "https://www.supermicro.com/en/products/system/gpu/4u/sys-422gb-nrt"
+  technical_guide_pdf: "https://www.supermicro.com/manuals/superserver/4U/MNL-2928.pdf"
+  cpu: "Dual Socket E2 (LGA-4710) Intel Xeon 6700/6500-series P-cores (up to 350W TDP)"
+  ram: "32x DDR5 DIMM slots (Up to 4TB @ 6400/8800MT/s 1DPC or 8TB @ 6000MT/s 2DPC)"
+  storage: "8x front hot-swap E3.S PCIe 5.0 x4 NVMe bays + 2x M.2 PCIe 5.0 x4 NVMe slots"
+  pcie_slots: "13x PCIe 5.0 x16 FHFL slots (up to 8x DW GPUs) + 1x PCIe 5.0 AIOM (OCP 3.0) slot"
+  cooling_method: "Front-to-rear active air cooling via 10x 8cm heavy-duty PWM fans + 4x air shrouds"
+  global_power_consumption_avg_w: 4800.0
+  global_power_consumption_max_w: 9600.0
+
+interfaces:
+  - name: eth0
+    type: 10gbase-t
+    label: LAN1
+    mgmt_only: false
+    description: Onboard 10GBASE-T RJ45 Ethernet port 1 (Intel X710-AT2)
+  - name: eth1
+    type: 10gbase-t
+    label: LAN2
+    mgmt_only: false
+    description: Onboard 10GBASE-T RJ45 Ethernet port 2 (Intel X710-AT2)
+  - name: ipmi
+    type: 1000base-t
+    label: IPMI
+    mgmt_only: true
+    description: Dedicated 1GbE RJ45 Out-of-Band IPMI / BMC management LAN port
+
+power-ports:
+  - name: PSU1
+    type: iec-60320-c20
+    maximum_draw: 3200
+    allocated_draw: 1600
+    description: Redundant (3+1) 3200W Titanium AC Power Supply 1 (100-240V AC, 50/60 Hz)
+  - name: PSU2
+    type: iec-60320-c20
+    maximum_draw: 3200
+    allocated_draw: 1600
+    description: Redundant (3+1) 3200W Titanium AC Power Supply 2 (100-240V AC, 50/60 Hz)
+  - name: PSU3
+    type: iec-60320-c20
+    maximum_draw: 3200
+    allocated_draw: 1600
+    description: Redundant (3+1) 3200W Titanium AC Power Supply 3 (100-240V AC, 50/60 Hz)
+  - name: PSU4
+    type: iec-60320-c20
+    maximum_draw: 3200
+    allocated_draw: 1600
+    description: Redundant (3+1) 3200W Titanium AC Power Supply 4 (100-240V AC, 50/60 Hz)
+
+module-bays:
+  - name: PSU-Bay-1
+    position: "1"
+    label: PSU1
+    description: Hot-swappable 3200W Titanium power supply bay 1
+  - name: PSU-Bay-2
+    position: "2"
+    label: PSU2
+    description: Hot-swappable 3200W Titanium power supply bay 2
+  - name: PSU-Bay-3
+    position: "3"
+    label: PSU3
+    description: Hot-swappable 3200W Titanium power supply bay 3
+  - name: PSU-Bay-4
+    position: "4"
+    label: PSU4
+    description: Hot-swappable 3200W Titanium power supply bay 4
+  - name: Fan-Tray-01
+    position: "1"
+    label: FAN1
+    description: Internal 8cm heavy-duty hot-swap PWM cooling fan module 1
+  - name: Fan-Tray-02
+    position: "2"
+    label: FAN2
+    description: Internal 8cm heavy-duty hot-swap PWM cooling fan module 2
+  - name: Fan-Tray-03
+    position: "3"
+    label: FAN3
+    description: Internal 8cm heavy-duty hot-swap PWM cooling fan module 3
+  - name: Fan-Tray-04
+    position: "4"
+    label: FAN4
+    description: Internal 8cm heavy-duty hot-swap PWM cooling fan module 4
+  - name: Fan-Tray-05
+    position: "5"
+    label: FAN5
+    description: Internal 8cm heavy-duty hot-swap PWM cooling fan module 5
+  - name: Fan-Tray-06
+    position: "6"
+    label: FAN6
+    description: Internal 8cm heavy-duty hot-swap PWM cooling fan module 6
+  - name: Fan-Tray-07
+    position: "7"
+    label: FAN7
+    description: Internal 8cm heavy-duty hot-swap PWM cooling fan module 7
+  - name: Fan-Tray-08
+    position: "8"
+    label: FAN8
+    description: Internal 8cm heavy-duty hot-swap PWM cooling fan module 8
+  - name: Fan-Tray-09
+    position: "9"
+    label: FAN9
+    description: Internal 8cm heavy-duty hot-swap PWM cooling fan module 9
+  - name: Fan-Tray-10
+    position: "10"
+    label: FAN10
+    description: Internal 8cm heavy-duty hot-swap PWM cooling fan module 10
+  - name: AIOM-Slot-1
+    position: "AIOM1"
+    label: AIOM1
+    description: Optional PCIe 5.0 x16 Advanced I/O Module (AIOM / OCP 3.0 NIC) slot
+  - name: PCIe-Slot-01
+    position: "1"
+    label: SLOT1
+    description: PCIe 5.0 x16 FHFL dual-root GPU/accelerator slot 1
+  - name: PCIe-Slot-02
+    position: "2"
+    label: SLOT2
+    description: PCIe 5.0 x16 FHFL dual-root GPU/accelerator slot 2
+  - name: PCIe-Slot-03
+    position: "3"
+    label: SLOT3
+    description: PCIe 5.0 x16 FHFL dual-root GPU/accelerator slot 3
+  - name: PCIe-Slot-04
+    position: "4"
+    label: SLOT4
+    description: PCIe 5.0 x16 FHFL dual-root GPU/accelerator slot 4
+  - name: PCIe-Slot-05
+    position: "5"
+    label: SLOT5
+    description: PCIe 5.0 x16 FHFL dual-root GPU/accelerator slot 5
+  - name: PCIe-Slot-06
+    position: "6"
+    label: SLOT6
+    description: PCIe 5.0 x16 FHFL dual-root GPU/accelerator slot 6
+  - name: PCIe-Slot-07
+    position: "7"
+    label: SLOT7
+    description: PCIe 5.0 x16 FHFL dual-root GPU/accelerator slot 7
+  - name: PCIe-Slot-08
+    position: "8"
+    label: SLOT8
+    description: PCIe 5.0 x16 FHFL dual-root GPU/accelerator slot 8
+  - name: PCIe-Slot-09
+    position: "9"
+    label: SLOT9
+    description: PCIe 5.0 x16 FHFL dual-root GPU/accelerator slot 9
+  - name: PCIe-Slot-10
+    position: "10"
+    label: SLOT10
+    description: PCIe 5.0 x16 FHFL dual-root GPU/accelerator slot 10
+  - name: PCIe-Slot-11
+    position: "11"
+    label: SLOT11
+    description: PCIe 5.0 x16 FHFL dual-root GPU/accelerator slot 11
+  - name: PCIe-Slot-12
+    position: "12"
+    label: SLOT12
+    description: PCIe 5.0 x16 FHFL dual-root GPU/accelerator slot 12
+  - name: PCIe-Slot-13
+    position: "13"
+    label: SLOT13
+    description: PCIe 5.0 x16 FHFL dual-root GPU/accelerator slot 13
+  - name: M2-Slot-1
+    position: "M2-1"
+    label: M2-1
+    description: Internal M.2 PCIe 5.0 x4 NVMe M-Key boot slot 1
+  - name: M2-Slot-2
+    position: "M2-2"
+    label: M2-2
+    description: Internal M.2 PCIe 5.0 x4 NVMe M-Key boot slot 2
+
+device-bays:
+  - name: Drive-Bay-1
+    position: "1"
+    label: BAY1
+    description: Front hot-swap E3.S 1T (or 2.5-inch configurable) PCIe 5.0 x4 NVMe bay 1
+  - name: Drive-Bay-2
+    position: "2"
+    label: BAY2
+    description: Front hot-swap E3.S 1T (or 2.5-inch configurable) PCIe 5.0 x4 NVMe bay 2
+  - name: Drive-Bay-3
+    position: "3"
+    label: BAY3
+    description: Front hot-swap E3.S 1T (or 2.5-inch configurable) PCIe 5.0 x4 NVMe bay 3
+  - name: Drive-Bay-4
+    position: "4"
+    label: BAY4
+    description: Front hot-swap E3.S 1T (or 2.5-inch configurable) PCIe 5.0 x4 NVMe bay 4
+  - name: Drive-Bay-5
+    position: "5"
+    label: BAY5
+    description: Front hot-swap E3.S 1T (or 2.5-inch configurable) PCIe 5.0 x4 NVMe bay 5
+  - name: Drive-Bay-6
+    position: "6"
+    label: BAY6
+    description: Front hot-swap E3.S 1T (or 2.5-inch configurable) PCIe 5.0 x4 NVMe bay 6
+  - name: Drive-Bay-7
+    position: "7"
+    label: BAY7
+    description: Front hot-swap E3.S 1T (or 2.5-inch configurable) PCIe 5.0 x4 NVMe bay 7
+  - name: Drive-Bay-8
+    position: "8"
+    label: BAY8
+    description: Front hot-swap E3.S 1T (or 2.5-inch configurable) PCIe 5.0 x4 NVMe bay 8

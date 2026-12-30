@@ -1,0 +1,226 @@
+manufacturer: Supermicro
+model: SYS-222C-TN
+slug: supermicro-sys-222c-tn
+part_number: SYS-222C-TN
+u_height: 2
+is_full_depth: true
+airflow: front-to-rear
+weight: 26.5
+weight_unit: kg
+subdevice_role: parent
+description: Supermicro CloudDC SuperServer SYS-222C-TN 2U DC-MHS dual Intel Xeon 6 server with 24x 2.5-inch bays, 6x PCIe 5.0 slots, and 2x AIOM slots.
+comments: |
+  ### Hardware & Architecture Reference
+  - **Part Number & Chassis:** SYS-222C-TN (2U Rackmount DC-MHS Chassis CSE-DC201TS-R000NP, Motherboard X14DBHM, DC-SCM OpenBMC)
+  - **Dimensions (H x W x D):** 3.5 x 17.2 x 30.7 in (88 x 438 x 780 mm) / 2 RU
+  - **Weight:** ~26.5 kg (58.4 lbs) Net Weight / 38 kg (83.78 lbs) Gross Packaged Weight
+  - **CPU:** Dual Socket E2 (LGA-4710) Intel Xeon 6700/6500-series (P-cores up to 86C/172T, 336MB cache; E-cores up to 144C/144T, 108MB cache; up to 350W TDP air-cooled, 4x UPI 24 GT/s)
+  - **RAM:** 32x DDR5 DIMM slots; up to 2 TB 6400 MT/s ECC DDR5 RDIMM (1DPC) or up to 4 TB 5200 MT/s ECC DDR5 RDIMM (2DPC)
+  - **Storage & Drive Bays:** 24x front hot-swap 2.5-inch NVMe/SAS/SATA drive bays + 2x internal M.2 PCIe 5.0 x2 NVMe M-Key (22110/2280) boot slots (Intel VROC hardware key required for RAID 0/1/5/10)
+  - **PCIe Slots:** Up to 6x PCIe 5.0 x16 FHFL CEM expansion slots (or 4x PCIe 5.0 x16 + 1x PCIe 5.0 x8 FHFL depending on NVMe bay lane sharing) + 2x PCIe 5.0 x16 AIOM (OCP 3.0 compatible) slots; 
+  -    supports up to 3x internal CXL 2.0 x16/x8 Type 2/Type 3 devices and up to 2x double-width or 4x single-width PCIe GPUs
+  - **Airflow & cooling_method:** Active front-to-rear forced-air cooling via 4x 8cm heavy-duty PWM system fan modules/tray with optimal fan speed control and 2x internal air shrouds
+  - **Power Supply:** Dual redundant (1+1) 2000W 80 PLUS Titanium (96%) hot-swappable power supplies (Model PWS-2K09A-1R; 1000W @ 100-127V AC, 1800W @ 200-220V AC, 
+  -   1980W @ 220-230V AC, 2000W @ 230-240V AC; 1600W / 3200W PSU options supported)
+  - **Global Power Consumption:** Up to 2,000 W redundant active load (4,000 W combined PSU capacity; varies by CPU TDP, NVMe count, and GPU configuration)
+
+  ### Official Documentation & PDF References
+  - **Datasheet / Hardware Reference PDF:** https://bsicomputer.com/prodimg/32313/supermicro-superserver-sys-222c-tn-datasheet.pdf
+  - **Spec Sheet PDF:** https://www.anewtech.net/sites/default/files/pdf/Anewtech-Systems-Rackmount-Server-Supermicro-SYS-222C-TN.pdf
+  - **Technical Guide / User's Manual PDF (MNL-2713):** https://www.supermicro.com/manuals/superserver/2U/MNL-2713.pdf
+  - **Product Datasheet & System Specs Portal:** https://www.supermicro.com/en/products/system/datasheet/sys-222c-tn
+
+custom_fields:
+  datasheet_hardware_reference: "https://bsicomputer.com/prodimg/32313/supermicro-superserver-sys-222c-tn-datasheet.pdf"
+  spec_sheet_pdf: "https://www.anewtech.net/sites/default/files/pdf/Anewtech-Systems-Rackmount-Server-Supermicro-SYS-222C-TN.pdf"
+  technical_guide_pdf: "https://www.supermicro.com/manuals/superserver/2U/MNL-2713.pdf"
+  cpu: "Dual Socket E2 (LGA-4710) Intel Xeon 6700/6500-series (up to 144C/CPU, 350W TDP)"
+  ram: "32x DDR5 DIMM slots (Up to 2TB @ 6400MT/s 1DPC or 4TB @ 5200MT/s 2DPC ECC RDIMM)"
+  storage: "24x 2.5-inch hot-swap NVMe/SAS/SATA bays + 2x M.2 PCIe 5.0 x2 NVMe (22110/2280)"
+  pcie_slots: "6x PCIe 5.0 x16 FHFL slots + 2x PCIe 5.0 x16 AIOM (OCP 3.0) slots (CXL 2.0 supported)"
+  cooling_method: "Front-to-rear active air cooling via 4x 8cm heavy-duty PWM fans + 2x air shrouds"
+  global_power_consumption_avg_w: 1100.0
+  global_power_consumption_max_w: 2000.0
+
+interfaces:
+  - name: ipmi
+    type: 1000base-t
+    label: IPMI
+    mgmt_only: true
+    description: Dedicated 1GbE RJ45 Out-of-Band DC-SCM / OpenBMC IPMI management LAN port
+
+power-ports:
+  - name: PSU1
+    type: iec-60320-c14
+    maximum_draw: 2000
+    allocated_draw: 1100
+    description: Redundant 2000W 80 PLUS Titanium AC Power Supply 1 (PWS-2K09A-1R, 100-240V AC)
+  - name: PSU2
+    type: iec-60320-c14
+    maximum_draw: 2000
+    allocated_draw: 1100
+    description: Redundant 2000W 80 PLUS Titanium AC Power Supply 2 (PWS-2K09A-1R, 100-240V AC)
+
+module-bays:
+  - name: PSU-Bay-1
+    position: "1"
+    label: PSU1
+    description: Hot-swappable redundant power supply bay 1 (PWS-2K09A-1R)
+  - name: PSU-Bay-2
+    position: "2"
+    label: PSU2
+    description: Hot-swappable redundant power supply bay 2 (PWS-2K09A-1R)
+  - name: Fan-Tray-1
+    position: "1"
+    label: FAN1
+    description: Internal 8cm heavy-duty hot-swap PWM cooling fan module 1
+  - name: Fan-Tray-2
+    position: "2"
+    label: FAN2
+    description: Internal 8cm heavy-duty hot-swap PWM cooling fan module 2
+  - name: Fan-Tray-3
+    position: "3"
+    label: FAN3
+    description: Internal 8cm heavy-duty hot-swap PWM cooling fan module 3
+  - name: Fan-Tray-4
+    position: "4"
+    label: FAN4
+    description: Internal 8cm heavy-duty hot-swap PWM cooling fan module 4
+  - name: AIOM-Slot-1
+    position: "AIOM1"
+    label: AIOM1
+    description: Rear PCIe 5.0 x16 Advanced I/O Module (AIOM / OCP 3.0 NIC) slot 1
+  - name: AIOM-Slot-2
+    position: "AIOM2"
+    label: AIOM2
+    description: Rear PCIe 5.0 x16 Advanced I/O Module (AIOM / OCP 3.0 NIC) slot 2
+  - name: PCIe-Slot-1
+    position: "1"
+    label: SLOT1
+    description: PCIe 5.0 x16 (in x16) Full-Height Full-Length (FHFL) riser slot 1
+  - name: PCIe-Slot-2
+    position: "2"
+    label: SLOT2
+    description: PCIe 5.0 x16 (in x16) Full-Height Full-Length (FHFL) riser slot 2
+  - name: PCIe-Slot-3
+    position: "3"
+    label: SLOT3
+    description: PCIe 5.0 x16 (in x16) Full-Height Full-Length (FHFL) riser slot 3
+  - name: PCIe-Slot-4
+    position: "4"
+    label: SLOT4
+    description: PCIe 5.0 x16 (in x16) Full-Height Full-Length (FHFL) riser slot 4
+  - name: PCIe-Slot-5
+    position: "5"
+    label: SLOT5
+    description: PCIe 5.0 x16 (in x16) FHFL riser slot 5 (or x8 depending on NVMe config)
+  - name: PCIe-Slot-6
+    position: "6"
+    label: SLOT6
+    description: PCIe 5.0 x16 (in x16) FHFL riser slot 6
+  - name: M2-Slot-1
+    position: "M2-1"
+    label: M2-1
+    description: Internal M.2 PCIe 5.0 x2 NVMe M-Key boot slot 1 (22110/2280)
+  - name: M2-Slot-2
+    position: "M2-2"
+    label: M2-2
+    description: Internal M.2 PCIe 5.0 x2 NVMe M-Key boot slot 2 (22110/2280)
+
+device-bays:
+  - name: Drive-Bay-01
+    position: "1"
+    label: BAY1
+    description: Front hot-swap 2.5-inch NVMe/SAS/SATA drive bay 1
+  - name: Drive-Bay-02
+    position: "2"
+    label: BAY2
+    description: Front hot-swap 2.5-inch NVMe/SAS/SATA drive bay 2
+  - name: Drive-Bay-03
+    position: "3"
+    label: BAY3
+    description: Front hot-swap 2.5-inch NVMe/SAS/SATA drive bay 3
+  - name: Drive-Bay-04
+    position: "4"
+    label: BAY4
+    description: Front hot-swap 2.5-inch NVMe/SAS/SATA drive bay 4
+  - name: Drive-Bay-05
+    position: "5"
+    label: BAY5
+    description: Front hot-swap 2.5-inch NVMe/SAS/SATA drive bay 5
+  - name: Drive-Bay-06
+    position: "6"
+    label: BAY6
+    description: Front hot-swap 2.5-inch NVMe/SAS/SATA drive bay 6
+  - name: Drive-Bay-07
+    position: "7"
+    label: BAY7
+    description: Front hot-swap 2.5-inch NVMe/SAS/SATA drive bay 7
+  - name: Drive-Bay-08
+    position: "8"
+    label: BAY8
+    description: Front hot-swap 2.5-inch NVMe/SAS/SATA drive bay 8
+  - name: Drive-Bay-09
+    position: "9"
+    label: BAY9
+    description: Front hot-swap 2.5-inch NVMe/SAS/SATA drive bay 9
+  - name: Drive-Bay-10
+    position: "10"
+    label: BAY10
+    description: Front hot-swap 2.5-inch NVMe/SAS/SATA drive bay 10
+  - name: Drive-Bay-11
+    position: "11"
+    label: BAY11
+    description: Front hot-swap 2.5-inch NVMe/SAS/SATA drive bay 11
+  - name: Drive-Bay-12
+    position: "12"
+    label: BAY12
+    description: Front hot-swap 2.5-inch NVMe/SAS/SATA drive bay 12
+  - name: Drive-Bay-13
+    position: "13"
+    label: BAY13
+    description: Front hot-swap 2.5-inch NVMe/SAS/SATA drive bay 13
+  - name: Drive-Bay-14
+    position: "14"
+    label: BAY14
+    description: Front hot-swap 2.5-inch NVMe/SAS/SATA drive bay 14
+  - name: Drive-Bay-15
+    position: "15"
+    label: BAY15
+    description: Front hot-swap 2.5-inch NVMe/SAS/SATA drive bay 15
+  - name: Drive-Bay-16
+    position: "16"
+    label: BAY16
+    description: Front hot-swap 2.5-inch NVMe/SAS/SATA drive bay 16
+  - name: Drive-Bay-17
+    position: "17"
+    label: BAY17
+    description: Front hot-swap 2.5-inch NVMe/SAS/SATA drive bay 17
+  - name: Drive-Bay-18
+    position: "18"
+    label: BAY18
+    description: Front hot-swap 2.5-inch NVMe/SAS/SATA drive bay 18
+  - name: Drive-Bay-19
+    position: "19"
+    label: BAY19
+    description: Front hot-swap 2.5-inch NVMe/SAS/SATA drive bay 19
+  - name: Drive-Bay-20
+    position: "20"
+    label: BAY20
+    description: Front hot-swap 2.5-inch NVMe/SAS/SATA drive bay 20
+  - name: Drive-Bay-21
+    position: "21"
+    label: BAY21
+    description: Front hot-swap 2.5-inch NVMe/SAS/SATA drive bay 21
+  - name: Drive-Bay-22
+    position: "22"
+    label: BAY22
+    description: Front hot-swap 2.5-inch NVMe/SAS/SATA drive bay 22
+  - name: Drive-Bay-23
+    position: "23"
+    label: BAY23
+    description: Front hot-swap 2.5-inch NVMe/SAS/SATA drive bay 23
+  - name: Drive-Bay-24
+    position: "24"
+    label: BAY24
+    description: Front hot-swap 2.5-inch NVMe/SAS/SATA drive bay 24
