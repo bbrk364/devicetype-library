@@ -1,0 +1,1810 @@
+manufacturer: Nvidia
+model: SN6800-LD
+slug: nvidia-sn6800-ld
+part_number: SN6800-LD
+description: "5U liquid-cooled NVIDIA Spectrum-6 Co-Packaged Optics (CPO) Ethernet switch delivering 409.6 Tb/s across 512x 800GbE MMC-16 optical ports and 64x External Laser Source (ELS) bays."
+u_height: 5
+is_full_depth: true
+weight: 95
+weight_unit: kg
+airflow: passive
+subdevice_role: parent
+front_image: false
+rear_image: false
+
+custom_fields:
+  description: "5U liquid-cooled NVIDIA Spectrum-6 Co-Packaged Optics (CPO) Ethernet switch delivering 409.6 Tb/s across 512x 800GbE MMC-16 ports and 64x ELS bays"
+  dimensions: "220 mm (8.75 in) H x 438 mm (17.2 in) W x 900 mm (35.4 in) D (including UQD connectors and front levers)"
+  cpu: "16-core x86 AMD processor"
+  pcie: "PCIe Gen4 x4 internal bus"
+  pcie_slot: "Internal PCIe Gen4 x4 only (no external user-accessible PCIe expansion slots)"
+  ram: "64 GB DDR5"
+  storage: "160 GB NVMe SSD"
+  lifecycle: "Active current-generation NVIDIA Spectrum-6 Co-Packaged Optics switch platform"
+  global_power_consumption: "8,300 W (8.3 kW) typical / 10,500 W (10.5 kW) max via 48V/54V DC rack busbar (40-60 VDC)"
+  cooling_method: "Direct-to-Chip Liquid Cooling (10x UQD8 v2 connectors, 13.4 LPM flow rate, 17-45C coolant temperature)"
+  fan_tray: "None (fully liquid-cooled chassis; no physical fan trays or AC/DC PSU trays)"
+  management_port: "2x 1GbE RJ45 OOB management ports (eth0, eth1) + 1x 1GbE RJ45 dedicated BMC port (bmc0)"
+  console_interfaces: "1x RJ45 RS-232 serial console port (console) + 1x USB-A v2 port"
+  datasheet_hardware_reference: "Spec Sheet PDF: https://resources.nvidia.com/en-us-accelerated-networking-resource-library/spectrum-sn6000-datasheet | Technical Guide & Hardware User Manual: https://docs.nvidia.com/networking/display/sn6000hw"
+  spec_sheet_pdf: "https://resources.nvidia.com/en-us-accelerated-networking-resource-library/spectrum-sn6000-datasheet"
+  technical_guide_pdf: "https://docs.nvidia.com/networking/display/sn6000hw"
+  installation_service_manual: "https://docs.nvidia.com/networking/display/sn6000hw"
+
+comments: |
+  ### NVIDIA Spectrum-6 SN6800-LD Hardware Reference
+  
+  - **Description:** 5U liquid-cooled NVIDIA Spectrum-6 Co-Packaged Optics (CPO) Ethernet switch delivering 409.6 Tb/s across 512x 800GbE MMC-16 ports and 64x ELS bays
+  - **Spec Sheet PDF:** https://resources.nvidia.com/en-us-accelerated-networking-resource-library/spectrum-sn6000-datasheet
+  - **Technical Guide & Installation Manual:** https://docs.nvidia.com/networking/display/sn6000hw
+  - **Lifecycle:** Active current-generation NVIDIA Spectrum-6 CPO switch platform
+  - **Dimensions & Weight:** 5RU | 220 mm (8.75 in) H x 438 mm (17.2 in) W x 900 mm (35.4 in) D | Weight: 95 kg (209.4 lbs; server lift mandatory)
+  - **Switch Silicon & Control Plane:** 4x NVIDIA Spectrum-6 ASICs (409.6 Tb/s, 4x 256MB packet buffer) | 16-core x86 AMD CPU | PCIe Gen4 x4 | 64 GB DDR5 RAM | 160 GB NVMe SSD
+  - **Power & Global Power Consumption:** 48 VDC / 54 VDC Blind-Mate Busbar (40-60 VDC) | 8,300 W (8.3 kW) typical / 10,500 W (10.5 kW) max
+  - **Cooling & Airflow:** Direct-to-Chip Liquid Cooling (10x UQD8 v2, 13.4 LPM, 17-45°C); no fan trays or air-cooled airflow path
+  - **Ports & Bays:** 512x 800GbE MMC-16 CPO ports (4x 200G PAM4 per port) + 64x hot-swappable External Laser Source (ELS) bays + 2x 1GbE RJ45 OOB + 1x 1GbE RJ45 BMC + 1x RJ45 console + 1x USB-A v2
+
+# Power Input (48V/54V DC Blind-Mate Rack Busbar; no removable AC/DC PSU modules)
+power-ports:
+  - name: Busbar-DC-48V
+    type: dc-terminal
+    maximum_draw: 10500
+    allocated_draw: 8300
+    description: 48V/54V DC Blind-Mate Rack Busbar Input (40-60 VDC permissible range; 8.3 kW typical / 10.5 kW max)
+
+# Serial Console Port
+console-ports:
+  - name: console
+    type: rj-45
+    description: RS-232 Serial Console Port (RJ45)
+
+# Module Bays: 64x Hot-Swappable External Laser Source (ELS) Bays (No Physical Fan Trays or Removable PSUs)
+module-bays:
+  - name: ELS 1
+    position: "1"
+    description: Hot-swappable External Laser Source (ELS) Module Bay 1
+  - name: ELS 2
+    position: "2"
+    description: Hot-swappable External Laser Source (ELS) Module Bay 2
+  - name: ELS 3
+    position: "3"
+    description: Hot-swappable External Laser Source (ELS) Module Bay 3
+  - name: ELS 4
+    position: "4"
+    description: Hot-swappable External Laser Source (ELS) Module Bay 4
+  - name: ELS 5
+    position: "5"
+    description: Hot-swappable External Laser Source (ELS) Module Bay 5
+  - name: ELS 6
+    position: "6"
+    description: Hot-swappable External Laser Source (ELS) Module Bay 6
+  - name: ELS 7
+    position: "7"
+    description: Hot-swappable External Laser Source (ELS) Module Bay 7
+  - name: ELS 8
+    position: "8"
+    description: Hot-swappable External Laser Source (ELS) Module Bay 8
+  - name: ELS 9
+    position: "9"
+    description: Hot-swappable External Laser Source (ELS) Module Bay 9
+  - name: ELS 10
+    position: "10"
+    description: Hot-swappable External Laser Source (ELS) Module Bay 10
+  - name: ELS 11
+    position: "11"
+    description: Hot-swappable External Laser Source (ELS) Module Bay 11
+  - name: ELS 12
+    position: "12"
+    description: Hot-swappable External Laser Source (ELS) Module Bay 12
+  - name: ELS 13
+    position: "13"
+    description: Hot-swappable External Laser Source (ELS) Module Bay 13
+  - name: ELS 14
+    position: "14"
+    description: Hot-swappable External Laser Source (ELS) Module Bay 14
+  - name: ELS 15
+    position: "15"
+    description: Hot-swappable External Laser Source (ELS) Module Bay 15
+  - name: ELS 16
+    position: "16"
+    description: Hot-swappable External Laser Source (ELS) Module Bay 16
+  - name: ELS 17
+    position: "17"
+    description: Hot-swappable External Laser Source (ELS) Module Bay 17
+  - name: ELS 18
+    position: "18"
+    description: Hot-swappable External Laser Source (ELS) Module Bay 18
+  - name: ELS 19
+    position: "19"
+    description: Hot-swappable External Laser Source (ELS) Module Bay 19
+  - name: ELS 20
+    position: "20"
+    description: Hot-swappable External Laser Source (ELS) Module Bay 20
+  - name: ELS 21
+    position: "21"
+    description: Hot-swappable External Laser Source (ELS) Module Bay 21
+  - name: ELS 22
+    position: "22"
+    description: Hot-swappable External Laser Source (ELS) Module Bay 22
+  - name: ELS 23
+    position: "23"
+    description: Hot-swappable External Laser Source (ELS) Module Bay 23
+  - name: ELS 24
+    position: "24"
+    description: Hot-swappable External Laser Source (ELS) Module Bay 24
+  - name: ELS 25
+    position: "25"
+    description: Hot-swappable External Laser Source (ELS) Module Bay 25
+  - name: ELS 26
+    position: "26"
+    description: Hot-swappable External Laser Source (ELS) Module Bay 26
+  - name: ELS 27
+    position: "27"
+    description: Hot-swappable External Laser Source (ELS) Module Bay 27
+  - name: ELS 28
+    position: "28"
+    description: Hot-swappable External Laser Source (ELS) Module Bay 28
+  - name: ELS 29
+    position: "29"
+    description: Hot-swappable External Laser Source (ELS) Module Bay 29
+  - name: ELS 30
+    position: "30"
+    description: Hot-swappable External Laser Source (ELS) Module Bay 30
+  - name: ELS 31
+    position: "31"
+    description: Hot-swappable External Laser Source (ELS) Module Bay 31
+  - name: ELS 32
+    position: "32"
+    description: Hot-swappable External Laser Source (ELS) Module Bay 32
+  - name: ELS 33
+    position: "33"
+    description: Hot-swappable External Laser Source (ELS) Module Bay 33
+  - name: ELS 34
+    position: "34"
+    description: Hot-swappable External Laser Source (ELS) Module Bay 34
+  - name: ELS 35
+    position: "35"
+    description: Hot-swappable External Laser Source (ELS) Module Bay 35
+  - name: ELS 36
+    position: "36"
+    description: Hot-swappable External Laser Source (ELS) Module Bay 36
+  - name: ELS 37
+    position: "37"
+    description: Hot-swappable External Laser Source (ELS) Module Bay 37
+  - name: ELS 38
+    position: "38"
+    description: Hot-swappable External Laser Source (ELS) Module Bay 38
+  - name: ELS 39
+    position: "39"
+    description: Hot-swappable External Laser Source (ELS) Module Bay 39
+  - name: ELS 40
+    position: "40"
+    description: Hot-swappable External Laser Source (ELS) Module Bay 40
+  - name: ELS 41
+    position: "41"
+    description: Hot-swappable External Laser Source (ELS) Module Bay 41
+  - name: ELS 42
+    position: "42"
+    description: Hot-swappable External Laser Source (ELS) Module Bay 42
+  - name: ELS 43
+    position: "43"
+    description: Hot-swappable External Laser Source (ELS) Module Bay 43
+  - name: ELS 44
+    position: "44"
+    description: Hot-swappable External Laser Source (ELS) Module Bay 44
+  - name: ELS 45
+    position: "45"
+    description: Hot-swappable External Laser Source (ELS) Module Bay 45
+  - name: ELS 46
+    position: "46"
+    description: Hot-swappable External Laser Source (ELS) Module Bay 46
+  - name: ELS 47
+    position: "47"
+    description: Hot-swappable External Laser Source (ELS) Module Bay 47
+  - name: ELS 48
+    position: "48"
+    description: Hot-swappable External Laser Source (ELS) Module Bay 48
+  - name: ELS 49
+    position: "49"
+    description: Hot-swappable External Laser Source (ELS) Module Bay 49
+  - name: ELS 50
+    position: "50"
+    description: Hot-swappable External Laser Source (ELS) Module Bay 50
+  - name: ELS 51
+    position: "51"
+    description: Hot-swappable External Laser Source (ELS) Module Bay 51
+  - name: ELS 52
+    position: "52"
+    description: Hot-swappable External Laser Source (ELS) Module Bay 52
+  - name: ELS 53
+    position: "53"
+    description: Hot-swappable External Laser Source (ELS) Module Bay 53
+  - name: ELS 54
+    position: "54"
+    description: Hot-swappable External Laser Source (ELS) Module Bay 54
+  - name: ELS 55
+    position: "55"
+    description: Hot-swappable External Laser Source (ELS) Module Bay 55
+  - name: ELS 56
+    position: "56"
+    description: Hot-swappable External Laser Source (ELS) Module Bay 56
+  - name: ELS 57
+    position: "57"
+    description: Hot-swappable External Laser Source (ELS) Module Bay 57
+  - name: ELS 58
+    position: "58"
+    description: Hot-swappable External Laser Source (ELS) Module Bay 58
+  - name: ELS 59
+    position: "59"
+    description: Hot-swappable External Laser Source (ELS) Module Bay 59
+  - name: ELS 60
+    position: "60"
+    description: Hot-swappable External Laser Source (ELS) Module Bay 60
+  - name: ELS 61
+    position: "61"
+    description: Hot-swappable External Laser Source (ELS) Module Bay 61
+  - name: ELS 62
+    position: "62"
+    description: Hot-swappable External Laser Source (ELS) Module Bay 62
+  - name: ELS 63
+    position: "63"
+    description: Hot-swappable External Laser Source (ELS) Module Bay 63
+  - name: ELS 64
+    position: "64"
+    description: Hot-swappable External Laser Source (ELS) Module Bay 64
+
+# Expanded Management, USB, and 512x 800GbE MMC-16 CPO Data Interfaces
+interfaces:
+  - name: eth0
+    type: 1000base-t
+    mgmt_only: true
+    description: Out-of-Band Management Port 1 (1GbE RJ45)
+  - name: eth1
+    type: 1000base-t
+    mgmt_only: true
+    description: Out-of-Band Management Port 2 (1GbE RJ45)
+  - name: bmc0
+    type: 1000base-t
+    mgmt_only: true
+    description: Dedicated BMC Management Port (1GbE RJ45)
+  - name: usb0
+    type: other
+    description: Front USB-A v2.0 Port
+
+  # All 512x 800GbE MMC-16 Co-Packaged Optics (CPO) Ports (4x 200G PAM4 per port)
+  - name: swp1
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 1 (800GbE / 4x 200G PAM4)
+  - name: swp2
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 2 (800GbE / 4x 200G PAM4)
+  - name: swp3
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 3 (800GbE / 4x 200G PAM4)
+  - name: swp4
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 4 (800GbE / 4x 200G PAM4)
+  - name: swp5
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 5 (800GbE / 4x 200G PAM4)
+  - name: swp6
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 6 (800GbE / 4x 200G PAM4)
+  - name: swp7
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 7 (800GbE / 4x 200G PAM4)
+  - name: swp8
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 8 (800GbE / 4x 200G PAM4)
+  - name: swp9
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 9 (800GbE / 4x 200G PAM4)
+  - name: swp10
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 10 (800GbE / 4x 200G PAM4)
+  - name: swp11
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 11 (800GbE / 4x 200G PAM4)
+  - name: swp12
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 12 (800GbE / 4x 200G PAM4)
+  - name: swp13
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 13 (800GbE / 4x 200G PAM4)
+  - name: swp14
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 14 (800GbE / 4x 200G PAM4)
+  - name: swp15
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 15 (800GbE / 4x 200G PAM4)
+  - name: swp16
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 16 (800GbE / 4x 200G PAM4)
+  - name: swp17
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 17 (800GbE / 4x 200G PAM4)
+  - name: swp18
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 18 (800GbE / 4x 200G PAM4)
+  - name: swp19
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 19 (800GbE / 4x 200G PAM4)
+  - name: swp20
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 20 (800GbE / 4x 200G PAM4)
+  - name: swp21
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 21 (800GbE / 4x 200G PAM4)
+  - name: swp22
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 22 (800GbE / 4x 200G PAM4)
+  - name: swp23
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 23 (800GbE / 4x 200G PAM4)
+  - name: swp24
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 24 (800GbE / 4x 200G PAM4)
+  - name: swp25
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 25 (800GbE / 4x 200G PAM4)
+  - name: swp26
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 26 (800GbE / 4x 200G PAM4)
+  - name: swp27
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 27 (800GbE / 4x 200G PAM4)
+  - name: swp28
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 28 (800GbE / 4x 200G PAM4)
+  - name: swp29
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 29 (800GbE / 4x 200G PAM4)
+  - name: swp30
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 30 (800GbE / 4x 200G PAM4)
+  - name: swp31
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 31 (800GbE / 4x 200G PAM4)
+  - name: swp32
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 32 (800GbE / 4x 200G PAM4)
+  - name: swp33
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 33 (800GbE / 4x 200G PAM4)
+  - name: swp34
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 34 (800GbE / 4x 200G PAM4)
+  - name: swp35
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 35 (800GbE / 4x 200G PAM4)
+  - name: swp36
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 36 (800GbE / 4x 200G PAM4)
+  - name: swp37
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 37 (800GbE / 4x 200G PAM4)
+  - name: swp38
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 38 (800GbE / 4x 200G PAM4)
+  - name: swp39
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 39 (800GbE / 4x 200G PAM4)
+  - name: swp40
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 40 (800GbE / 4x 200G PAM4)
+  - name: swp41
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 41 (800GbE / 4x 200G PAM4)
+  - name: swp42
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 42 (800GbE / 4x 200G PAM4)
+  - name: swp43
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 43 (800GbE / 4x 200G PAM4)
+  - name: swp44
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 44 (800GbE / 4x 200G PAM4)
+  - name: swp45
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 45 (800GbE / 4x 200G PAM4)
+  - name: swp46
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 46 (800GbE / 4x 200G PAM4)
+  - name: swp47
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 47 (800GbE / 4x 200G PAM4)
+  - name: swp48
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 48 (800GbE / 4x 200G PAM4)
+  - name: swp49
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 49 (800GbE / 4x 200G PAM4)
+  - name: swp50
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 50 (800GbE / 4x 200G PAM4)
+  - name: swp51
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 51 (800GbE / 4x 200G PAM4)
+  - name: swp52
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 52 (800GbE / 4x 200G PAM4)
+  - name: swp53
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 53 (800GbE / 4x 200G PAM4)
+  - name: swp54
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 54 (800GbE / 4x 200G PAM4)
+  - name: swp55
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 55 (800GbE / 4x 200G PAM4)
+  - name: swp56
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 56 (800GbE / 4x 200G PAM4)
+  - name: swp57
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 57 (800GbE / 4x 200G PAM4)
+  - name: swp58
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 58 (800GbE / 4x 200G PAM4)
+  - name: swp59
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 59 (800GbE / 4x 200G PAM4)
+  - name: swp60
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 60 (800GbE / 4x 200G PAM4)
+  - name: swp61
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 61 (800GbE / 4x 200G PAM4)
+  - name: swp62
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 62 (800GbE / 4x 200G PAM4)
+  - name: swp63
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 63 (800GbE / 4x 200G PAM4)
+  - name: swp64
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 64 (800GbE / 4x 200G PAM4)
+  - name: swp65
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 65 (800GbE / 4x 200G PAM4)
+  - name: swp66
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 66 (800GbE / 4x 200G PAM4)
+  - name: swp67
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 67 (800GbE / 4x 200G PAM4)
+  - name: swp68
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 68 (800GbE / 4x 200G PAM4)
+  - name: swp69
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 69 (800GbE / 4x 200G PAM4)
+  - name: swp70
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 70 (800GbE / 4x 200G PAM4)
+  - name: swp71
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 71 (800GbE / 4x 200G PAM4)
+  - name: swp72
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 72 (800GbE / 4x 200G PAM4)
+  - name: swp73
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 73 (800GbE / 4x 200G PAM4)
+  - name: swp74
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 74 (800GbE / 4x 200G PAM4)
+  - name: swp75
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 75 (800GbE / 4x 200G PAM4)
+  - name: swp76
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 76 (800GbE / 4x 200G PAM4)
+  - name: swp77
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 77 (800GbE / 4x 200G PAM4)
+  - name: swp78
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 78 (800GbE / 4x 200G PAM4)
+  - name: swp79
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 79 (800GbE / 4x 200G PAM4)
+  - name: swp80
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 80 (800GbE / 4x 200G PAM4)
+  - name: swp81
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 81 (800GbE / 4x 200G PAM4)
+  - name: swp82
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 82 (800GbE / 4x 200G PAM4)
+  - name: swp83
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 83 (800GbE / 4x 200G PAM4)
+  - name: swp84
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 84 (800GbE / 4x 200G PAM4)
+  - name: swp85
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 85 (800GbE / 4x 200G PAM4)
+  - name: swp86
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 86 (800GbE / 4x 200G PAM4)
+  - name: swp87
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 87 (800GbE / 4x 200G PAM4)
+  - name: swp88
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 88 (800GbE / 4x 200G PAM4)
+  - name: swp89
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 89 (800GbE / 4x 200G PAM4)
+  - name: swp90
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 90 (800GbE / 4x 200G PAM4)
+  - name: swp91
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 91 (800GbE / 4x 200G PAM4)
+  - name: swp92
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 92 (800GbE / 4x 200G PAM4)
+  - name: swp93
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 93 (800GbE / 4x 200G PAM4)
+  - name: swp94
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 94 (800GbE / 4x 200G PAM4)
+  - name: swp95
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 95 (800GbE / 4x 200G PAM4)
+  - name: swp96
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 96 (800GbE / 4x 200G PAM4)
+  - name: swp97
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 97 (800GbE / 4x 200G PAM4)
+  - name: swp98
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 98 (800GbE / 4x 200G PAM4)
+  - name: swp99
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 99 (800GbE / 4x 200G PAM4)
+  - name: swp100
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 100 (800GbE / 4x 200G PAM4)
+  - name: swp101
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 101 (800GbE / 4x 200G PAM4)
+  - name: swp102
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 102 (800GbE / 4x 200G PAM4)
+  - name: swp103
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 103 (800GbE / 4x 200G PAM4)
+  - name: swp104
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 104 (800GbE / 4x 200G PAM4)
+  - name: swp105
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 105 (800GbE / 4x 200G PAM4)
+  - name: swp106
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 106 (800GbE / 4x 200G PAM4)
+  - name: swp107
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 107 (800GbE / 4x 200G PAM4)
+  - name: swp108
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 108 (800GbE / 4x 200G PAM4)
+  - name: swp109
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 109 (800GbE / 4x 200G PAM4)
+  - name: swp110
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 110 (800GbE / 4x 200G PAM4)
+  - name: swp111
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 111 (800GbE / 4x 200G PAM4)
+  - name: swp112
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 112 (800GbE / 4x 200G PAM4)
+  - name: swp113
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 113 (800GbE / 4x 200G PAM4)
+  - name: swp114
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 114 (800GbE / 4x 200G PAM4)
+  - name: swp115
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 115 (800GbE / 4x 200G PAM4)
+  - name: swp116
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 116 (800GbE / 4x 200G PAM4)
+  - name: swp117
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 117 (800GbE / 4x 200G PAM4)
+  - name: swp118
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 118 (800GbE / 4x 200G PAM4)
+  - name: swp119
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 119 (800GbE / 4x 200G PAM4)
+  - name: swp120
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 120 (800GbE / 4x 200G PAM4)
+  - name: swp121
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 121 (800GbE / 4x 200G PAM4)
+  - name: swp122
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 122 (800GbE / 4x 200G PAM4)
+  - name: swp123
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 123 (800GbE / 4x 200G PAM4)
+  - name: swp124
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 124 (800GbE / 4x 200G PAM4)
+  - name: swp125
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 125 (800GbE / 4x 200G PAM4)
+  - name: swp126
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 126 (800GbE / 4x 200G PAM4)
+  - name: swp127
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 127 (800GbE / 4x 200G PAM4)
+  - name: swp128
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 128 (800GbE / 4x 200G PAM4)
+  - name: swp129
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 129 (800GbE / 4x 200G PAM4)
+  - name: swp130
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 130 (800GbE / 4x 200G PAM4)
+  - name: swp131
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 131 (800GbE / 4x 200G PAM4)
+  - name: swp132
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 132 (800GbE / 4x 200G PAM4)
+  - name: swp133
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 133 (800GbE / 4x 200G PAM4)
+  - name: swp134
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 134 (800GbE / 4x 200G PAM4)
+  - name: swp135
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 135 (800GbE / 4x 200G PAM4)
+  - name: swp136
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 136 (800GbE / 4x 200G PAM4)
+  - name: swp137
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 137 (800GbE / 4x 200G PAM4)
+  - name: swp138
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 138 (800GbE / 4x 200G PAM4)
+  - name: swp139
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 139 (800GbE / 4x 200G PAM4)
+  - name: swp140
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 140 (800GbE / 4x 200G PAM4)
+  - name: swp141
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 141 (800GbE / 4x 200G PAM4)
+  - name: swp142
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 142 (800GbE / 4x 200G PAM4)
+  - name: swp143
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 143 (800GbE / 4x 200G PAM4)
+  - name: swp144
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 144 (800GbE / 4x 200G PAM4)
+  - name: swp145
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 145 (800GbE / 4x 200G PAM4)
+  - name: swp146
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 146 (800GbE / 4x 200G PAM4)
+  - name: swp147
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 147 (800GbE / 4x 200G PAM4)
+  - name: swp148
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 148 (800GbE / 4x 200G PAM4)
+  - name: swp149
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 149 (800GbE / 4x 200G PAM4)
+  - name: swp150
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 150 (800GbE / 4x 200G PAM4)
+  - name: swp151
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 151 (800GbE / 4x 200G PAM4)
+  - name: swp152
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 152 (800GbE / 4x 200G PAM4)
+  - name: swp153
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 153 (800GbE / 4x 200G PAM4)
+  - name: swp154
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 154 (800GbE / 4x 200G PAM4)
+  - name: swp155
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 155 (800GbE / 4x 200G PAM4)
+  - name: swp156
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 156 (800GbE / 4x 200G PAM4)
+  - name: swp157
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 157 (800GbE / 4x 200G PAM4)
+  - name: swp158
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 158 (800GbE / 4x 200G PAM4)
+  - name: swp159
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 159 (800GbE / 4x 200G PAM4)
+  - name: swp160
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 160 (800GbE / 4x 200G PAM4)
+  - name: swp161
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 161 (800GbE / 4x 200G PAM4)
+  - name: swp162
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 162 (800GbE / 4x 200G PAM4)
+  - name: swp163
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 163 (800GbE / 4x 200G PAM4)
+  - name: swp164
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 164 (800GbE / 4x 200G PAM4)
+  - name: swp165
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 165 (800GbE / 4x 200G PAM4)
+  - name: swp166
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 166 (800GbE / 4x 200G PAM4)
+  - name: swp167
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 167 (800GbE / 4x 200G PAM4)
+  - name: swp168
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 168 (800GbE / 4x 200G PAM4)
+  - name: swp169
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 169 (800GbE / 4x 200G PAM4)
+  - name: swp170
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 170 (800GbE / 4x 200G PAM4)
+  - name: swp171
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 171 (800GbE / 4x 200G PAM4)
+  - name: swp172
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 172 (800GbE / 4x 200G PAM4)
+  - name: swp173
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 173 (800GbE / 4x 200G PAM4)
+  - name: swp174
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 174 (800GbE / 4x 200G PAM4)
+  - name: swp175
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 175 (800GbE / 4x 200G PAM4)
+  - name: swp176
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 176 (800GbE / 4x 200G PAM4)
+  - name: swp177
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 177 (800GbE / 4x 200G PAM4)
+  - name: swp178
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 178 (800GbE / 4x 200G PAM4)
+  - name: swp179
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 179 (800GbE / 4x 200G PAM4)
+  - name: swp180
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 180 (800GbE / 4x 200G PAM4)
+  - name: swp181
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 181 (800GbE / 4x 200G PAM4)
+  - name: swp182
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 182 (800GbE / 4x 200G PAM4)
+  - name: swp183
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 183 (800GbE / 4x 200G PAM4)
+  - name: swp184
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 184 (800GbE / 4x 200G PAM4)
+  - name: swp185
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 185 (800GbE / 4x 200G PAM4)
+  - name: swp186
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 186 (800GbE / 4x 200G PAM4)
+  - name: swp187
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 187 (800GbE / 4x 200G PAM4)
+  - name: swp188
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 188 (800GbE / 4x 200G PAM4)
+  - name: swp189
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 189 (800GbE / 4x 200G PAM4)
+  - name: swp190
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 190 (800GbE / 4x 200G PAM4)
+  - name: swp191
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 191 (800GbE / 4x 200G PAM4)
+  - name: swp192
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 192 (800GbE / 4x 200G PAM4)
+  - name: swp193
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 193 (800GbE / 4x 200G PAM4)
+  - name: swp194
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 194 (800GbE / 4x 200G PAM4)
+  - name: swp195
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 195 (800GbE / 4x 200G PAM4)
+  - name: swp196
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 196 (800GbE / 4x 200G PAM4)
+  - name: swp197
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 197 (800GbE / 4x 200G PAM4)
+  - name: swp198
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 198 (800GbE / 4x 200G PAM4)
+  - name: swp199
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 199 (800GbE / 4x 200G PAM4)
+  - name: swp200
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 200 (800GbE / 4x 200G PAM4)
+  - name: swp201
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 201 (800GbE / 4x 200G PAM4)
+  - name: swp202
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 202 (800GbE / 4x 200G PAM4)
+  - name: swp203
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 203 (800GbE / 4x 200G PAM4)
+  - name: swp204
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 204 (800GbE / 4x 200G PAM4)
+  - name: swp205
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 205 (800GbE / 4x 200G PAM4)
+  - name: swp206
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 206 (800GbE / 4x 200G PAM4)
+  - name: swp207
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 207 (800GbE / 4x 200G PAM4)
+  - name: swp208
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 208 (800GbE / 4x 200G PAM4)
+  - name: swp209
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 209 (800GbE / 4x 200G PAM4)
+  - name: swp210
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 210 (800GbE / 4x 200G PAM4)
+  - name: swp211
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 211 (800GbE / 4x 200G PAM4)
+  - name: swp212
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 212 (800GbE / 4x 200G PAM4)
+  - name: swp213
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 213 (800GbE / 4x 200G PAM4)
+  - name: swp214
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 214 (800GbE / 4x 200G PAM4)
+  - name: swp215
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 215 (800GbE / 4x 200G PAM4)
+  - name: swp216
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 216 (800GbE / 4x 200G PAM4)
+  - name: swp217
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 217 (800GbE / 4x 200G PAM4)
+  - name: swp218
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 218 (800GbE / 4x 200G PAM4)
+  - name: swp219
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 219 (800GbE / 4x 200G PAM4)
+  - name: swp220
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 220 (800GbE / 4x 200G PAM4)
+  - name: swp221
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 221 (800GbE / 4x 200G PAM4)
+  - name: swp222
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 222 (800GbE / 4x 200G PAM4)
+  - name: swp223
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 223 (800GbE / 4x 200G PAM4)
+  - name: swp224
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 224 (800GbE / 4x 200G PAM4)
+  - name: swp225
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 225 (800GbE / 4x 200G PAM4)
+  - name: swp226
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 226 (800GbE / 4x 200G PAM4)
+  - name: swp227
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 227 (800GbE / 4x 200G PAM4)
+  - name: swp228
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 228 (800GbE / 4x 200G PAM4)
+  - name: swp229
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 229 (800GbE / 4x 200G PAM4)
+  - name: swp230
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 230 (800GbE / 4x 200G PAM4)
+  - name: swp231
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 231 (800GbE / 4x 200G PAM4)
+  - name: swp232
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 232 (800GbE / 4x 200G PAM4)
+  - name: swp233
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 233 (800GbE / 4x 200G PAM4)
+  - name: swp234
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 234 (800GbE / 4x 200G PAM4)
+  - name: swp235
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 235 (800GbE / 4x 200G PAM4)
+  - name: swp236
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 236 (800GbE / 4x 200G PAM4)
+  - name: swp237
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 237 (800GbE / 4x 200G PAM4)
+  - name: swp238
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 238 (800GbE / 4x 200G PAM4)
+  - name: swp239
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 239 (800GbE / 4x 200G PAM4)
+  - name: swp240
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 240 (800GbE / 4x 200G PAM4)
+  - name: swp241
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 241 (800GbE / 4x 200G PAM4)
+  - name: swp242
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 242 (800GbE / 4x 200G PAM4)
+  - name: swp243
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 243 (800GbE / 4x 200G PAM4)
+  - name: swp244
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 244 (800GbE / 4x 200G PAM4)
+  - name: swp245
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 245 (800GbE / 4x 200G PAM4)
+  - name: swp246
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 246 (800GbE / 4x 200G PAM4)
+  - name: swp247
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 247 (800GbE / 4x 200G PAM4)
+  - name: swp248
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 248 (800GbE / 4x 200G PAM4)
+  - name: swp249
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 249 (800GbE / 4x 200G PAM4)
+  - name: swp250
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 250 (800GbE / 4x 200G PAM4)
+  - name: swp251
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 251 (800GbE / 4x 200G PAM4)
+  - name: swp252
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 252 (800GbE / 4x 200G PAM4)
+  - name: swp253
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 253 (800GbE / 4x 200G PAM4)
+  - name: swp254
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 254 (800GbE / 4x 200G PAM4)
+  - name: swp255
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 255 (800GbE / 4x 200G PAM4)
+  - name: swp256
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 256 (800GbE / 4x 200G PAM4)
+  - name: swp257
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 257 (800GbE / 4x 200G PAM4)
+  - name: swp258
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 258 (800GbE / 4x 200G PAM4)
+  - name: swp259
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 259 (800GbE / 4x 200G PAM4)
+  - name: swp260
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 260 (800GbE / 4x 200G PAM4)
+  - name: swp261
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 261 (800GbE / 4x 200G PAM4)
+  - name: swp262
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 262 (800GbE / 4x 200G PAM4)
+  - name: swp263
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 263 (800GbE / 4x 200G PAM4)
+  - name: swp264
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 264 (800GbE / 4x 200G PAM4)
+  - name: swp265
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 265 (800GbE / 4x 200G PAM4)
+  - name: swp266
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 266 (800GbE / 4x 200G PAM4)
+  - name: swp267
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 267 (800GbE / 4x 200G PAM4)
+  - name: swp268
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 268 (800GbE / 4x 200G PAM4)
+  - name: swp269
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 269 (800GbE / 4x 200G PAM4)
+  - name: swp270
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 270 (800GbE / 4x 200G PAM4)
+  - name: swp271
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 271 (800GbE / 4x 200G PAM4)
+  - name: swp272
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 272 (800GbE / 4x 200G PAM4)
+  - name: swp273
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 273 (800GbE / 4x 200G PAM4)
+  - name: swp274
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 274 (800GbE / 4x 200G PAM4)
+  - name: swp275
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 275 (800GbE / 4x 200G PAM4)
+  - name: swp276
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 276 (800GbE / 4x 200G PAM4)
+  - name: swp277
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 277 (800GbE / 4x 200G PAM4)
+  - name: swp278
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 278 (800GbE / 4x 200G PAM4)
+  - name: swp279
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 279 (800GbE / 4x 200G PAM4)
+  - name: swp280
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 280 (800GbE / 4x 200G PAM4)
+  - name: swp281
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 281 (800GbE / 4x 200G PAM4)
+  - name: swp282
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 282 (800GbE / 4x 200G PAM4)
+  - name: swp283
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 283 (800GbE / 4x 200G PAM4)
+  - name: swp284
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 284 (800GbE / 4x 200G PAM4)
+  - name: swp285
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 285 (800GbE / 4x 200G PAM4)
+  - name: swp286
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 286 (800GbE / 4x 200G PAM4)
+  - name: swp287
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 287 (800GbE / 4x 200G PAM4)
+  - name: swp288
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 288 (800GbE / 4x 200G PAM4)
+  - name: swp289
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 289 (800GbE / 4x 200G PAM4)
+  - name: swp290
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 290 (800GbE / 4x 200G PAM4)
+  - name: swp291
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 291 (800GbE / 4x 200G PAM4)
+  - name: swp292
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 292 (800GbE / 4x 200G PAM4)
+  - name: swp293
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 293 (800GbE / 4x 200G PAM4)
+  - name: swp294
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 294 (800GbE / 4x 200G PAM4)
+  - name: swp295
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 295 (800GbE / 4x 200G PAM4)
+  - name: swp296
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 296 (800GbE / 4x 200G PAM4)
+  - name: swp297
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 297 (800GbE / 4x 200G PAM4)
+  - name: swp298
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 298 (800GbE / 4x 200G PAM4)
+  - name: swp299
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 299 (800GbE / 4x 200G PAM4)
+  - name: swp300
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 300 (800GbE / 4x 200G PAM4)
+  - name: swp301
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 301 (800GbE / 4x 200G PAM4)
+  - name: swp302
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 302 (800GbE / 4x 200G PAM4)
+  - name: swp303
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 303 (800GbE / 4x 200G PAM4)
+  - name: swp304
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 304 (800GbE / 4x 200G PAM4)
+  - name: swp305
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 305 (800GbE / 4x 200G PAM4)
+  - name: swp306
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 306 (800GbE / 4x 200G PAM4)
+  - name: swp307
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 307 (800GbE / 4x 200G PAM4)
+  - name: swp308
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 308 (800GbE / 4x 200G PAM4)
+  - name: swp309
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 309 (800GbE / 4x 200G PAM4)
+  - name: swp310
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 310 (800GbE / 4x 200G PAM4)
+  - name: swp311
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 311 (800GbE / 4x 200G PAM4)
+  - name: swp312
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 312 (800GbE / 4x 200G PAM4)
+  - name: swp313
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 313 (800GbE / 4x 200G PAM4)
+  - name: swp314
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 314 (800GbE / 4x 200G PAM4)
+  - name: swp315
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 315 (800GbE / 4x 200G PAM4)
+  - name: swp316
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 316 (800GbE / 4x 200G PAM4)
+  - name: swp317
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 317 (800GbE / 4x 200G PAM4)
+  - name: swp318
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 318 (800GbE / 4x 200G PAM4)
+  - name: swp319
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 319 (800GbE / 4x 200G PAM4)
+  - name: swp320
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 320 (800GbE / 4x 200G PAM4)
+  - name: swp321
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 321 (800GbE / 4x 200G PAM4)
+  - name: swp322
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 322 (800GbE / 4x 200G PAM4)
+  - name: swp323
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 223 (800GbE / 4x 200G PAM4)
+  - name: swp324
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 324 (800GbE / 4x 200G PAM4)
+  - name: swp325
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 325 (800GbE / 4x 200G PAM4)
+  - name: swp326
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 326 (800GbE / 4x 200G PAM4)
+  - name: swp327
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 327 (800GbE / 4x 200G PAM4)
+  - name: swp328
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 328 (800GbE / 4x 200G PAM4)
+  - name: swp329
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 329 (800GbE / 4x 200G PAM4)
+  - name: swp330
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 330 (800GbE / 4x 200G PAM4)
+  - name: swp331
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 331 (800GbE / 4x 200G PAM4)
+  - name: swp332
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 332 (800GbE / 4x 200G PAM4)
+  - name: swp333
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 333 (800GbE / 4x 200G PAM4)
+  - name: swp334
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 334 (800GbE / 4x 200G PAM4)
+  - name: swp335
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 335 (800GbE / 4x 200G PAM4)
+  - name: swp336
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 336 (800GbE / 4x 200G PAM4)
+  - name: swp337
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 337 (800GbE / 4x 200G PAM4)
+  - name: swp338
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 338 (800GbE / 4x 200G PAM4)
+  - name: swp339
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 339 (800GbE / 4x 200G PAM4)
+  - name: swp340
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 340 (800GbE / 4x 200G PAM4)
+  - name: swp341
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 341 (800GbE / 4x 200G PAM4)
+  - name: swp342
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 342 (800GbE / 4x 200G PAM4)
+  - name: swp343
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 343 (800GbE / 4x 200G PAM4)
+  - name: swp344
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 344 (800GbE / 4x 200G PAM4)
+  - name: swp345
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 345 (800GbE / 4x 200G PAM4)
+  - name: swp346
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 346 (800GbE / 4x 200G PAM4)
+  - name: swp347
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 347 (800GbE / 4x 200G PAM4)
+  - name: swp348
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 348 (800GbE / 4x 200G PAM4)
+  - name: swp349
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 349 (800GbE / 4x 200G PAM4)
+  - name: swp350
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 350 (800GbE / 4x 200G PAM4)
+  - name: swp351
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 351 (800GbE / 4x 200G PAM4)
+  - name: swp352
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 352 (800GbE / 4x 200G PAM4)
+  - name: swp353
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 353 (800GbE / 4x 200G PAM4)
+  - name: swp354
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 354 (800GbE / 4x 200G PAM4)
+  - name: swp355
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 355 (800GbE / 4x 200G PAM4)
+  - name: swp356
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 356 (800GbE / 4x 200G PAM4)
+  - name: swp357
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 357 (800GbE / 4x 200G PAM4)
+  - name: swp358
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 358 (800GbE / 4x 200G PAM4)
+  - name: swp359
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 359 (800GbE / 4x 200G PAM4)
+  - name: swp360
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 360 (800GbE / 4x 200G PAM4)
+  - name: swp361
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 361 (800GbE / 4x 200G PAM4)
+  - name: swp362
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 362 (800GbE / 4x 200G PAM4)
+  - name: swp363
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 363 (800GbE / 4x 200G PAM4)
+  - name: swp364
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 364 (800GbE / 4x 200G PAM4)
+  - name: swp365
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 365 (800GbE / 4x 200G PAM4)
+  - name: swp366
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 366 (800GbE / 4x 200G PAM4)
+  - name: swp367
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 367 (800GbE / 4x 200G PAM4)
+  - name: swp368
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 368 (800GbE / 4x 200G PAM4)
+  - name: swp369
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 369 (800GbE / 4x 200G PAM4)
+  - name: swp370
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 370 (800GbE / 4x 200G PAM4)
+  - name: swp371
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 371 (800GbE / 4x 200G PAM4)
+  - name: swp372
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 372 (800GbE / 4x 200G PAM4)
+  - name: swp373
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 373 (800GbE / 4x 200G PAM4)
+  - name: swp374
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 374 (800GbE / 4x 200G PAM4)
+  - name: swp375
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 375 (800GbE / 4x 200G PAM4)
+  - name: swp376
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 376 (800GbE / 4x 200G PAM4)
+  - name: swp377
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 377 (800GbE / 4x 200G PAM4)
+  - name: swp378
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 378 (800GbE / 4x 200G PAM4)
+  - name: swp379
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 379 (800GbE / 4x 200G PAM4)
+  - name: swp380
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 380 (800GbE / 4x 200G PAM4)
+  - name: swp381
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 381 (800GbE / 4x 200G PAM4)
+  - name: swp382
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 382 (800GbE / 4x 200G PAM4)
+  - name: swp383
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 383 (800GbE / 4x 200G PAM4)
+  - name: swp384
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 384 (800GbE / 4x 200G PAM4)
+  - name: swp385
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 385 (800GbE / 4x 200G PAM4)
+  - name: swp386
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 386 (800GbE / 4x 200G PAM4)
+  - name: swp387
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 387 (800GbE / 4x 200G PAM4)
+  - name: swp388
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 388 (800GbE / 4x 200G PAM4)
+  - name: swp389
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 389 (800GbE / 4x 200G PAM4)
+  - name: swp390
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 390 (800GbE / 4x 200G PAM4)
+  - name: swp391
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 391 (800GbE / 4x 200G PAM4)
+  - name: swp392
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 392 (800GbE / 4x 200G PAM4)
+  - name: swp393
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 393 (800GbE / 4x 200G PAM4)
+  - name: swp394
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 394 (800GbE / 4x 200G PAM4)
+  - name: swp395
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 395 (800GbE / 4x 200G PAM4)
+  - name: swp396
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 396 (800GbE / 4x 200G PAM4)
+  - name: swp397
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 397 (800GbE / 4x 200G PAM4)
+  - name: swp398
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 398 (800GbE / 4x 200G PAM4)
+  - name: swp399
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 399 (800GbE / 4x 200G PAM4)
+  - name: swp400
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 400 (800GbE / 4x 200G PAM4)
+  - name: swp401
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 401 (800GbE / 4x 200G PAM4)
+  - name: swp402
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 402 (800GbE / 4x 200G PAM4)
+  - name: swp403
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 403 (800GbE / 4x 200G PAM4)
+  - name: swp404
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 404 (800GbE / 4x 200G PAM4)
+  - name: swp405
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 405 (800GbE / 4x 200G PAM4)
+  - name: swp406
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 406 (800GbE / 4x 200G PAM4)
+  - name: swp407
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 407 (800GbE / 4x 200G PAM4)
+  - name: swp408
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 408 (800GbE / 4x 200G PAM4)
+  - name: swp409
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 409 (800GbE / 4x 200G PAM4)
+  - name: swp410
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 410 (800GbE / 4x 200G PAM4)
+  - name: swp411
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 411 (800GbE / 4x 200G PAM4)
+  - name: swp412
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 412 (800GbE / 4x 200G PAM4)
+  - name: swp413
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 413 (800GbE / 4x 200G PAM4)
+  - name: swp414
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 414 (800GbE / 4x 200G PAM4)
+  - name: swp415
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 415 (800GbE / 4x 200G PAM4)
+  - name: swp416
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 416 (800GbE / 4x 200G PAM4)
+  - name: swp417
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 417 (800GbE / 4x 200G PAM4)
+  - name: swp418
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 418 (800GbE / 4x 200G PAM4)
+  - name: swp419
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 419 (800GbE / 4x 200G PAM4)
+  - name: swp420
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 420 (800GbE / 4x 200G PAM4)
+  - name: swp421
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 421 (800GbE / 4x 200G PAM4)
+  - name: swp422
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 422 (800GbE / 4x 200G PAM4)
+  - name: swp423
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 423 (800GbE / 4x 200G PAM4)
+  - name: swp424
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 424 (800GbE / 4x 200G PAM4)
+  - name: swp425
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 425 (800GbE / 4x 200G PAM4)
+  - name: swp426
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 426 (800GbE / 4x 200G PAM4)
+  - name: swp427
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 427 (800GbE / 4x 200G PAM4)
+  - name: swp428
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 428 (800GbE / 4x 200G PAM4)
+  - name: swp429
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 429 (800GbE / 4x 200G PAM4)
+  - name: swp430
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 430 (800GbE / 4x 200G PAM4)
+  - name: swp431
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 431 (800GbE / 4x 200G PAM4)
+  - name: swp432
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 432 (800GbE / 4x 200G PAM4)
+  - name: swp433
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 433 (800GbE / 4x 200G PAM4)
+  - name: swp434
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 434 (800GbE / 4x 200G PAM4)
+  - name: swp435
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 435 (800GbE / 4x 200G PAM4)
+  - name: swp436
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 436 (800GbE / 4x 200G PAM4)
+  - name: swp437
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 437 (800GbE / 4x 200G PAM4)
+  - name: swp438
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 438 (800GbE / 4x 200G PAM4)
+  - name: swp439
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 439 (800GbE / 4x 200G PAM4)
+  - name: swp440
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 440 (800GbE / 4x 200G PAM4)
+  - name: swp441
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 441 (800GbE / 4x 200G PAM4)
+  - name: swp442
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 442 (800GbE / 4x 200G PAM4)
+  - name: swp443
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 443 (800GbE / 4x 200G PAM4)
+  - name: swp444
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 444 (800GbE / 4x 200G PAM4)
+  - name: swp445
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 445 (800GbE / 4x 200G PAM4)
+  - name: swp446
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 446 (800GbE / 4x 200G PAM4)
+  - name: swp447
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 447 (800GbE / 4x 200G PAM4)
+  - name: swp448
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 448 (800GbE / 4x 200G PAM4)
+  - name: swp449
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 449 (800GbE / 4x 200G PAM4)
+  - name: swp450
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 450 (800GbE / 4x 200G PAM4)
+  - name: swp451
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 451 (800GbE / 4x 200G PAM4)
+  - name: swp452
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 452 (800GbE / 4x 200G PAM4)
+  - name: swp453
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 453 (800GbE / 4x 200G PAM4)
+  - name: swp454
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 454 (800GbE / 4x 200G PAM4)
+  - name: swp455
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 455 (800GbE / 4x 200G PAM4)
+  - name: swp456
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 456 (800GbE / 4x 200G PAM4)
+  - name: swp457
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 457 (800GbE / 4x 200G PAM4)
+  - name: swp458
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 458 (800GbE / 4x 200G PAM4)
+  - name: swp459
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 459 (800GbE / 4x 200G PAM4)
+  - name: swp460
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 460 (800GbE / 4x 200G PAM4)
+  - name: swp461
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 461 (800GbE / 4x 200G PAM4)
+  - name: swp462
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 462 (800GbE / 4x 200G PAM4)
+  - name: swp463
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 463 (800GbE / 4x 200G PAM4)
+  - name: swp464
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 464 (800GbE / 4x 200G PAM4)
+  - name: swp465
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 465 (800GbE / 4x 200G PAM4)
+  - name: swp466
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 466 (800GbE / 4x 200G PAM4)
+  - name: swp467
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 467 (800GbE / 4x 200G PAM4)
+  - name: swp468
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 468 (800GbE / 4x 200G PAM4)
+  - name: swp469
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 469 (800GbE / 4x 200G PAM4)
+  - name: swp470
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 470 (800GbE / 4x 200G PAM4)
+  - name: swp471
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 471 (800GbE / 4x 200G PAM4)
+  - name: swp472
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 472 (800GbE / 4x 200G PAM4)
+  - name: swp473
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 473 (800GbE / 4x 200G PAM4)
+  - name: swp474
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 474 (800GbE / 4x 200G PAM4)
+  - name: swp475
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 475 (800GbE / 4x 200G PAM4)
+  - name: swp476
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 476 (800GbE / 4x 200G PAM4)
+  - name: swp477
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 477 (800GbE / 4x 200G PAM4)
+  - name: swp478
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 478 (800GbE / 4x 200G PAM4)
+  - name: swp479
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 479 (800GbE / 4x 200G PAM4)
+  - name: swp480
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 480 (800GbE / 4x 200G PAM4)
+  - name: swp481
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 481 (800GbE / 4x 200G PAM4)
+  - name: swp482
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 482 (800GbE / 4x 200G PAM4)
+  - name: swp483
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 483 (800GbE / 4x 200G PAM4)
+  - name: swp484
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 484 (800GbE / 4x 200G PAM4)
+  - name: swp485
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 485 (800GbE / 4x 200G PAM4)
+  - name: swp486
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 486 (800GbE / 4x 200G PAM4)
+  - name: swp487
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 487 (800GbE / 4x 200G PAM4)
+  - name: swp488
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 488 (800GbE / 4x 200G PAM4)
+  - name: swp489
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 489 (800GbE / 4x 200G PAM4)
+  - name: swp490
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 490 (800GbE / 4x 200G PAM4)
+  - name: swp491
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 491 (800GbE / 4x 200G PAM4)
+  - name: swp492
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 492 (800GbE / 4x 200G PAM4)
+  - name: swp493
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 493 (800GbE / 4x 200G PAM4)
+  - name: swp494
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 494 (800GbE / 4x 200G PAM4)
+  - name: swp495
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 495 (800GbE / 4x 200G PAM4)
+  - name: swp496
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 496 (800GbE / 4x 200G PAM4)
+  - name: swp497
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 497 (800GbE / 4x 200G PAM4)
+  - name: swp498
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 498 (800GbE / 4x 200G PAM4)
+  - name: swp499
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 499 (800GbE / 4x 200G PAM4)
+  - name: swp500
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 500 (800GbE / 4x 200G PAM4)
+  - name: swp501
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 501 (800GbE / 4x 200G PAM4)
+  - name: swp502
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 502 (800GbE / 4x 200G PAM4)
+  - name: swp503
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 503 (800GbE / 4x 200G PAM4)
+  - name: swp504
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 504 (800GbE / 4x 200G PAM4)
+  - name: swp505
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 505 (800GbE / 4x 200G PAM4)
+  - name: swp506
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 506 (800GbE / 4x 200G PAM4)
+  - name: swp507
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 507 (800GbE / 4x 200G PAM4)
+  - name: swp508
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 508 (800GbE / 4x 200G PAM4)
+  - name: swp509
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 509 (800GbE / 4x 200G PAM4)
+  - name: swp510
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 510 (800GbE / 4x 200G PAM4)
+  - name: swp511
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 511 (800GbE / 4x 200G PAM4)
+  - name: swp512
+    type: 800gbase-x-osfp
+    description: MMC-16 CPO Port 512 (800GbE / 4x 200G PAM4)

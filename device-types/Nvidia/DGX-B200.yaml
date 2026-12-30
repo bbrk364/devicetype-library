@@ -28,7 +28,10 @@ custom_fields:
 comments: |
   **NVIDIA DGX B200 Hardware Verification Notes:**
 
-  - **Verified Specs:** 10U rackmount (`444 mm H x 482.2-482.3 mm W x 897.1 mm D`), `313.9 lb (142.4 kg)` max weight, `8x` B200 SXM GPUs (`1,440 GB` HBM3e, `14.4 TB/s` NVLink 5 via `2x` NVSwitch), `2x` Intel Xeon Platinum 8570 (`112` cores), `2 TB` RAM (up to `4 TB`), `2x 1.92 TB` NVMe M.2 RAID 1 + `8x 3.84 TB` NVMe U.2 RAID 0, `8x` ConnectX-7 (up to `400 Gb/s` IB/Ethernet), `2x` dual-port BlueField-3 DPUs, `6x 3.3 kW` (`5+1`) PSUs (`200-240V/16A/50-60Hz`), `~14.3 kW` max power, `1,550 CFM` front-to-back airflow (`10-35C` operating temp).
+  - **Verified Specs:** 10U rackmount (`444 mm H x 482.2-482.3 mm W x 897.1 mm D`), `313.9 lb (142.4 kg)` max weight, `8x` B200 SXM GPUs (`1,440 GB` HBM3e, 
+       `14.4 TB/s` NVLink 5 via `2x` NVSwitch), `2x` Intel Xeon Platinum 8570 (`112` cores), `2 TB` RAM (up to `4 TB`), 
+       `2x 1.92 TB` NVMe M.2 RAID 1 + `8x 3.84 TB` NVMe U.2 RAID 0, `8x` ConnectX-7 (up to `400 Gb/s` IB/Ethernet), `2x` dual-port BlueField-3 DPUs, 
+       `6x 3.3 kW` (`5+1`) PSUs (`200-240V/16A/50-60Hz`), `~14.3 kW` max power, `1,550 CFM` front-to-back airflow (`10-35C` operating temp).
   - **Manual / BOM Verification:** Confirm exact fan bay count, dedicated OOB/BMC management port count, and rail kit details against the *NVIDIA DGX B200 User Guide* and your order BOM.
   - **References:** [NVIDIA DGX B200 User Guide](https://docs.nvidia.com/dgx/dgxb200-user-guide/dgxb200-user-guide.pdf) 
                     [NVIDIA DGX B200 Specs](https://gpusmith.com/hardware/systems/nvidia-dgx-b200)
