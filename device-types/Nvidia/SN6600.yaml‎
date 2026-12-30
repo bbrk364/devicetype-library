@@ -1,0 +1,415 @@
+manufacturer: Nvidia
+model: SN6600
+slug: nvidia-sn6600
+part_number: 920-9N63F-00RI-3C0
+u_height: 3
+is_full_depth: true
+airflow: front-to-rear
+cooling_method: air
+weight: 52
+weight_unit: kg
+subdevice_role: parent
+description: NVIDIA Spectrum-6 SN6600 (920-9N63F-00RI-3C0) 3U 102.4 Tb/s air-cooled switch with 64x OSFP, 1x QSFP112, and 2x SFP28.
+comments: |
+  ### Hardware & Architecture Reference
+  - **Series / ASIC:** NVIDIA Spectrum-6 SN6000 Series (102.4 Tb/s aggregate throughput, 200G PAM4 SerDes, 160 MB shared buffer)
+  - **Part Number:** 920-9N63F-00RI-3C0 (Base System) | Rail Kit: 930-9SKIT-00L0-00G
+  - **Dimensions (H x W x D):** 5.25 x 17.2 x 30.1 in (133.35 x 438 x 767 mm) / 3 RU
+  - **Weight:** 52 kg (114.6 lbs)
+  - **CPU:** 8-core x86 processor (AMD)
+  - **PCIe:** PCIe Gen4 x4 internal host-to-ASIC bus (no external user-accessible PCIe expansion slots)
+  - **RAM:** 32 GB DDR5 (Note: 64 GB DDR5 on SN6800-LD; 32 GB DDR5 documented on SN6600)
+  - **Storage:** 80 GB NVMe SSD (internal non-hot-swappable boot/NOS storage; no external drive bays)
+  - **Airflow & cooling_method:** Active forced-air cooling with Connector-to-Power (C2P / port-side intake) airflow via 5x hot-swappable N+1 redundant rear fan modules (FRU P/N 930-9SFAN-00RM-00I)
+  - **Power Supply:** 4x 2.7 kW hot-swappable AC power supply units (200-240 VAC, 50/60 Hz, C2P airflow, FRU P/N 930-9SPSU-00RM-00I; dual-inlet / 8x power inlets total, minimum 2 PSUs connected)
+  - **Global Power Consumption:** 2.79 kW (2,790 W) typical with TRO (Transmit Retimed Optics) / 3.3 kW (3,300 W) typical with FRO (Fully Retimed Optics)
+
+  ### Official Documentation & PDF References
+  - **Datasheet / Hardware Reference PDF:** https://resources.nvidia.com/en-us-accelerated-networking-resource-library/ethernet-datasheet-spectrum-sn6000-switch
+  - **Spec Sheet PDF (Direct CDN):** https://dam-cdn.nvd.orangelogic.com/AssetLink/1o25xh0a04ml72827g2bh1s3nywv47tc.pdf
+  - **Technical Guide / Hardware User Manual:** https://networking-docs.nvidia.com/sn6000hw/
+  - **Hardware Specifications Page:** https://networking-docs.nvidia.com/sn6000hw/specifications
+
+custom_fields:
+  datasheet_hardware_reference: "https://resources.nvidia.com/en-us-accelerated-networking-resource-library/ethernet-datasheet-spectrum-sn6000-switch"
+  spec_sheet_pdf: "https://dam-cdn.nvd.orangelogic.com/AssetLink/1o25xh0a04ml72827g2bh1s3nywv47tc.pdf"
+  technical_guide_pdf: "https://networking-docs.nvidia.com/sn6000hw/"
+  cpu: "8-core x86 processor (AMD)"
+  ram: "32 GB DDR5"
+  storage: "80 GB NVMe SSD (internal fixed; no external drive bays)"
+  pcie_slots: "Internal PCIe Gen4 x4 (no external user PCIe expansion slots)"
+  cooling_method: "Active air cooling, Connector-to-Power (C2P), 5x hot-swap N+1 fan modules"
+  global_power_consumption_avg_w: 2790.0
+  global_power_consumption_max_w: 3300.0
+
+console-ports:
+  - name: Console
+    type: rj-45
+    label: CONSOLE
+    description: RJ45 RS232 serial console port
+
+interfaces:
+  - name: eth0
+    type: 1000base-t
+    label: MGMT
+    mgmt_only: true
+    description: 100/1000BASE-T RJ45 out-of-band management port
+  - name: bmc0
+    type: 1000base-t
+    label: BMC
+    mgmt_only: true
+    description: 100/1000BASE-T RJ45 Baseboard Management Controller (BMC) port
+  - name: swp1
+    type: 1.6tbase-x-osfp1600
+    label: "1"
+    description: IHS OSFP cage 1 (supports up to 1.6 Tb/s or 2x 800GbE / 4x 400GbE / 8x 200GbE)
+  - name: swp2
+    type: 1.6tbase-x-osfp1600
+    label: "2"
+    description: IHS OSFP cage 2 (supports up to 1.6 Tb/s or 2x 800GbE)
+  - name: swp3
+    type: 1.6tbase-x-osfp1600
+    label: "3"
+    description: IHS OSFP cage 3 (supports up to 1.6 Tb/s or 2x 800GbE)
+  - name: swp4
+    type: 1.6tbase-x-osfp1600
+    label: "4"
+    description: IHS OSFP cage 4 (supports up to 1.6 Tb/s or 2x 800GbE)
+  - name: swp5
+    type: 1.6tbase-x-osfp1600
+    label: "5"
+    description: IHS OSFP cage 5 (supports up to 1.6 Tb/s or 2x 800GbE)
+  - name: swp6
+    type: 1.6tbase-x-osfp1600
+    label: "6"
+    description: IHS OSFP cage 6 (supports up to 1.6 Tb/s or 2x 800GbE)
+  - name: swp7
+    type: 1.6tbase-x-osfp1600
+    label: "7"
+    description: IHS OSFP cage 7 (supports up to 1.6 Tb/s or 2x 800GbE)
+  - name: swp8
+    type: 1.6tbase-x-osfp1600
+    label: "8"
+    description: IHS OSFP cage 8 (supports up to 1.6 Tb/s or 2x 800GbE)
+  - name: swp9
+    type: 1.6tbase-x-osfp1600
+    label: "9"
+    description: IHS OSFP cage 9 (supports up to 1.6 Tb/s or 2x 800GbE)
+  - name: swp10
+    type: 1.6tbase-x-osfp1600
+    label: "10"
+    description: IHS OSFP cage 10 (supports up to 1.6 Tb/s or 2x 800GbE)
+  - name: swp11
+    type: 1.6tbase-x-osfp1600
+    label: "11"
+    description: IHS OSFP cage 11 (supports up to 1.6 Tb/s or 2x 800GbE)
+  - name: swp12
+    type: 1.6tbase-x-osfp1600
+    label: "12"
+    description: IHS OSFP cage 12 (supports up to 1.6 Tb/s or 2x 800GbE)
+  - name: swp13
+    type: 1.6tbase-x-osfp1600
+    label: "13"
+    description: IHS OSFP cage 13 (supports up to 1.6 Tb/s or 2x 800GbE)
+  - name: swp14
+    type: 1.6tbase-x-osfp1600
+    label: "14"
+    description: IHS OSFP cage 14 (supports up to 1.6 Tb/s or 2x 800GbE)
+  - name: swp15
+    type: 1.6tbase-x-osfp1600
+    label: "15"
+    description: IHS OSFP cage 15 (supports up to 1.6 Tb/s or 2x 800GbE)
+  - name: swp16
+    type: 1.6tbase-x-osfp1600
+    label: "16"
+    description: IHS OSFP cage 16 (supports up to 1.6 Tb/s or 2x 800GbE)
+  - name: swp17
+    type: 1.6tbase-x-osfp1600
+    label: "17"
+    description: IHS OSFP cage 17 (supports up to 1.6 Tb/s or 2x 800GbE)
+  - name: swp18
+    type: 1.6tbase-x-osfp1600
+    label: "18"
+    description: IHS OSFP cage 18 (supports up to 1.6 Tb/s or 2x 800GbE)
+  - name: swp19
+    type: 1.6tbase-x-osfp1600
+    label: "19"
+    description: IHS OSFP cage 19 (supports up to 1.6 Tb/s or 2x 800GbE)
+  - name: swp20
+    type: 1.6tbase-x-osfp1600
+    label: "20"
+    description: IHS OSFP cage 20 (supports up to 1.6 Tb/s or 2x 800GbE)
+  - name: swp21
+    type: 1.6tbase-x-osfp1600
+    label: "21"
+    description: IHS OSFP cage 21 (supports up to 1.6 Tb/s or 2x 800GbE)
+  - name: swp22
+    type: 1.6tbase-x-osfp1600
+    label: "22"
+    description: IHS OSFP cage 22 (supports up to 1.6 Tb/s or 2x 800GbE)
+  - name: swp23
+    type: 1.6tbase-x-osfp1600
+    label: "23"
+    description: IHS OSFP cage 23 (supports up to 1.6 Tb/s or 2x 800GbE)
+  - name: swp24
+    type: 1.6tbase-x-osfp1600
+    label: "24"
+    description: IHS OSFP cage 24 (supports up to 1.6 Tb/s or 2x 800GbE)
+  - name: swp25
+    type: 1.6tbase-x-osfp1600
+    label: "25"
+    description: IHS OSFP cage 25 (supports up to 1.6 Tb/s or 2x 800GbE)
+  - name: swp26
+    type: 1.6tbase-x-osfp1600
+    label: "26"
+    description: IHS OSFP cage 26 (supports up to 1.6 Tb/s or 2x 800GbE)
+  - name: swp27
+    type: 1.6tbase-x-osfp1600
+    label: "27"
+    description: IHS OSFP cage 27 (supports up to 1.6 Tb/s or 2x 800GbE)
+  - name: swp28
+    type: 1.6tbase-x-osfp1600
+    label: "28"
+    description: IHS OSFP cage 28 (supports up to 1.6 Tb/s or 2x 800GbE)
+  - name: swp29
+    type: 1.6tbase-x-osfp1600
+    label: "29"
+    description: IHS OSFP cage 29 (supports up to 1.6 Tb/s or 2x 800GbE)
+  - name: swp30
+    type: 1.6tbase-x-osfp1600
+    label: "30"
+    description: IHS OSFP cage 30 (supports up to 1.6 Tb/s or 2x 800GbE)
+  - name: swp31
+    type: 1.6tbase-x-osfp1600
+    label: "31"
+    description: IHS OSFP cage 31 (supports up to 1.6 Tb/s or 2x 800GbE)
+  - name: swp32
+    type: 1.6tbase-x-osfp1600
+    label: "32"
+    description: IHS OSFP cage 32 (supports up to 1.6 Tb/s or 2x 800GbE)
+  - name: swp33
+    type: 1.6tbase-x-osfp1600
+    label: "33"
+    description: IHS OSFP cage 33 (supports up to 1.6 Tb/s or 2x 800GbE)
+  - name: swp34
+    type: 1.6tbase-x-osfp1600
+    label: "34"
+    description: IHS OSFP cage 34 (supports up to 1.6 Tb/s or 2x 800GbE)
+  - name: swp35
+    type: 1.6tbase-x-osfp1600
+    label: "35"
+    description: IHS OSFP cage 35 (supports up to 1.6 Tb/s or 2x 800GbE)
+  - name: swp36
+    type: 1.6tbase-x-osfp1600
+    label: "36"
+    description: IHS OSFP cage 36 (supports up to 1.6 Tb/s or 2x 800GbE)
+  - name: swp37
+    type: 1.6tbase-x-osfp1600
+    label: "37"
+    description: IHS OSFP cage 37 (supports up to 1.6 Tb/s or 2x 800GbE)
+  - name: swp38
+    type: 1.6tbase-x-osfp1600
+    label: "38"
+    description: IHS OSFP cage 38 (supports up to 1.6 Tb/s or 2x 800GbE)
+  - name: swp39
+    type: 1.6tbase-x-osfp1600
+    label: "39"
+    description: IHS OSFP cage 39 (supports up to 1.6 Tb/s or 2x 800GbE)
+  - name: swp40
+    type: 1.6tbase-x-osfp1600
+    label: "40"
+    description: IHS OSFP cage 40 (supports up to 1.6 Tb/s or 2x 800GbE)
+  - name: swp41
+    type: 1.6tbase-x-osfp1600
+    label: "41"
+    description: IHS OSFP cage 41 (supports up to 1.6 Tb/s or 2x 800GbE)
+  - name: swp42
+    type: 1.6tbase-x-osfp1600
+    label: "42"
+    description: IHS OSFP cage 42 (supports up to 1.6 Tb/s or 2x 800GbE)
+  - name: swp43
+    type: 1.6tbase-x-osfp1600
+    label: "43"
+    description: IHS OSFP cage 43 (supports up to 1.6 Tb/s or 2x 800GbE)
+  - name: swp44
+    type: 1.6tbase-x-osfp1600
+    label: "44"
+    description: IHS OSFP cage 44 (supports up to 1.6 Tb/s or 2x 800GbE)
+  - name: swp45
+    type: 1.6tbase-x-osfp1600
+    label: "45"
+    description: IHS OSFP cage 45 (supports up to 1.6 Tb/s or 2x 800GbE)
+  - name: swp46
+    type: 1.6tbase-x-osfp1600
+    label: "46"
+    description: IHS OSFP cage 46 (supports up to 1.6 Tb/s or 2x 800GbE)
+  - name: swp47
+    type: 1.6tbase-x-osfp1600
+    label: "47"
+    description: IHS OSFP cage 47 (supports up to 1.6 Tb/s or 2x 800GbE)
+  - name: swp48
+    type: 1.6tbase-x-osfp1600
+    label: "48"
+    description: IHS OSFP cage 48 (supports up to 1.6 Tb/s or 2x 800GbE)
+  - name: swp49
+    type: 1.6tbase-x-osfp1600
+    label: "49"
+    description: IHS OSFP cage 49 (supports up to 1.6 Tb/s or 2x 800GbE)
+  - name: swp50
+    type: 1.6tbase-x-osfp1600
+    label: "50"
+    description: IHS OSFP cage 50 (supports up to 1.6 Tb/s or 2x 800GbE)
+  - name: swp51
+    type: 1.6tbase-x-osfp1600
+    label: "51"
+    description: IHS OSFP cage 51 (supports up to 1.6 Tb/s or 2x 800GbE)
+  - name: swp52
+    type: 1.6tbase-x-osfp1600
+    label: "52"
+    description: IHS OSFP cage 52 (supports up to 1.6 Tb/s or 2x 800GbE)
+  - name: swp53
+    type: 1.6tbase-x-osfp1600
+    label: "53"
+    description: IHS OSFP cage 53 (supports up to 1.6 Tb/s or 2x 800GbE)
+  - name: swp54
+    type: 1.6tbase-x-osfp1600
+    label: "54"
+    description: IHS OSFP cage 54 (supports up to 1.6 Tb/s or 2x 800GbE)
+  - name: swp55
+    type: 1.6tbase-x-osfp1600
+    label: "55"
+    description: IHS OSFP cage 55 (supports up to 1.6 Tb/s or 2x 800GbE)
+  - name: swp56
+    type: 1.6tbase-x-osfp1600
+    label: "56"
+    description: IHS OSFP cage 56 (supports up to 1.6 Tb/s or 2x 800GbE)
+  - name: swp57
+    type: 1.6tbase-x-osfp1600
+    label: "57"
+    description: IHS OSFP cage 57 (supports up to 1.6 Tb/s or 2x 800GbE)
+  - name: swp58
+    type: 1.6tbase-x-osfp1600
+    label: "58"
+    description: IHS OSFP cage 58 (supports up to 1.6 Tb/s or 2x 800GbE)
+  - name: swp59
+    type: 1.6tbase-x-osfp1600
+    label: "59"
+    description: IHS OSFP cage 59 (supports up to 1.6 Tb/s or 2x 800GbE)
+  - name: swp60
+    type: 1.6tbase-x-osfp1600
+    label: "60"
+    description: IHS OSFP cage 60 (supports up to 1.6 Tb/s or 2x 800GbE)
+  - name: swp61
+    type: 1.6tbase-x-osfp1600
+    label: "61"
+    description: IHS OSFP cage 61 (supports up to 1.6 Tb/s or 2x 800GbE)
+  - name: swp62
+    type: 1.6tbase-x-osfp1600
+    label: "62"
+    description: IHS OSFP cage 62 (supports up to 1.6 Tb/s or 2x 800GbE)
+  - name: swp63
+    type: 1.6tbase-x-osfp1600
+    label: "63"
+    description: IHS OSFP cage 63 (supports up to 1.6 Tb/s or 2x 800GbE)
+  - name: swp64
+    type: 1.6tbase-x-osfp1600
+    label: "64"
+    description: IHS OSFP cage 64 (supports up to 1.6 Tb/s or 2x 800GbE)
+  - name: swp65
+    type: 400gbase-x-qsfp112
+    label: "65"
+    description: QSFP112 service / telemetry uplink port (up to 400GbE / 2x 100GbE)
+  - name: swp66
+    type: 25gbase-x-sfp28
+    label: "66"
+    description: SFP28 service / auxiliary port 1 (25GbE / 10GbE / 1GbE)
+  - name: swp67
+    type: 25gbase-x-sfp28
+    label: "67"
+    description: SFP28 service / auxiliary port 2 (25GbE / 10GbE / 1GbE)
+
+power-ports:
+  - name: PSU1-A
+    type: iec-60320-c20
+    maximum_draw: 2700
+    allocated_draw: 825
+    description: PSU 1 Inlet A (200-240 VAC, 50/60 Hz, 2.7 kW PSU 930-9SPSU-00RM-00I)
+  - name: PSU1-B
+    type: iec-60320-c20
+    maximum_draw: 2700
+    allocated_draw: 825
+    description: PSU 1 Inlet B (redundant dual-inlet AC feed)
+  - name: PSU2-A
+    type: iec-60320-c20
+    maximum_draw: 2700
+    allocated_draw: 825
+    description: PSU 2 Inlet A (200-240 VAC, 50/60 Hz, 2.7 kW PSU 930-9SPSU-00RM-00I)
+  - name: PSU2-B
+    type: iec-60320-c20
+    maximum_draw: 2700
+    allocated_draw: 825
+    description: PSU 2 Inlet B (redundant dual-inlet AC feed)
+  - name: PSU3-A
+    type: iec-60320-c20
+    maximum_draw: 2700
+    allocated_draw: 825
+    description: PSU 3 Inlet A (200-240 VAC, 50/60 Hz, 2.7 kW PSU 930-9SPSU-00RM-00I)
+  - name: PSU3-B
+    type: iec-60320-c20
+    maximum_draw: 2700
+    allocated_draw: 825
+    description: PSU 3 Inlet B (redundant dual-inlet AC feed)
+  - name: PSU4-A
+    type: iec-60320-c20
+    maximum_draw: 2700
+    allocated_draw: 825
+    description: PSU 4 Inlet A (200-240 VAC, 50/60 Hz, 2.7 kW PSU 930-9SPSU-00RM-00I)
+  - name: PSU4-B
+    type: iec-60320-c20
+    maximum_draw: 2700
+    allocated_draw: 825
+    description: PSU 4 Inlet B (redundant dual-inlet AC feed)
+
+module-bays:
+  - name: PSU-Bay-1
+    position: "1"
+    label: PSU1
+    description: Hot-swappable 2.7 kW AC PSU slot 1 (FRU 930-9SPSU-00RM-00I)
+  - name: PSU-Bay-2
+    position: "2"
+    label: PSU2
+    description: Hot-swappable 2.7 kW AC PSU slot 2 (FRU 930-9SPSU-00RM-00I)
+  - name: PSU-Bay-3
+    position: "3"
+    label: PSU3
+    description: Hot-swappable 2.7 kW AC PSU slot 3 (FRU 930-9SPSU-00RM-00I)
+  - name: PSU-Bay-4
+    position: "4"
+    label: PSU4
+    description: Hot-swappable 2.7 kW AC PSU slot 4 (FRU 930-9SPSU-00RM-00I)
+  - name: Fan-Tray-1
+    position: "1"
+    label: FAN1
+    description: Hot-swappable N+1 C2P fan module 1 (FRU 930-9SFAN-00RM-00I)
+  - name: Fan-Tray-2
+    position: "2"
+    label: FAN2
+    description: Hot-swappable N+1 C2P fan module 2 (FRU 930-9SFAN-00RM-00I)
+  - name: Fan-Tray-3
+    position: "3"
+    label: FAN3
+    description: Hot-swappable N+1 C2P fan module 3 (FRU 930-9SFAN-00RM-00I)
+  - name: Fan-Tray-4
+    position: "4"
+    label: FAN4
+    description: Hot-swappable N+1 C2P fan module 4 (FRU 930-9SFAN-00RM-00I)
+  - name: Fan-Tray-5
+    position: "5"
+    label: FAN5
+    description: Hot-swappable N+1 C2P fan module 5 (FRU 930-9SFAN-00RM-00I)
+  - name: PCIe-Slot-1
+    position: "1"
+    label: PCIe
+    description: Internal PCIe Gen4 x4 host-to-ASIC bus (no external expansion slot)
+
+device-bays: []
